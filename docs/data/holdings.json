@@ -10,7 +10,7 @@
     "weight": 0.0498,
     "stop": 12487,
     "take": 17028,
-    "held_days": 5,
+    "held_days": 6,
     "max_days": 10
   },
   {
@@ -24,7 +24,7 @@
     "weight": 0.0368,
     "stop": 195300,
     "take": 231000,
-    "held_days": 6,
+    "held_days": 7,
     "max_days": 10
   },
   {
@@ -38,7 +38,7 @@
     "weight": 0.0449,
     "stop": 22858,
     "take": 31170,
-    "held_days": 5,
+    "held_days": 6,
     "max_days": 10
   },
   {
@@ -52,7 +52,7 @@
     "weight": 0.0543,
     "stop": 19900,
     "take": 23538,
-    "held_days": 6,
+    "held_days": 7,
     "max_days": 10
   },
   {
@@ -66,7 +66,7 @@
     "weight": 0.0511,
     "stop": 15092,
     "take": 20580,
-    "held_days": 1,
+    "held_days": 2,
     "max_days": 10
   }
 ]
