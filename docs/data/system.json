@@ -118,5 +118,11 @@
     "runs": 15,
     "failures": 1,
     "tokens_k": 1099.7
+  },
+  {
+    "date": "2026-11-30",
+    "runs": 1,
+    "failures": 1,
+    "tokens_k": 45.6
   }
 ]
