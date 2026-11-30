@@ -81,13 +81,32 @@
     ]
   },
   "intraday": {
-    "time": "13:30",
-    "pool": 429,
+    "time": "14:00",
+    "pool": 430,
     "analyzed_new": 30,
-    "passed": 14,
+    "passed": 16,
     "kept_prep": false
   },
   "candidates": [
+    {
+      "code": "039490",
+      "name": "키움증권",
+      "close": 238500,
+      "ret5": 0.2673,
+      "ret20": 0.1016,
+      "rsi14": 64.9,
+      "vol20": 0.784,
+      "foreign_net": -44322586800,
+      "inst_net": 49142075500,
+      "score": 1.0,
+      "news": [],
+      "price": 256000,
+      "chg": 0.0987,
+      "activity": 4.72,
+      "foreign_today": 0,
+      "inst_today": 20736000000,
+      "exchange": "KOSPI"
+    },
     {
       "code": "008930",
       "name": "한미사이언스",
@@ -98,7 +117,7 @@
       "vol20": 0.677,
       "foreign_net": 5399063675,
       "inst_net": 3182233250,
-      "score": 0.76,
+      "score": 0.689,
       "news": [
         {
           "date": "11-30",
@@ -130,7 +149,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.75,
+      "score": 0.681,
       "news": [
         {
           "date": "11-30",
@@ -153,6 +172,31 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "128940",
+      "name": "한미약품",
+      "close": 491000,
+      "ret5": 0.0923,
+      "ret20": 0.2064,
+      "rsi14": 61.0,
+      "vol20": 0.626,
+      "foreign_net": -40930820750,
+      "inst_net": 55452948750,
+      "score": 0.672,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "최인영 한미약품 부사장, 국민훈장 목련장 수훈…\"혁신신약 개발 공로 ...",
+          "risk": false
+        }
+      ],
+      "price": 497000,
+      "chg": 0.0122,
+      "activity": 0.83,
+      "foreign_today": 0,
+      "inst_today": 3479000000,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "161890",
       "name": "한국콜마",
       "close": 129400,
@@ -162,7 +206,7 @@
       "vol20": 0.721,
       "foreign_net": -16370349350,
       "inst_net": 14053772500,
-      "score": 0.73,
+      "score": 0.664,
       "news": [
         {
           "date": "11-30",
@@ -175,31 +219,6 @@
       "exchange": "KOSPI"
     },
     {
-      "code": "128940",
-      "name": "한미약품",
-      "close": 491000,
-      "ret5": 0.0923,
-      "ret20": 0.2064,
-      "rsi14": 61.0,
-      "vol20": 0.626,
-      "foreign_net": -40930820750,
-      "inst_net": 55452948750,
-      "score": 0.72,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "최인영 한미약품 부사장, 국민훈장 목련장 수훈…\"혁신신약 개발 공로 ...",
-          "risk": false
-        }
-      ],
-      "price": 497500,
-      "chg": 0.0132,
-      "activity": 0.86,
-      "foreign_today": 0,
-      "inst_today": 3482500000,
-      "exchange": "KOSPI"
-    },
-    {
       "code": "000100",
       "name": "유한양행",
       "close": 83000,
@@ -209,8 +228,13 @@
       "vol20": 0.439,
       "foreign_net": 10092004650,
       "inst_net": 4915761200,
-      "score": 0.61,
+      "score": 0.563,
       "news": [
+        {
+          "date": "11-30",
+          "title": "(제약보국 후계자들)⑬유한양행, 내·외부 대표 경쟁 끝나지 않았다",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "유한양행은 왜 차기 리더십, '김열홍'을 선택했을까",
@@ -219,11 +243,6 @@
         {
           "date": "11-30",
           "title": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙프라이...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "GC녹십자·SK바사·유한양행 등 10곳 1천억원 이상 수출",
           "risk": false
         }
       ],
@@ -241,7 +260,7 @@
       "vol20": 0.962,
       "foreign_net": -1617071850,
       "inst_net": 9989884800,
-      "score": 0.52,
+      "score": 0.496,
       "news": [
         {
           "date": "11-30",
@@ -263,7 +282,7 @@
       "vol20": 0.604,
       "foreign_net": -9381062335,
       "inst_net": 11236456885,
-      "score": 0.39,
+      "score": 0.378,
       "news": [
         {
           "date": "11-30",
@@ -286,6 +305,22 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "352820",
+      "name": "하이브",
+      "close": 189000,
+      "ret5": 0.0305,
+      "ret20": 0.2131,
+      "rsi14": 63.8,
+      "vol20": 0.858,
+      "foreign_net": -8489332750,
+      "inst_net": 42522763950,
+      "score": 0.294,
+      "news": [],
+      "foreign_today": 0,
+      "inst_today": 567000000,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "190510",
       "name": "나무가",
       "close": 18050,
@@ -295,13 +330,32 @@
       "vol20": 1.369,
       "foreign_net": 352959530,
       "inst_net": 87986310,
-      "score": 1.0,
+      "score": 0.899,
       "news": [],
-      "price": 19650,
-      "chg": 0.0838,
-      "activity": 3.25,
-      "foreign_today": 2220450000,
-      "inst_today": 58950000,
+      "price": 19580,
+      "chg": 0.08,
+      "activity": 2.99,
+      "foreign_today": 2212540000,
+      "inst_today": 58740000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "036540",
+      "name": "SFA반도체",
+      "close": 8550,
+      "ret5": 0.0714,
+      "ret20": 0.0728,
+      "rsi14": 50.8,
+      "vol20": 1.404,
+      "foreign_net": -4465512490,
+      "inst_net": 8759753560,
+      "score": 0.882,
+      "news": [],
+      "price": 9360,
+      "chg": 0.109,
+      "activity": 1.69,
+      "foreign_today": 1216800000,
+      "inst_today": 1113840000,
       "exchange": "KOSDAQ"
     },
     {
@@ -314,7 +368,7 @@
       "vol20": 1.461,
       "foreign_net": -18741476000,
       "inst_net": 32177374550,
-      "score": 1.0,
+      "score": 0.882,
       "news": [
         {
           "date": "11-30",
@@ -332,30 +386,11 @@
           "risk": false
         }
       ],
-      "price": 72600,
-      "chg": 0.0967,
-      "activity": 2.15,
+      "price": 72200,
+      "chg": 0.0906,
+      "activity": 2.02,
       "foreign_today": 0,
-      "inst_today": 3630000000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "036540",
-      "name": "SFA반도체",
-      "close": 8550,
-      "ret5": 0.0714,
-      "ret20": 0.0728,
-      "rsi14": 50.8,
-      "vol20": 1.404,
-      "foreign_net": -4465512490,
-      "inst_net": 8759753560,
-      "score": 0.99,
-      "news": [],
-      "price": 9410,
-      "chg": 0.1149,
-      "activity": 1.79,
-      "foreign_today": 1223300000,
-      "inst_today": 1119790000,
+      "inst_today": 3610000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -368,29 +403,29 @@
       "vol20": 1.402,
       "foreign_net": 6712816625,
       "inst_net": 576942710,
-      "score": 0.91,
+      "score": 0.832,
       "news": [
+        {
+          "date": "11-30",
+          "title": "라온시큐어, 장 초반 2만원 밑돌다 오후 반등",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "3년 새 매출 4.5배…라온시큐어 '화이트햇'에 쏠리는 눈",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "\"얼굴·지문 인증 수요 커진다\" 생체인식 관련주 신바람…라온시큐어·...",
           "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "지니언스 16%·라온시큐어 10%↑…한국거래소 정보 유출에 보안주 강세...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "딥페이크 범죄 막을 보안 기술 부각…라온시큐어·이스트소프트 '함박웃...",
-          "risk": false
         }
       ],
-      "price": 21650,
-      "chg": 0.1473,
-      "activity": 3.9,
+      "price": 21350,
+      "chg": 0.1314,
+      "activity": 3.61,
       "foreign_today": 0,
-      "inst_today": 1472200000,
+      "inst_today": 1451800000,
       "exchange": "KOSDAQ"
     },
     {
@@ -403,7 +438,7 @@
       "vol20": 1.13,
       "foreign_net": -33006944000,
       "inst_net": 124072462000,
-      "score": 0.88,
+      "score": 0.807,
       "news": [
         {
           "date": "11-30",
@@ -411,11 +446,11 @@
           "risk": false
         }
       ],
-      "price": 593000,
-      "chg": 0.1168,
-      "activity": 3.63,
+      "price": 589000,
+      "chg": 0.1092,
+      "activity": 3.45,
       "foreign_today": 0,
-      "inst_today": 2965000000,
+      "inst_today": 2945000000,
       "exchange": "KOSDAQ"
     },
     {
