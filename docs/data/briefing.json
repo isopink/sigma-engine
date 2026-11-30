@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "10:00",
-    "pool": 365,
+    "time": "10:30",
+    "pool": 368,
     "analyzed_new": 30,
-    "passed": 10,
+    "passed": 11,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.69,
+      "score": 0.761,
       "news": [
         {
           "date": "11-30",
@@ -121,6 +121,38 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "008930",
+      "name": "한미사이언스",
+      "close": 58300,
+      "ret5": 0.1342,
+      "ret20": 0.3766,
+      "rsi14": 64.8,
+      "vol20": 0.677,
+      "foreign_net": 5399063675,
+      "inst_net": 3182233250,
+      "score": 0.761,
+      "news": [
+        {
+          "date": "11-29",
+          "title": "한미사이언스 ‘케어미’, 파크골프대회서 체험 부스…10월 '케어미' 관...",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "[제약공시 책갈피] 11월 4주차 - 한미사이언스·동국제약 外",
+          "risk": false
+        }
+      ],
+      "foreign_today": 583000000,
+      "inst_today": 116600000,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "128940",
       "name": "한미약품",
       "close": 491000,
@@ -130,7 +162,7 @@
       "vol20": 0.626,
       "foreign_net": -40930820750,
       "inst_net": 55452948750,
-      "score": 0.357,
+      "score": 0.543,
       "news": [
         {
           "date": "11-30",
@@ -138,11 +170,11 @@
           "risk": false
         }
       ],
-      "price": 505000,
-      "chg": 0.0285,
-      "activity": 2.12,
+      "price": 503000,
+      "chg": 0.0244,
+      "activity": 1.74,
       "foreign_today": 0,
-      "inst_today": 505000000,
+      "inst_today": 503000000,
       "exchange": "KOSPI"
     },
     {
@@ -155,7 +187,7 @@
       "vol20": 0.922,
       "foreign_net": -132349096500,
       "inst_net": 85559882000,
-      "score": 0.0,
+      "score": 0.152,
       "news": [
         {
           "date": "11-30",
@@ -173,11 +205,11 @@
           "risk": false
         }
       ],
-      "price": 297000,
-      "chg": -0.0083,
-      "activity": 1.84,
+      "price": 301000,
+      "chg": 0.005,
+      "activity": 1.58,
       "foreign_today": 0,
-      "inst_today": 297000000,
+      "inst_today": 301000000,
       "exchange": "KOSPI"
     },
     {
@@ -198,71 +230,11 @@
           "risk": false
         }
       ],
-      "price": 565000,
-      "chg": 0.064,
-      "activity": 7.34,
+      "price": 577000,
+      "chg": 0.0866,
+      "activity": 6.02,
       "foreign_today": 0,
-      "inst_today": 1695000000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "263860",
-      "name": "지니언스",
-      "close": 40850,
-      "ret5": 0.1875,
-      "ret20": 0.5328,
-      "rsi14": 68.1,
-      "vol20": 1.529,
-      "foreign_net": -13242998800,
-      "inst_net": 9514305575,
-      "score": 0.881,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "[리스트] MVP 상위 20선...지니언스 등 - 30일",
-          "risk": false
-        }
-      ],
-      "price": 46900,
-      "chg": 0.1453,
-      "activity": 4.84,
-      "foreign_today": 0,
-      "inst_today": 1641500000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "347700",
-      "name": "스피어",
-      "close": 24400,
-      "ret5": 0.4585,
-      "ret20": 0.2862,
-      "rsi14": 67.0,
-      "vol20": 1.447,
-      "foreign_net": 8972640735,
-      "inst_net": 13585844155,
-      "score": 0.833,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "유스피어, 신곡 ‘사랑타령’ 음원 일부 공개…기안84 기획·아이들 소...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "기안84, 유스피어 신곡 '사랑타령' 기획",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "기안84가 밀어주는 유스피어, 신곡 '사랑타령' 공개 임박…아이들 소연...",
-          "risk": false
-        }
-      ],
-      "price": 23850,
-      "chg": -0.0165,
-      "activity": 5.16,
-      "foreign_today": 238500000,
-      "inst_today": 667800000,
+      "inst_today": 1731000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -275,7 +247,7 @@
       "vol20": 1.228,
       "foreign_net": -1490967900,
       "inst_net": 476432920,
-      "score": 0.833,
+      "score": 0.891,
       "news": [
         {
           "date": "11-27",
@@ -293,30 +265,97 @@
           "risk": false
         }
       ],
-      "price": 15420,
-      "chg": 0.0085,
-      "activity": 6.26,
-      "foreign_today": 462600000,
+      "price": 15630,
+      "chg": 0.0222,
+      "activity": 4.75,
+      "foreign_today": 468900000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "036540",
-      "name": "SFA반도체",
-      "close": 8550,
-      "ret5": 0.0714,
-      "ret20": 0.0728,
-      "rsi14": 50.8,
-      "vol20": 1.404,
-      "foreign_net": -4465512490,
-      "inst_net": 8759753560,
-      "score": 0.667,
+      "code": "347700",
+      "name": "스피어",
+      "close": 24400,
+      "ret5": 0.4585,
+      "ret20": 0.2862,
+      "rsi14": 67.0,
+      "vol20": 1.447,
+      "foreign_net": 8972640735,
+      "inst_net": 13585844155,
+      "score": 0.87,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "유스피어, 신곡 ‘사랑타령’ 음원 일부 공개…기안84 기획·아이들 소...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "기안84, 유스피어 신곡 '사랑타령' 기획",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "기안84가 밀어주는 유스피어, 신곡 '사랑타령' 공개 임박…아이들 소연...",
+          "risk": false
+        }
+      ],
+      "price": 24050,
+      "chg": -0.0082,
+      "activity": 4.15,
+      "foreign_today": 240500000,
+      "inst_today": 673400000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "281820",
+      "name": "케이씨텍",
+      "close": 83800,
+      "ret5": 0.0501,
+      "ret20": -0.0199,
+      "rsi14": 52.1,
+      "vol20": 1.547,
+      "foreign_net": 1263922750,
+      "inst_net": 15126250900,
+      "score": 0.826,
       "news": [],
-      "price": 9040,
-      "chg": 0.0711,
-      "activity": 2.8,
-      "foreign_today": 235040000,
-      "inst_today": 424880000,
+      "foreign_today": 838000000,
+      "inst_today": 586600000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "close": 19740,
+      "ret5": 0.5103,
+      "ret20": 0.5531,
+      "rsi14": 69.1,
+      "vol20": 1.542,
+      "foreign_net": -361278080,
+      "inst_net": 6895794060,
+      "score": 0.761,
+      "news": [
+        {
+          "date": "11-28",
+          "title": "에이치브이엠·미래에셋벤처투자 주간 52%·48% 급등",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "미래에셋벤처투자, 470억원 약정으로 첨단산업 펀드 추진",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "미래에셋벤처투자 주가, 11월 27일 장중 19,530원 4.05% 상승",
+          "risk": false
+        }
+      ],
+      "price": 19490,
+      "chg": -0.0142,
+      "activity": 4.54,
+      "foreign_today": 0,
+      "inst_today": 350820000,
       "exchange": "KOSDAQ"
     },
     {
