@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "09:45",
-    "pool": 340,
+    "time": "10:00",
+    "pool": 365,
     "analyzed_new": 30,
-    "passed": 8,
+    "passed": 10,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.55,
+      "score": 0.69,
       "news": [
         {
           "date": "11-30",
@@ -116,8 +116,33 @@
           "risk": false
         }
       ],
-      "foreign_today": 585600000,
-      "inst_today": 0,
+      "foreign_today": 0,
+      "inst_today": 1268800000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "128940",
+      "name": "한미약품",
+      "close": 491000,
+      "ret5": 0.0923,
+      "ret20": 0.2064,
+      "rsi14": 61.0,
+      "vol20": 0.626,
+      "foreign_net": -40930820750,
+      "inst_net": 55452948750,
+      "score": 0.357,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "최인영 한미약품 부사장, 국민훈장 목련장 수훈…\"혁신신약 개발 공로 ...",
+          "risk": false
+        }
+      ],
+      "price": 505000,
+      "chg": 0.0285,
+      "activity": 2.12,
+      "foreign_today": 0,
+      "inst_today": 505000000,
       "exchange": "KOSPI"
     },
     {
@@ -130,7 +155,7 @@
       "vol20": 0.922,
       "foreign_net": -132349096500,
       "inst_net": 85559882000,
-      "score": 0.3,
+      "score": 0.0,
       "news": [
         {
           "date": "11-30",
@@ -148,81 +173,36 @@
           "risk": false
         }
       ],
-      "price": 295500,
-      "chg": -0.0134,
-      "activity": 2.08,
-      "foreign_today": 1477500000,
-      "inst_today": 0,
+      "price": 297000,
+      "chg": -0.0083,
+      "activity": 1.84,
+      "foreign_today": 0,
+      "inst_today": 297000000,
       "exchange": "KOSPI"
     },
     {
-      "code": "042510",
-      "name": "라온시큐어",
-      "close": 18830,
-      "ret5": 0.3948,
-      "ret20": -0.0162,
-      "rsi14": 62.3,
-      "vol20": 1.402,
-      "foreign_net": 6712816625,
-      "inst_net": 576942710,
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "close": 532000,
+      "ret5": 0.3201,
+      "ret20": 0.486,
+      "rsi14": 71.8,
+      "vol20": 1.13,
+      "foreign_net": -33006944000,
+      "inst_net": 124072462000,
       "score": 1.0,
       "news": [
         {
           "date": "11-30",
-          "title": "딥페이크 범죄 막을 보안 기술 부각…라온시큐어·이스트소프트 '함박웃...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "\"AI비서·로봇에도 '신분증' 줘야\"…이정아 라온시큐어 각자대표 \"인증...",
-          "risk": false
-        },
-        {
-          "date": "11-29",
-          "title": "AI 테마 넘어 실적 경쟁...래블업·라온시큐어 주가 '날개'",
+          "title": "레인보우로보틱스, 13.7% 급등…53만1000원 마감 휴머노이드 시장 확대 ...",
           "risk": false
         }
       ],
-      "price": 19670,
-      "chg": 0.0424,
-      "activity": 8.34,
-      "foreign_today": 924490000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "232680",
-      "name": "라온로보틱스",
-      "close": 15220,
-      "ret5": 0.2374,
-      "ret20": 0.3042,
-      "rsi14": 69.1,
-      "vol20": 1.228,
-      "foreign_net": -1490967900,
-      "inst_net": 476432920,
-      "score": 0.95,
-      "news": [
-        {
-          "date": "11-27",
-          "title": "거래대금 703억원…라온로보틱스 1만5290원에 마감",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "휴림에이텍·라온로보틱스 회전율 31%·25%…손바뀜 활발",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "라온로보틱스·서진시스템 '불기둥'…AI 반도체 투자 확대에 장비주 불...",
-          "risk": false
-        }
-      ],
-      "price": 15470,
-      "chg": 0.0118,
-      "activity": 8.0,
-      "foreign_today": 603330000,
-      "inst_today": 0,
+      "price": 565000,
+      "chg": 0.064,
+      "activity": 7.34,
+      "foreign_today": 0,
+      "inst_today": 1695000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -235,7 +215,7 @@
       "vol20": 1.529,
       "foreign_net": -13242998800,
       "inst_net": 9514305575,
-      "score": 0.7,
+      "score": 0.881,
       "news": [
         {
           "date": "11-30",
@@ -243,11 +223,11 @@
           "risk": false
         }
       ],
-      "price": 43900,
-      "chg": 0.072,
-      "activity": 4.02,
-      "foreign_today": 834100000,
-      "inst_today": 0,
+      "price": 46900,
+      "chg": 0.1453,
+      "activity": 4.84,
+      "foreign_today": 0,
+      "inst_today": 1641500000,
       "exchange": "KOSDAQ"
     },
     {
@@ -260,7 +240,7 @@
       "vol20": 1.447,
       "foreign_net": 8972640735,
       "inst_net": 13585844155,
-      "score": 0.55,
+      "score": 0.833,
       "news": [
         {
           "date": "11-30",
@@ -278,11 +258,65 @@
           "risk": false
         }
       ],
-      "price": 23200,
-      "chg": -0.0433,
-      "activity": 5.55,
-      "foreign_today": 301600000,
+      "price": 23850,
+      "chg": -0.0165,
+      "activity": 5.16,
+      "foreign_today": 238500000,
+      "inst_today": 667800000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "232680",
+      "name": "라온로보틱스",
+      "close": 15220,
+      "ret5": 0.2374,
+      "ret20": 0.3042,
+      "rsi14": 69.1,
+      "vol20": 1.228,
+      "foreign_net": -1490967900,
+      "inst_net": 476432920,
+      "score": 0.833,
+      "news": [
+        {
+          "date": "11-27",
+          "title": "거래대금 703억원…라온로보틱스 1만5290원에 마감",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "휴림에이텍·라온로보틱스 회전율 31%·25%…손바뀜 활발",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "라온로보틱스·서진시스템 '불기둥'…AI 반도체 투자 확대에 장비주 불...",
+          "risk": false
+        }
+      ],
+      "price": 15420,
+      "chg": 0.0085,
+      "activity": 6.26,
+      "foreign_today": 462600000,
       "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "036540",
+      "name": "SFA반도체",
+      "close": 8550,
+      "ret5": 0.0714,
+      "ret20": 0.0728,
+      "rsi14": 50.8,
+      "vol20": 1.404,
+      "foreign_net": -4465512490,
+      "inst_net": 8759753560,
+      "score": 0.667,
+      "news": [],
+      "price": 9040,
+      "chg": 0.0711,
+      "activity": 2.8,
+      "foreign_today": 235040000,
+      "inst_today": 424880000,
       "exchange": "KOSDAQ"
     },
     {
