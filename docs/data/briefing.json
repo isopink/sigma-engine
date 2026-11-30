@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "09:30",
-    "pool": 342,
+    "time": "09:45",
+    "pool": 340,
     "analyzed_new": 30,
-    "passed": 9,
+    "passed": 8,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.371,
+      "score": 0.55,
       "news": [
         {
           "date": "11-30",
@@ -116,10 +116,7 @@
           "risk": false
         }
       ],
-      "price": 97200,
-      "chg": -0.0031,
-      "activity": 3.74,
-      "foreign_today": 583200000,
+      "foreign_today": 585600000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -133,7 +130,7 @@
       "vol20": 0.922,
       "foreign_net": -132349096500,
       "inst_net": 85559882000,
-      "score": 0.086,
+      "score": 0.3,
       "news": [
         {
           "date": "11-30",
@@ -151,82 +148,12 @@
           "risk": false
         }
       ],
-      "price": 296000,
-      "chg": -0.0117,
-      "activity": 2.62,
-      "foreign_today": 1480000000,
+      "price": 295500,
+      "chg": -0.0134,
+      "activity": 2.08,
+      "foreign_today": 1477500000,
       "inst_today": 0,
       "exchange": "KOSPI"
-    },
-    {
-      "code": "437730",
-      "name": "삼현",
-      "close": 60600,
-      "ret5": 0.1813,
-      "ret20": 0.4871,
-      "rsi14": 67.3,
-      "vol20": 1.213,
-      "foreign_net": 1658119050,
-      "inst_net": 28889475600,
-      "score": 1.0,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "삼현, 북미 탑티어 휴머노이드 '단독 수주' 12월 출하…비중국 공급망 ...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "삼현, 북미 최상위 휴머노이드 기업 핵심 액추에이터 모듈 단독 수주…...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "삼현, MSCI 한국 스몰캡 지수 편입 30일 반영",
-          "risk": false
-        }
-      ],
-      "price": 68700,
-      "chg": 0.1355,
-      "activity": 11.7,
-      "foreign_today": 1580100000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "232680",
-      "name": "라온로보틱스",
-      "close": 15220,
-      "ret5": 0.2374,
-      "ret20": 0.3042,
-      "rsi14": 69.1,
-      "vol20": 1.228,
-      "foreign_net": -1490967900,
-      "inst_net": 476432920,
-      "score": 0.571,
-      "news": [
-        {
-          "date": "11-27",
-          "title": "거래대금 703억원…라온로보틱스 1만5290원에 마감",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "휴림에이텍·라온로보틱스 회전율 31%·25%…손바뀜 활발",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "라온로보틱스·서진시스템 '불기둥'…AI 반도체 투자 확대에 장비주 불...",
-          "risk": false
-        }
-      ],
-      "price": 15480,
-      "chg": 0.0124,
-      "activity": 10.93,
-      "foreign_today": 603720000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
     },
     {
       "code": "042510",
@@ -238,7 +165,7 @@
       "vol20": 1.402,
       "foreign_net": 6712816625,
       "inst_net": 576942710,
-      "score": 0.514,
+      "score": 1.0,
       "news": [
         {
           "date": "11-30",
@@ -256,10 +183,45 @@
           "risk": false
         }
       ],
-      "price": 19890,
-      "chg": 0.0541,
-      "activity": 10.86,
-      "foreign_today": 934830000,
+      "price": 19670,
+      "chg": 0.0424,
+      "activity": 8.34,
+      "foreign_today": 924490000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "232680",
+      "name": "라온로보틱스",
+      "close": 15220,
+      "ret5": 0.2374,
+      "ret20": 0.3042,
+      "rsi14": 69.1,
+      "vol20": 1.228,
+      "foreign_net": -1490967900,
+      "inst_net": 476432920,
+      "score": 0.95,
+      "news": [
+        {
+          "date": "11-27",
+          "title": "거래대금 703억원…라온로보틱스 1만5290원에 마감",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "휴림에이텍·라온로보틱스 회전율 31%·25%…손바뀜 활발",
+          "risk": false
+        },
+        {
+          "date": "11-27",
+          "title": "라온로보틱스·서진시스템 '불기둥'…AI 반도체 투자 확대에 장비주 불...",
+          "risk": false
+        }
+      ],
+      "price": 15470,
+      "chg": 0.0118,
+      "activity": 8.0,
+      "foreign_today": 603330000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -273,7 +235,7 @@
       "vol20": 1.529,
       "foreign_net": -13242998800,
       "inst_net": 9514305575,
-      "score": 0.343,
+      "score": 0.7,
       "news": [
         {
           "date": "11-30",
@@ -281,10 +243,10 @@
           "risk": false
         }
       ],
-      "price": 42850,
-      "chg": 0.0464,
-      "activity": 4.96,
-      "foreign_today": 814150000,
+      "price": 43900,
+      "chg": 0.072,
+      "activity": 4.02,
+      "foreign_today": 834100000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -298,7 +260,7 @@
       "vol20": 1.447,
       "foreign_net": 8972640735,
       "inst_net": 13585844155,
-      "score": 0.314,
+      "score": 0.55,
       "news": [
         {
           "date": "11-30",
@@ -316,10 +278,10 @@
           "risk": false
         }
       ],
-      "price": 23700,
-      "chg": -0.0227,
-      "activity": 6.85,
-      "foreign_today": 308100000,
+      "price": 23200,
+      "chg": -0.0433,
+      "activity": 5.55,
+      "foreign_today": 301600000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
