@@ -8,8 +8,8 @@
   "sync": {
     "ok": true,
     "error": null,
-    "head": "f013c8c",
-    "checked_at": "2026-11-30 15:07",
+    "head": "c08a7a1",
+    "checked_at": "2026-11-30 15:44",
     "rejected": null,
     "applied_at": "2026-11-25 08:01",
     "catch_up": "2026-11-24 13:30 9db5ec3",
