@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "13:00",
-    "pool": 402,
+    "time": "13:30",
+    "pool": 429,
     "analyzed_new": 30,
-    "passed": 12,
+    "passed": 14,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.677,
       "foreign_net": 5399063675,
       "inst_net": 3182233250,
-      "score": 0.728,
+      "score": 0.76,
       "news": [
         {
           "date": "11-30",
@@ -116,30 +116,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 1224300000,
-      "inst_today": 408100000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "009420",
-      "name": "한올바이오파마",
-      "close": 58000,
-      "ret5": 0.0882,
-      "ret20": 0.5591,
-      "rsi14": 72.4,
-      "vol20": 0.962,
-      "foreign_net": -1617071850,
-      "inst_net": 9989884800,
-      "score": 0.717,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
-          "risk": false
-        }
-      ],
-      "foreign_today": 522000000,
-      "inst_today": 174000000,
+      "foreign_today": 2215400000,
+      "inst_today": 466400000,
       "exchange": "KOSPI"
     },
     {
@@ -152,7 +130,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.685,
+      "score": 0.75,
       "news": [
         {
           "date": "11-30",
@@ -171,7 +149,7 @@
         }
       ],
       "foreign_today": 0,
-      "inst_today": 1952000000,
+      "inst_today": 3318400000,
       "exchange": "KOSPI"
     },
     {
@@ -184,9 +162,15 @@
       "vol20": 0.721,
       "foreign_net": -16370349350,
       "inst_net": 14053772500,
-      "score": 0.674,
-      "news": [],
-      "foreign_today": 1682200000,
+      "score": 0.73,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한화투자증권 \"한국콜마, 견조한 수주에 생산능력 확대…목표가 16만원...",
+          "risk": false
+        }
+      ],
+      "foreign_today": 2458600000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -200,7 +184,7 @@
       "vol20": 0.626,
       "foreign_net": -40930820750,
       "inst_net": 55452948750,
-      "score": 0.554,
+      "score": 0.72,
       "news": [
         {
           "date": "11-30",
@@ -208,37 +192,98 @@
           "risk": false
         }
       ],
-      "price": 499500,
-      "chg": 0.0173,
-      "activity": 0.9,
+      "price": 497500,
+      "chg": 0.0132,
+      "activity": 0.86,
       "foreign_today": 0,
-      "inst_today": 999000000,
+      "inst_today": 3482500000,
       "exchange": "KOSPI"
     },
     {
-      "code": "277810",
-      "name": "레인보우로보틱스",
-      "close": 532000,
-      "ret5": 0.3201,
-      "ret20": 0.486,
-      "rsi14": 71.8,
-      "vol20": 1.13,
-      "foreign_net": -33006944000,
-      "inst_net": 124072462000,
-      "score": 1.0,
+      "code": "000100",
+      "name": "유한양행",
+      "close": 83000,
+      "ret5": 0.0323,
+      "ret20": 0.1171,
+      "rsi14": 57.3,
+      "vol20": 0.439,
+      "foreign_net": 10092004650,
+      "inst_net": 4915761200,
+      "score": 0.61,
       "news": [
         {
           "date": "11-30",
-          "title": "레인보우로보틱스, 13.7% 급등…53만1000원 마감 휴머노이드 시장 확대 ...",
+          "title": "유한양행은 왜 차기 리더십, '김열홍'을 선택했을까",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "[유통 소식] CJ제일제당·파리바게뜨 신제품 출시, 유한양행 블랙프라이...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "GC녹십자·SK바사·유한양행 등 10곳 1천억원 이상 수출",
           "risk": false
         }
       ],
-      "price": 589000,
-      "chg": 0.1092,
-      "activity": 3.75,
+      "foreign_today": 1577000000,
+      "inst_today": 83000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "009420",
+      "name": "한올바이오파마",
+      "close": 58000,
+      "ret5": 0.0882,
+      "ret20": 0.5591,
+      "rsi14": 72.4,
+      "vol20": 0.962,
+      "foreign_net": -1617071850,
+      "inst_net": 9989884800,
+      "score": 0.52,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
+          "risk": false
+        }
+      ],
       "foreign_today": 0,
-      "inst_today": 2945000000,
-      "exchange": "KOSDAQ"
+      "inst_today": 464000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "034230",
+      "name": "파라다이스",
+      "close": 11790,
+      "ret5": 0.0369,
+      "ret20": 0.2556,
+      "rsi14": 65.6,
+      "vol20": 0.604,
+      "foreign_net": -9381062335,
+      "inst_net": 11236456885,
+      "score": 0.39,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "파라다이스복지재단, 발달장애자녀 어머니 위한 '2026 안녕 프로젝트' 성...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "발달장애 자녀 돌보는 어머니에 쉼을… 파라다이스복지재단 ‘안녕 프로...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "파라다이스복지재단, 발달장애인 가족 돌봄 지원…내년에도 지속",
+          "risk": false
+        }
+      ],
+      "foreign_today": 318330000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
     },
     {
       "code": "190510",
@@ -250,32 +295,13 @@
       "vol20": 1.369,
       "foreign_net": 352959530,
       "inst_net": 87986310,
-      "score": 0.978,
+      "score": 1.0,
       "news": [],
-      "price": 19790,
-      "chg": 0.0916,
-      "activity": 3.44,
-      "foreign_today": 1424880000,
-      "inst_today": 19790000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "036540",
-      "name": "SFA반도체",
-      "close": 8550,
-      "ret5": 0.0714,
-      "ret20": 0.0728,
-      "rsi14": 50.8,
-      "vol20": 1.404,
-      "foreign_net": -4465512490,
-      "inst_net": 8759753560,
-      "score": 0.924,
-      "news": [],
-      "price": 9440,
-      "chg": 0.1185,
-      "activity": 1.81,
-      "foreign_today": 604160000,
-      "inst_today": 632480000,
+      "price": 19650,
+      "chg": 0.0838,
+      "activity": 3.25,
+      "foreign_today": 2220450000,
+      "inst_today": 58950000,
       "exchange": "KOSDAQ"
     },
     {
@@ -288,8 +314,13 @@
       "vol20": 1.461,
       "foreign_net": -18741476000,
       "inst_net": 32177374550,
-      "score": 0.837,
+      "score": 1.0,
       "news": [
+        {
+          "date": "11-30",
+          "title": "빛샘전자·RFHIC 폭풍쇼… 광통신주에 매수세 왜 몰리나",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "미국 통신망 투자 확대 가능성…RFHIC·쏠리드·에치에프알에 무슨 이슈...",
@@ -299,54 +330,93 @@
           "date": "11-27",
           "title": "하나증권 \"2027년 통신장비 투자 사이클 온다…케이엠더블유·RFHIC 노려...",
           "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "RFHIC 6만5800원…3분기 영업이익 217억원",
-          "risk": false
         }
       ],
-      "price": 72700,
-      "chg": 0.0982,
-      "activity": 2.29,
+      "price": 72600,
+      "chg": 0.0967,
+      "activity": 2.15,
       "foreign_today": 0,
-      "inst_today": 1017800000,
+      "inst_today": 3630000000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "180640",
-      "name": "한진칼",
-      "close": 253000,
-      "ret5": 0.0675,
-      "ret20": 1.0586,
-      "rsi14": 69.4,
-      "vol20": 1.377,
-      "foreign_net": 17408144750,
-      "inst_net": 13531666250,
-      "score": 0.793,
+      "code": "036540",
+      "name": "SFA반도체",
+      "close": 8550,
+      "ret5": 0.0714,
+      "ret20": 0.0728,
+      "rsi14": 50.8,
+      "vol20": 1.404,
+      "foreign_net": -4465512490,
+      "inst_net": 8759753560,
+      "score": 0.99,
+      "news": [],
+      "price": 9410,
+      "chg": 0.1149,
+      "activity": 1.79,
+      "foreign_today": 1223300000,
+      "inst_today": 1119790000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어",
+      "close": 18830,
+      "ret5": 0.3948,
+      "ret20": -0.0162,
+      "rsi14": 62.3,
+      "vol20": 1.402,
+      "foreign_net": 6712816625,
+      "inst_net": 576942710,
+      "score": 0.91,
       "news": [
         {
           "date": "11-30",
-          "title": "경찰 \"'한진칼 배임 의혹' 조원태 필요하면 출석 요구\"",
-          "risk": true
-        },
-        {
-          "date": "11-30",
-          "title": "경찰, 한진칼 663억 자사주 출연 의혹 압수물 분석 … 조원태 소환 여부...",
+          "title": "\"얼굴·지문 인증 수요 커진다\" 생체인식 관련주 신바람…라온시큐어·...",
           "risk": false
         },
         {
           "date": "11-30",
-          "title": "경찰, 한강버스·한진칼 등 수사 계속…오세훈·조원태도 필요시 소환",
+          "title": "지니언스 16%·라온시큐어 10%↑…한국거래소 정보 유출에 보안주 강세...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "딥페이크 범죄 막을 보안 기술 부각…라온시큐어·이스트소프트 '함박웃...",
           "risk": false
         }
       ],
-      "price": 269000,
-      "chg": 0.0653,
-      "activity": 0.57,
-      "foreign_today": 4842000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
+      "price": 21650,
+      "chg": 0.1473,
+      "activity": 3.9,
+      "foreign_today": 0,
+      "inst_today": 1472200000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "close": 532000,
+      "ret5": 0.3201,
+      "ret20": 0.486,
+      "rsi14": 71.8,
+      "vol20": 1.13,
+      "foreign_net": -33006944000,
+      "inst_net": 124072462000,
+      "score": 0.88,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "레인보우로보틱스, 13.7% 급등…53만1000원 마감 휴머노이드 시장 확대 ...",
+          "risk": false
+        }
+      ],
+      "price": 593000,
+      "chg": 0.1168,
+      "activity": 3.63,
+      "foreign_today": 0,
+      "inst_today": 2965000000,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "114800",
