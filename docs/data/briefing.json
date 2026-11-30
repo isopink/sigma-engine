@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "14:30",
+    "time": "15:00",
     "pool": 430,
     "analyzed_new": 30,
-    "passed": 17,
+    "passed": 18,
     "kept_prep": false
   },
   "candidates": [
@@ -98,13 +98,13 @@
       "vol20": 0.784,
       "foreign_net": -44322586800,
       "inst_net": 49142075500,
-      "score": 0.812,
+      "score": 0.839,
       "news": [],
-      "price": 253000,
-      "chg": 0.0858,
-      "activity": 4.66,
+      "price": 255500,
+      "chg": 0.0966,
+      "activity": 4.65,
       "foreign_today": 0,
-      "inst_today": 24035000000,
+      "inst_today": 24272500000,
       "exchange": "KOSPI"
     },
     {
@@ -117,7 +117,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.578,
+      "score": 0.59,
       "news": [
         {
           "date": "11-30",
@@ -149,7 +149,7 @@
       "vol20": 0.677,
       "foreign_net": 5399063675,
       "inst_net": 3182233250,
-      "score": 0.571,
+      "score": 0.584,
       "news": [
         {
           "date": "11-30",
@@ -172,6 +172,38 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "001040",
+      "name": "CJ",
+      "close": 128900,
+      "ret5": 0.1337,
+      "ret20": 0.1804,
+      "rsi14": 66.5,
+      "vol20": 0.466,
+      "foreign_net": 8785067150,
+      "inst_net": -379303200,
+      "score": 0.559,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "CJ제일제당, 햇반 30주년 AI 공모전…3329건 출품",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "[유통家 단신] bhc·웅진씽크빅·CJ제일제당·SK인텔릭스 등",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "CJ대한통운, 인천항에 대형 해상특송센터 가동…중국발 상품 3일 배송",
+          "risk": false
+        }
+      ],
+      "foreign_today": 1546800000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "161890",
       "name": "한국콜마",
       "close": 129400,
@@ -181,8 +213,13 @@
       "vol20": 0.721,
       "foreign_net": -16370349350,
       "inst_net": 14053772500,
-      "score": 0.539,
+      "score": 0.547,
       "news": [
+        {
+          "date": "11-30",
+          "title": "\"미국 가동률 7%·캐나다 13% '반토막'…한국콜마, 북미 180억 적자·중국...",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "한화투자증권 \"한국콜마, 견조한 수주에 생산능력 확대…목표가 16만원...",
@@ -203,7 +240,7 @@
       "vol20": 0.626,
       "foreign_net": -40930820750,
       "inst_net": 55452948750,
-      "score": 0.526,
+      "score": 0.534,
       "news": [
         {
           "date": "11-30",
@@ -211,11 +248,11 @@
           "risk": false
         }
       ],
-      "price": 493000,
-      "chg": 0.0041,
-      "activity": 0.85,
+      "price": 491000,
+      "chg": 0.0,
+      "activity": 0.87,
       "foreign_today": 0,
-      "inst_today": 3944000000,
+      "inst_today": 3928000000,
       "exchange": "KOSPI"
     },
     {
@@ -228,7 +265,7 @@
       "vol20": 0.439,
       "foreign_net": 10092004650,
       "inst_net": 4915761200,
-      "score": 0.487,
+      "score": 0.484,
       "news": [
         {
           "date": "11-30",
@@ -251,6 +288,28 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "009420",
+      "name": "한올바이오파마",
+      "close": 58000,
+      "ret5": 0.0882,
+      "ret20": 0.5591,
+      "rsi14": 72.4,
+      "vol20": 0.962,
+      "foreign_net": -1617071850,
+      "inst_net": 9989884800,
+      "score": 0.373,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 522000000,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "034230",
       "name": "파라다이스",
       "close": 11790,
@@ -260,7 +319,7 @@
       "vol20": 0.604,
       "foreign_net": -9381062335,
       "inst_net": 11236456885,
-      "score": 0.357,
+      "score": 0.366,
       "news": [
         {
           "date": "11-30",
@@ -283,28 +342,6 @@
       "exchange": "KOSPI"
     },
     {
-      "code": "009420",
-      "name": "한올바이오파마",
-      "close": 58000,
-      "ret5": 0.0882,
-      "ret20": 0.5591,
-      "rsi14": 72.4,
-      "vol20": 0.962,
-      "foreign_net": -1617071850,
-      "inst_net": 9989884800,
-      "score": 0.357,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
-          "risk": false
-        }
-      ],
-      "foreign_today": 0,
-      "inst_today": 522000000,
-      "exchange": "KOSPI"
-    },
-    {
       "code": "257720",
       "name": "실리콘투",
       "close": 30400,
@@ -314,12 +351,12 @@
       "vol20": 0.848,
       "foreign_net": -17187795000,
       "inst_net": 16217102800,
-      "score": 0.214,
+      "score": 0.242,
       "news": [],
-      "price": 31350,
-      "chg": 0.0364,
-      "activity": 0.65,
-      "foreign_today": 909150000,
+      "price": 31500,
+      "chg": 0.0413,
+      "activity": 0.77,
+      "foreign_today": 913500000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -333,7 +370,7 @@
       "vol20": 0.858,
       "foreign_net": -8489332750,
       "inst_net": 42522763950,
-      "score": 0.195,
+      "score": 0.205,
       "news": [],
       "foreign_today": 0,
       "inst_today": 378000000,
@@ -367,10 +404,10 @@
           "risk": false
         }
       ],
-      "price": 69200,
-      "chg": 0.1438,
-      "activity": 5.3,
-      "foreign_today": 2837200000,
+      "price": 68900,
+      "chg": 0.1388,
+      "activity": 5.05,
+      "foreign_today": 2824900000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -384,19 +421,24 @@
       "vol20": 1.404,
       "foreign_net": -4465512490,
       "inst_net": 8759753560,
-      "score": 0.747,
+      "score": 0.764,
       "news": [
+        {
+          "date": "11-30",
+          "title": "SFA반도체 10.90% 상승…분기 매출 늘고 영업적자 지속",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "SFA반도체 장중 9000원 넘어…주식선물 확대 요건 도달",
           "risk": false
         }
       ],
-      "price": 9330,
-      "chg": 0.1055,
-      "activity": 1.62,
-      "foreign_today": 1763370000,
-      "inst_today": 1623420000,
+      "price": 9360,
+      "chg": 0.109,
+      "activity": 1.59,
+      "foreign_today": 1769040000,
+      "inst_today": 1628640000,
       "exchange": "KOSDAQ"
     },
     {
@@ -409,7 +451,7 @@
       "vol20": 1.529,
       "foreign_net": -13242998800,
       "inst_net": 9514305575,
-      "score": 0.734,
+      "score": 0.758,
       "news": [
         {
           "date": "11-30",
@@ -429,7 +471,7 @@
       ],
       "price": 46850,
       "chg": 0.1441,
-      "activity": 2.25,
+      "activity": 2.15,
       "foreign_today": 0,
       "inst_today": 4169650000,
       "exchange": "KOSDAQ"
@@ -444,13 +486,13 @@
       "vol20": 1.369,
       "foreign_net": 352959530,
       "inst_net": 87986310,
-      "score": 0.727,
+      "score": 0.739,
       "news": [],
-      "price": 19490,
-      "chg": 0.075,
-      "activity": 2.83,
-      "foreign_today": 1929510000,
-      "inst_today": 77960000,
+      "price": 19420,
+      "chg": 0.0712,
+      "activity": 2.66,
+      "foreign_today": 1922580000,
+      "inst_today": 77680000,
       "exchange": "KOSDAQ"
     },
     {
@@ -463,8 +505,13 @@
       "vol20": 1.461,
       "foreign_net": -18741476000,
       "inst_net": 32177374550,
-      "score": 0.714,
+      "score": 0.733,
       "news": [
+        {
+          "date": "11-30",
+          "title": "RFHIC 7만1800원…3분기 연결 영업익 217억원",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "RFHIC 장중 7만2100원 기록…전일 종가보다 8.91% 상승",
@@ -474,18 +521,13 @@
           "date": "11-30",
           "title": "빛샘전자·RFHIC 폭풍쇼… 광통신주에 매수세 왜 몰리나",
           "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "미국 통신망 투자 확대 가능성…RFHIC·쏠리드·에치에프알에 무슨 이슈...",
-          "risk": false
         }
       ],
-      "price": 71300,
-      "chg": 0.077,
-      "activity": 1.93,
+      "price": 71600,
+      "chg": 0.0816,
+      "activity": 1.88,
       "foreign_today": 0,
-      "inst_today": 4563200000,
+      "inst_today": 4582400000,
       "exchange": "KOSDAQ"
     },
     {
