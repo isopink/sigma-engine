@@ -121,8 +121,8 @@
   },
   {
     "date": "2026-11-30",
-    "runs": 11,
+    "runs": 12,
     "failures": 2,
-    "tokens_k": 794.1
+    "tokens_k": 879.5
   }
 ]
