@@ -81,13 +81,45 @@
     ]
   },
   "intraday": {
-    "time": "11:00",
-    "pool": 367,
+    "time": "11:30",
+    "pool": 402,
     "analyzed_new": 30,
-    "passed": 12,
+    "passed": 11,
     "kept_prep": false
   },
   "candidates": [
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "close": 58300,
+      "ret5": 0.1342,
+      "ret20": 0.3766,
+      "rsi14": 64.8,
+      "vol20": 0.677,
+      "foreign_net": 5399063675,
+      "inst_net": 3182233250,
+      "score": 0.737,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한미사이언스 '케어미', 파크골프대회서 액티브 시니어 만났다",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "한미사이언스 ‘케어미’, 파크골프대회서 체험 부스…10월 '케어미' 관...",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화",
+          "risk": false
+        }
+      ],
+      "foreign_today": 1224300000,
+      "inst_today": 408100000,
+      "exchange": "KOSPI"
+    },
     {
       "code": "009420",
       "name": "한올바이오파마",
@@ -98,10 +130,10 @@
       "vol20": 0.962,
       "foreign_net": -1617071850,
       "inst_net": 9989884800,
-      "score": 0.815,
+      "score": 0.724,
       "news": [],
-      "foreign_today": 754000000,
-      "inst_today": 0,
+      "foreign_today": 522000000,
+      "inst_today": 174000000,
       "exchange": "KOSPI"
     },
     {
@@ -114,7 +146,7 @@
       "vol20": 0.606,
       "foreign_net": -29581525300,
       "inst_net": 62601575550,
-      "score": 0.759,
+      "score": 0.697,
       "news": [
         {
           "date": "11-30",
@@ -133,39 +165,7 @@
         }
       ],
       "foreign_today": 0,
-      "inst_today": 1268800000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "008930",
-      "name": "한미사이언스",
-      "close": 58300,
-      "ret5": 0.1342,
-      "ret20": 0.3766,
-      "rsi14": 64.8,
-      "vol20": 0.677,
-      "foreign_net": 5399063675,
-      "inst_net": 3182233250,
-      "score": 0.759,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "한미사이언스 '케어미', 파크골프대회서 액티브 시니어 만났다",
-          "risk": false
-        },
-        {
-          "date": "11-29",
-          "title": "한미사이언스 ‘케어미’, 파크골프대회서 체험 부스…10월 '케어미' 관...",
-          "risk": false
-        },
-        {
-          "date": "11-29",
-          "title": "한미사이언스, 오프라인 체험·온라인 기획전 연계…케어미 판촉 강화",
-          "risk": false
-        }
-      ],
-      "foreign_today": 583000000,
-      "inst_today": 116600000,
+      "inst_today": 1952000000,
       "exchange": "KOSPI"
     },
     {
@@ -178,7 +178,7 @@
       "vol20": 0.626,
       "foreign_net": -40930820750,
       "inst_net": 55452948750,
-      "score": 0.519,
+      "score": 0.526,
       "news": [
         {
           "date": "11-30",
@@ -186,46 +186,11 @@
           "risk": false
         }
       ],
-      "price": 499500,
-      "chg": 0.0173,
-      "activity": 1.43,
+      "price": 500000,
+      "chg": 0.0183,
+      "activity": 1.22,
       "foreign_today": 0,
-      "inst_today": 499500000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "278470",
-      "name": "에이피알",
-      "close": 299500,
-      "ret5": 0.2882,
-      "ret20": 0.1722,
-      "rsi14": 56.8,
-      "vol20": 0.922,
-      "foreign_net": -132349096500,
-      "inst_net": 85559882000,
-      "score": 0.167,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "에이피알, '메디큐브 맥스트리' 출시…메디컬 뷰티 시장 도약",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "에이피알, HIFU 의료기기 시장 진출…'메디큐브 맥스트리' 선봬",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "화장품에서 뷰티 기기, 이제 의료기기까지…에이피알, 세 번째 성장축",
-          "risk": false
-        }
-      ],
-      "price": 301500,
-      "chg": 0.0067,
-      "activity": 1.41,
-      "foreign_today": 0,
-      "inst_today": 301500000,
+      "inst_today": 1000000000,
       "exchange": "KOSPI"
     },
     {
@@ -248,96 +213,35 @@
       ],
       "price": 577000,
       "chg": 0.0866,
-      "activity": 5.54,
+      "activity": 4.79,
       "foreign_today": 0,
-      "inst_today": 1731000000,
+      "inst_today": 2885000000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "347700",
-      "name": "스피어",
-      "close": 24400,
-      "ret5": 0.4585,
-      "ret20": 0.2862,
-      "rsi14": 67.0,
-      "vol20": 1.447,
-      "foreign_net": 8972640735,
-      "inst_net": 13585844155,
-      "score": 0.926,
+      "code": "190510",
+      "name": "나무가",
+      "close": 18050,
+      "ret5": 0.2009,
+      "ret20": 0.0464,
+      "rsi14": 59.0,
+      "vol20": 1.369,
+      "foreign_net": 352959530,
+      "inst_net": 87986310,
+      "score": 0.961,
       "news": [
         {
           "date": "11-30",
-          "title": "유스피어, 신곡 ‘사랑타령’ 음원 일부 공개…기안84 기획·아이들 소...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "기안84, 유스피어 신곡 '사랑타령' 기획",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "기안84가 밀어주는 유스피어, 신곡 '사랑타령' 공개 임박…아이들 소연...",
+          "title": "북촌 한옥에 6m 눈사람 나무가…빈폴, 이색 팝업 열었다",
           "risk": false
         }
       ],
-      "price": 24300,
-      "chg": 0.0021,
-      "activity": 3.68,
-      "foreign_today": 243000000,
-      "inst_today": 680400000,
+      "price": 19500,
+      "chg": 0.0756,
+      "activity": 4.15,
+      "foreign_today": 1404000000,
+      "inst_today": 19500000,
       "exchange": "KOSDAQ"
-    },
-    {
-      "code": "232680",
-      "name": "라온로보틱스",
-      "close": 15220,
-      "ret5": 0.2374,
-      "ret20": 0.3042,
-      "rsi14": 69.1,
-      "vol20": 1.228,
-      "foreign_net": -1490967900,
-      "inst_net": 476432920,
-      "score": 0.87,
-      "news": [
-        {
-          "date": "11-27",
-          "title": "거래대금 703억원…라온로보틱스 1만5290원에 마감",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "휴림에이텍·라온로보틱스 회전율 31%·25%…손바뀜 활발",
-          "risk": false
-        },
-        {
-          "date": "11-27",
-          "title": "라온로보틱스·서진시스템 '불기둥'…AI 반도체 투자 확대에 장비주 불...",
-          "risk": false
-        }
-      ],
-      "price": 15430,
-      "chg": 0.0092,
-      "activity": 3.76,
-      "foreign_today": 462900000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "281820",
-      "name": "케이씨텍",
-      "close": 83800,
-      "ret5": 0.0501,
-      "ret20": -0.0199,
-      "rsi14": 52.1,
-      "vol20": 1.547,
-      "foreign_net": 1263922750,
-      "inst_net": 15126250900,
-      "score": 0.833,
-      "news": [],
-      "foreign_today": 838000000,
-      "inst_today": 586600000,
-      "exchange": "KOSPI"
     },
     {
       "code": "036540",
@@ -349,14 +253,84 @@
       "vol20": 1.404,
       "foreign_net": -4465512490,
       "inst_net": 8759753560,
-      "score": 0.778,
+      "score": 0.829,
       "news": [],
-      "price": 9000,
-      "chg": 0.0664,
-      "activity": 1.95,
-      "foreign_today": 234000000,
-      "inst_today": 423000000,
+      "price": 9080,
+      "chg": 0.0758,
+      "activity": 1.73,
+      "foreign_today": 581120000,
+      "inst_today": 608360000,
       "exchange": "KOSDAQ"
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어",
+      "close": 18830,
+      "ret5": 0.3948,
+      "ret20": -0.0162,
+      "rsi14": 62.3,
+      "vol20": 1.402,
+      "foreign_net": 6712816625,
+      "inst_net": 576942710,
+      "score": 0.816,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "지니언스 16%·라온시큐어 10%↑…한국거래소 정보 유출에 보안주 강세...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "딥페이크 범죄 막을 보안 기술 부각…라온시큐어·이스트소프트 '함박웃...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "\"AI비서·로봇에도 '신분증' 줘야\"…이정아 라온시큐어 각자대표 \"인증...",
+          "risk": false
+        }
+      ],
+      "price": 20900,
+      "chg": 0.1076,
+      "activity": 4.83,
+      "foreign_today": 418000000,
+      "inst_today": 146300000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "180640",
+      "name": "한진칼",
+      "close": 253000,
+      "ret5": 0.0675,
+      "ret20": 1.0586,
+      "rsi14": 69.4,
+      "vol20": 1.377,
+      "foreign_net": 17408144750,
+      "inst_net": 13531666250,
+      "score": 0.803,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한진칼 지분 경쟁 불씨에 급등한 주가…‘추격 매수’ 경계령",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "이기기 힘든 경영권 분쟁, 호반은 왜 한진칼 지분을 사모았나",
+          "risk": false
+        },
+        {
+          "date": "11-28",
+          "title": "한진칼 주가 최근 5거래일 상승세 25만원대 마감",
+          "risk": false
+        }
+      ],
+      "price": 268500,
+      "chg": 0.0634,
+      "activity": 0.71,
+      "foreign_today": 4833000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
     },
     {
       "code": "114800",
