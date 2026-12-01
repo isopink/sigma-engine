@@ -81,8 +81,8 @@
     ]
   },
   "intraday": {
-    "time": "11:30",
-    "pool": 420,
+    "time": "12:00",
+    "pool": 419,
     "analyzed_new": 30,
     "passed": 22,
     "kept_prep": false
@@ -98,8 +98,13 @@
       "vol20": 0.593,
       "foreign_net": 4280059319,
       "inst_net": 2446709269,
-      "score": 0.957,
+      "score": 0.94,
       "news": [
+        {
+          "date": "12-01",
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업·두산에너...",
+          "risk": false
+        },
         {
           "date": "12-01",
           "title": "[특징주] 한온시스템, 3분기 수익성 개선·수급 유입 속 3500원대 돌파",
@@ -109,18 +114,13 @@
           "date": "11-30",
           "title": "한온시스템, 이익 회복에도 보증 부담…수주 회복 시험대",
           "risk": false
-        },
-        {
-          "date": "11-29",
-          "title": "한온시스템, 印 트리톤 밸브스와 현대차·기아용 공조 부품 개발 착수",
-          "risk": false
         }
       ],
-      "price": 3490,
-      "chg": 0.0975,
-      "activity": 8.08,
-      "foreign_today": 2247560000,
-      "inst_today": 1832250000,
+      "price": 3445,
+      "chg": 0.0833,
+      "activity": 7.06,
+      "foreign_today": 2218580000,
+      "inst_today": 1808625000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.822,
+      "score": 0.827,
       "news": [
         {
           "date": "11-30",
@@ -151,11 +151,11 @@
           "risk": false
         }
       ],
-      "price": 59600,
-      "chg": 0.0586,
-      "activity": 6.53,
+      "price": 59100,
+      "chg": 0.0497,
+      "activity": 5.73,
       "foreign_today": 0,
-      "inst_today": 774800000,
+      "inst_today": 768300000,
       "exchange": "KOSPI"
     },
     {
@@ -168,7 +168,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.638,
+      "score": 0.643,
       "news": [
         {
           "date": "11-30",
@@ -190,13 +190,19 @@
       "vol20": 0.827,
       "foreign_net": 34914330300,
       "inst_net": 25086622100,
-      "score": 0.595,
-      "news": [],
-      "price": 187900,
-      "chg": 0.0279,
-      "activity": 1.31,
+      "score": 0.607,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "中 지분 25% 밑으로…포스코퓨처엠, 합작사 살릴까",
+          "risk": false
+        }
+      ],
+      "price": 188000,
+      "chg": 0.0284,
+      "activity": 1.17,
       "foreign_today": 0,
-      "inst_today": 4885400000,
+      "inst_today": 4888000000,
       "exchange": "KOSPI"
     },
     {
@@ -209,7 +215,7 @@
       "vol20": 0.921,
       "foreign_net": -108630150000,
       "inst_net": 45675430000,
-      "score": 0.552,
+      "score": 0.577,
       "news": [
         {
           "date": "12-01",
@@ -227,11 +233,11 @@
           "risk": false
         }
       ],
-      "price": 318500,
-      "chg": 0.0392,
-      "activity": 1.68,
+      "price": 316500,
+      "chg": 0.0326,
+      "activity": 1.52,
       "foreign_today": 0,
-      "inst_today": 2229500000,
+      "inst_today": 2215500000,
       "exchange": "KOSPI"
     },
     {
@@ -244,7 +250,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.472,
+      "score": 0.476,
       "news": [
         {
           "date": "12-01",
@@ -257,37 +263,12 @@
           "risk": false
         }
       ],
-      "price": 469000,
-      "chg": 0.0353,
-      "activity": 1.01,
+      "price": 471000,
+      "chg": 0.0397,
+      "activity": 0.98,
       "foreign_today": 0,
-      "inst_today": 1876000000,
+      "inst_today": 1884000000,
       "exchange": "KOSPI"
-    },
-    {
-      "code": "319400",
-      "name": "현대무벡스",
-      "close": 19600,
-      "ret5": 0.2265,
-      "ret20": 0.1469,
-      "rsi14": 62.5,
-      "vol20": 0.916,
-      "foreign_net": -14847863025,
-      "inst_net": 14439725625,
-      "score": 0.423,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
-          "risk": false
-        }
-      ],
-      "price": 19590,
-      "chg": 0.0046,
-      "activity": 2.13,
-      "foreign_today": 509340000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
     },
     {
       "code": "039490",
@@ -299,7 +280,7 @@
       "vol20": 0.798,
       "foreign_net": -95284563900,
       "inst_net": 102422993700,
-      "score": 0.423,
+      "score": 0.429,
       "news": [
         {
           "date": "12-01",
@@ -321,7 +302,7 @@
       "vol20": 0.448,
       "foreign_net": 19203757375,
       "inst_net": 3357442225,
-      "score": 0.411,
+      "score": 0.417,
       "news": [
         {
           "date": "12-01",
@@ -344,6 +325,31 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "319400",
+      "name": "현대무벡스",
+      "close": 19600,
+      "ret5": 0.2265,
+      "ret20": 0.1469,
+      "rsi14": 62.5,
+      "vol20": 0.916,
+      "foreign_net": -14847863025,
+      "inst_net": 14439725625,
+      "score": 0.411,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
+          "risk": false
+        }
+      ],
+      "price": 19560,
+      "chg": 0.0031,
+      "activity": 1.87,
+      "foreign_today": 508560000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
       "code": "071050",
       "name": "한국금융지주",
       "close": 158000,
@@ -353,7 +359,7 @@
       "vol20": 0.871,
       "foreign_net": -11705978150,
       "inst_net": 34091240450,
-      "score": 0.35,
+      "score": 0.357,
       "news": [
         {
           "date": "11-30",
@@ -361,11 +367,11 @@
           "risk": false
         }
       ],
-      "price": 157250,
-      "chg": -0.0172,
-      "activity": 2.49,
+      "price": 158300,
+      "chg": -0.0106,
+      "activity": 2.29,
       "foreign_today": 0,
-      "inst_today": 314500000,
+      "inst_today": 316600000,
       "exchange": "KOSPI"
     },
     {
@@ -378,7 +384,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.344,
+      "score": 0.345,
       "news": [
         {
           "date": "12-01",
@@ -391,11 +397,11 @@
           "risk": false
         }
       ],
-      "price": 9405,
-      "chg": 0.0201,
-      "activity": 1.92,
+      "price": 9420,
+      "chg": 0.0217,
+      "activity": 1.66,
       "foreign_today": 0,
-      "inst_today": 9405000,
+      "inst_today": 9420000,
       "exchange": "KOSDAQ"
     },
     {
@@ -408,21 +414,21 @@
       "vol20": 0.548,
       "foreign_net": -14798767900,
       "inst_net": 23820353675,
-      "score": 0.337,
+      "score": 0.333,
       "news": [
         {
           "date": "12-01",
-          "title": "NH투자증권, 두 차례 외부 해킹 공격…“피해 확산 최소화”",
+          "title": "NH투자증권도 해킹 피해…5천42명 정보 유출",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출",
+          "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "NH투자증권, 외부 해킹 공격에 고객 60명·임직원 5042명 정보 유출",
+          "title": "NH투자증권 외부 비정상 접근으로 5102명 정보 유출",
           "risk": false
         }
       ],
@@ -440,7 +446,7 @@
       "vol20": 0.677,
       "foreign_net": 10586106350,
       "inst_net": 2586709950,
-      "score": 0.276,
+      "score": 0.274,
       "news": [
         {
           "date": "12-01",
@@ -462,7 +468,7 @@
       "vol20": 0.421,
       "foreign_net": 34320988600,
       "inst_net": 11164116900,
-      "score": 0.153,
+      "score": 0.161,
       "news": [
         {
           "date": "12-01",
@@ -480,11 +486,11 @@
           "risk": false
         }
       ],
-      "price": 97600,
-      "chg": -0.0141,
-      "activity": 0.96,
+      "price": 97500,
+      "chg": -0.0152,
+      "activity": 0.88,
       "foreign_today": 0,
-      "inst_today": 97600000,
+      "inst_today": 97500000,
       "exchange": "KOSPI"
     },
     {
@@ -497,7 +503,7 @@
       "vol20": 0.737,
       "foreign_net": -27397036050,
       "inst_net": 122291649700,
-      "score": 0.092,
+      "score": 0.101,
       "news": [
         {
           "date": "12-01",
@@ -515,11 +521,11 @@
           "risk": false
         }
       ],
-      "price": 153700,
-      "chg": -0.0052,
-      "activity": 1.18,
+      "price": 153800,
+      "chg": -0.0045,
+      "activity": 1.06,
       "foreign_today": 0,
-      "inst_today": 1075900000,
+      "inst_today": 1076600000,
       "exchange": "KOSPI"
     },
     {
@@ -545,11 +551,11 @@
           "risk": false
         }
       ],
-      "price": 39850,
-      "chg": 0.11,
-      "activity": 4.9,
-      "foreign_today": 1195500000,
-      "inst_today": 2112050000,
+      "price": 39950,
+      "chg": 0.1128,
+      "activity": 4.27,
+      "foreign_today": 1198500000,
+      "inst_today": 2117350000,
       "exchange": "KOSDAQ"
     },
     {
@@ -562,7 +568,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.736,
+      "score": 0.738,
       "news": [
         {
           "date": "12-01",
@@ -575,11 +581,11 @@
           "risk": false
         }
       ],
-      "price": 25850,
-      "chg": 0.0278,
-      "activity": 3.74,
+      "price": 26150,
+      "chg": 0.0398,
+      "activity": 3.29,
       "foreign_today": 0,
-      "inst_today": 1499300000,
+      "inst_today": 1516700000,
       "exchange": "KOSDAQ"
     },
     {
@@ -592,48 +598,13 @@
       "vol20": 1.132,
       "foreign_net": -3772046700,
       "inst_net": 20127819825,
-      "score": 0.718,
+      "score": 0.708,
       "news": [],
-      "price": 53200,
-      "chg": 0.0651,
-      "activity": 2.38,
+      "price": 53100,
+      "chg": 0.0631,
+      "activity": 2.09,
       "foreign_today": 0,
-      "inst_today": 1276800000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "060720",
-      "name": "KH바텍",
-      "close": 16450,
-      "ret5": 0.7352,
-      "ret20": 0.5161,
-      "rsi14": 80.2,
-      "vol20": 1.3,
-      "foreign_net": 1581505475,
-      "inst_net": -857027300,
-      "score": 0.699,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "메리츠證 \"KH바텍, 휴머노이드·AI 데이터센터로 성장동력 확대…목표가...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "“KH바텍, 휴머노이드·AI 데이터센터로…목표가↑”-메리츠",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "KH바텍, 폴더플 스마트폰 핵심 수혜 기대…목표가 상향-메리츠증권",
-          "risk": false
-        }
-      ],
-      "price": 17180,
-      "chg": 0.0553,
-      "activity": 4.57,
-      "foreign_today": 841820000,
-      "inst_today": 34360000,
+      "inst_today": 1274400000,
       "exchange": "KOSDAQ"
     },
     {
@@ -646,7 +617,7 @@
       "vol20": 1.224,
       "foreign_net": -17617498250,
       "inst_net": 24236302300,
-      "score": 0.699,
+      "score": 0.702,
       "news": [
         {
           "date": "11-28",
@@ -654,11 +625,46 @@
           "risk": false
         }
       ],
-      "price": 118800,
-      "chg": 0.0495,
-      "activity": 2.57,
+      "price": 117400,
+      "chg": 0.0371,
+      "activity": 2.33,
       "foreign_today": 0,
-      "inst_today": 1425600000,
+      "inst_today": 1408800000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "468530",
+      "name": "프로티나",
+      "close": 69100,
+      "ret5": 0.1403,
+      "ret20": 0.4502,
+      "rsi14": 66.2,
+      "vol20": 1.196,
+      "foreign_net": -164036850,
+      "inst_net": 10307527800,
+      "score": 0.696,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "프로티나, AI 바이오파운드리 사업 확대 추진",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "[모닝 리포트] \"프로티나, 글로벌 기업과 AI 신약 개발 협력 확대\"",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "키움증권 \"프로티나, AI 신약 검증 사업 추진…월 검증 능력 25배 확대 ...",
+          "risk": false
+        }
+      ],
+      "price": 73600,
+      "chg": 0.056,
+      "activity": 1.43,
+      "foreign_today": 0,
+      "inst_today": 956800000,
       "exchange": "KOSDAQ"
     },
     {
