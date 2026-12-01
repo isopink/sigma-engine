@@ -81,8 +81,8 @@
     ]
   },
   "intraday": {
-    "time": "12:00",
-    "pool": 419,
+    "time": "12:30",
+    "pool": 421,
     "analyzed_new": 30,
     "passed": 22,
     "kept_prep": false
@@ -98,7 +98,7 @@
       "vol20": 0.593,
       "foreign_net": 4280059319,
       "inst_net": 2446709269,
-      "score": 0.94,
+      "score": 0.935,
       "news": [
         {
           "date": "12-01",
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3445,
-      "chg": 0.0833,
-      "activity": 7.06,
-      "foreign_today": 2218580000,
-      "inst_today": 1808625000,
+      "price": 3475,
+      "chg": 0.0928,
+      "activity": 6.33,
+      "foreign_today": 2237900000,
+      "inst_today": 1824375000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.827,
+      "score": 0.818,
       "news": [
         {
           "date": "11-30",
@@ -151,11 +151,11 @@
           "risk": false
         }
       ],
-      "price": 59100,
-      "chg": 0.0497,
-      "activity": 5.73,
+      "price": 59200,
+      "chg": 0.0515,
+      "activity": 5.08,
       "foreign_today": 0,
-      "inst_today": 768300000,
+      "inst_today": 769600000,
       "exchange": "KOSPI"
     },
     {
@@ -168,7 +168,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.643,
+      "score": 0.635,
       "news": [
         {
           "date": "11-30",
@@ -190,7 +190,7 @@
       "vol20": 0.827,
       "foreign_net": 34914330300,
       "inst_net": 25086622100,
-      "score": 0.607,
+      "score": 0.594,
       "news": [
         {
           "date": "12-01",
@@ -198,11 +198,41 @@
           "risk": false
         }
       ],
-      "price": 188000,
-      "chg": 0.0284,
-      "activity": 1.17,
+      "price": 188500,
+      "chg": 0.0312,
+      "activity": 1.09,
       "foreign_today": 0,
-      "inst_today": 4888000000,
+      "inst_today": 4901000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "close": 453000,
+      "ret5": 0.1766,
+      "ret20": 0.0146,
+      "rsi14": 53.7,
+      "vol20": 0.94,
+      "foreign_net": -3962470500,
+      "inst_net": 19828358750,
+      "score": 0.576,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "트럼프 가족 AI 데이터센터 투자 확대…LS ELECTRIC·HD현대일렉트릭 주...",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "모건스탠리 \"외국인 돌아오면 코스피 7000 간다?\"...HD현대일렉트릭·효...",
+          "risk": false
+        }
+      ],
+      "price": 486000,
+      "chg": 0.0728,
+      "activity": 1.31,
+      "foreign_today": 0,
+      "inst_today": 1944000000,
       "exchange": "KOSPI"
     },
     {
@@ -215,7 +245,7 @@
       "vol20": 0.921,
       "foreign_net": -108630150000,
       "inst_net": 45675430000,
-      "score": 0.577,
+      "score": 0.559,
       "news": [
         {
           "date": "12-01",
@@ -233,41 +263,11 @@
           "risk": false
         }
       ],
-      "price": 316500,
-      "chg": 0.0326,
-      "activity": 1.52,
+      "price": 317000,
+      "chg": 0.0343,
+      "activity": 1.38,
       "foreign_today": 0,
-      "inst_today": 2215500000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "267260",
-      "name": "HD현대일렉트릭",
-      "close": 453000,
-      "ret5": 0.1766,
-      "ret20": 0.0146,
-      "rsi14": 53.7,
-      "vol20": 0.94,
-      "foreign_net": -3962470500,
-      "inst_net": 19828358750,
-      "score": 0.476,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "트럼프 가족 AI 데이터센터 투자 확대…LS ELECTRIC·HD현대일렉트릭 주...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "모건스탠리 \"외국인 돌아오면 코스피 7000 간다?\"...HD현대일렉트릭·효...",
-          "risk": false
-        }
-      ],
-      "price": 471000,
-      "chg": 0.0397,
-      "activity": 0.98,
-      "foreign_today": 0,
-      "inst_today": 1884000000,
+      "inst_today": 2219000000,
       "exchange": "KOSPI"
     },
     {
@@ -280,7 +280,7 @@
       "vol20": 0.798,
       "foreign_net": -95284563900,
       "inst_net": 102422993700,
-      "score": 0.429,
+      "score": 0.424,
       "news": [
         {
           "date": "12-01",
@@ -302,7 +302,7 @@
       "vol20": 0.448,
       "foreign_net": 19203757375,
       "inst_net": 3357442225,
-      "score": 0.417,
+      "score": 0.412,
       "news": [
         {
           "date": "12-01",
@@ -334,7 +334,7 @@
       "vol20": 0.916,
       "foreign_net": -14847863025,
       "inst_net": 14439725625,
-      "score": 0.411,
+      "score": 0.406,
       "news": [
         {
           "date": "11-30",
@@ -342,10 +342,10 @@
           "risk": false
         }
       ],
-      "price": 19560,
-      "chg": 0.0031,
-      "activity": 1.87,
-      "foreign_today": 508560000,
+      "price": 19570,
+      "chg": 0.0036,
+      "activity": 1.67,
+      "foreign_today": 508820000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -359,7 +359,7 @@
       "vol20": 0.871,
       "foreign_net": -11705978150,
       "inst_net": 34091240450,
-      "score": 0.357,
+      "score": 0.382,
       "news": [
         {
           "date": "11-30",
@@ -367,11 +367,11 @@
           "risk": false
         }
       ],
-      "price": 158300,
-      "chg": -0.0106,
-      "activity": 2.29,
+      "price": 160300,
+      "chg": 0.0019,
+      "activity": 2.18,
       "foreign_today": 0,
-      "inst_today": 316600000,
+      "inst_today": 320600000,
       "exchange": "KOSPI"
     },
     {
@@ -384,7 +384,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.345,
+      "score": 0.353,
       "news": [
         {
           "date": "12-01",
@@ -397,11 +397,11 @@
           "risk": false
         }
       ],
-      "price": 9420,
-      "chg": 0.0217,
-      "activity": 1.66,
+      "price": 9450,
+      "chg": 0.0249,
+      "activity": 1.54,
       "foreign_today": 0,
-      "inst_today": 9420000,
+      "inst_today": 9450000,
       "exchange": "KOSDAQ"
     },
     {
@@ -414,21 +414,21 @@
       "vol20": 0.548,
       "foreign_net": -14798767900,
       "inst_net": 23820353675,
-      "score": 0.333,
+      "score": 0.329,
       "news": [
         {
           "date": "12-01",
-          "title": "NH투자증권도 해킹 피해…5천42명 정보 유출",
+          "title": "NH투자증권, 외부 해킹에 고객·임직원 등 5100여명 정보 유출",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
+          "title": "NH투자증권도 해킹 공격받아…5042명 개인정보 유출",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "NH투자증권 외부 비정상 접근으로 5102명 정보 유출",
+          "title": "NH투자증권, 외부 해킹…고객·임직원 5102명 정보 유출",
           "risk": false
         }
       ],
@@ -446,7 +446,7 @@
       "vol20": 0.677,
       "foreign_net": 10586106350,
       "inst_net": 2586709950,
-      "score": 0.274,
+      "score": 0.276,
       "news": [
         {
           "date": "12-01",
@@ -468,7 +468,7 @@
       "vol20": 0.421,
       "foreign_net": 34320988600,
       "inst_net": 11164116900,
-      "score": 0.161,
+      "score": 0.159,
       "news": [
         {
           "date": "12-01",
@@ -486,11 +486,11 @@
           "risk": false
         }
       ],
-      "price": 97500,
-      "chg": -0.0152,
-      "activity": 0.88,
+      "price": 97600,
+      "chg": -0.0141,
+      "activity": 0.8,
       "foreign_today": 0,
-      "inst_today": 97500000,
+      "inst_today": 97600000,
       "exchange": "KOSPI"
     },
     {
@@ -503,7 +503,7 @@
       "vol20": 0.737,
       "foreign_net": -27397036050,
       "inst_net": 122291649700,
-      "score": 0.101,
+      "score": 0.082,
       "news": [
         {
           "date": "12-01",
@@ -523,7 +523,7 @@
       ],
       "price": 153800,
       "chg": -0.0045,
-      "activity": 1.06,
+      "activity": 1.0,
       "foreign_today": 0,
       "inst_today": 1076600000,
       "exchange": "KOSPI"
@@ -551,11 +551,11 @@
           "risk": false
         }
       ],
-      "price": 39950,
-      "chg": 0.1128,
-      "activity": 4.27,
-      "foreign_today": 1198500000,
-      "inst_today": 2117350000,
+      "price": 40350,
+      "chg": 0.124,
+      "activity": 3.9,
+      "foreign_today": 1210500000,
+      "inst_today": 2138550000,
       "exchange": "KOSDAQ"
     },
     {
@@ -568,7 +568,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.738,
+      "score": 0.729,
       "news": [
         {
           "date": "12-01",
@@ -581,11 +581,11 @@
           "risk": false
         }
       ],
-      "price": 26150,
-      "chg": 0.0398,
-      "activity": 3.29,
+      "price": 26200,
+      "chg": 0.0417,
+      "activity": 2.96,
       "foreign_today": 0,
-      "inst_today": 1516700000,
+      "inst_today": 1519600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -598,38 +598,13 @@
       "vol20": 1.132,
       "foreign_net": -3772046700,
       "inst_net": 20127819825,
-      "score": 0.708,
+      "score": 0.7,
       "news": [],
-      "price": 53100,
-      "chg": 0.0631,
-      "activity": 2.09,
+      "price": 53300,
+      "chg": 0.0671,
+      "activity": 1.94,
       "foreign_today": 0,
-      "inst_today": 1274400000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "226950",
-      "name": "올릭스",
-      "close": 113300,
-      "ret5": 0.4987,
-      "ret20": 0.2066,
-      "rsi14": 68.2,
-      "vol20": 1.224,
-      "foreign_net": -17617498250,
-      "inst_net": 24236302300,
-      "score": 0.702,
-      "news": [
-        {
-          "date": "11-28",
-          "title": "비만치료제 기술이전 기대 커졌다…올릭스, 글로벌 빅파마 수요에 탄력",
-          "risk": false
-        }
-      ],
-      "price": 117400,
-      "chg": 0.0371,
-      "activity": 2.33,
-      "foreign_today": 0,
-      "inst_today": 1408800000,
+      "inst_today": 1279200000,
       "exchange": "KOSDAQ"
     },
     {
@@ -642,7 +617,7 @@
       "vol20": 1.196,
       "foreign_net": -164036850,
       "inst_net": 10307527800,
-      "score": 0.696,
+      "score": 0.688,
       "news": [
         {
           "date": "12-01",
@@ -662,9 +637,44 @@
       ],
       "price": 73600,
       "chg": 0.056,
-      "activity": 1.43,
+      "activity": 1.29,
       "foreign_today": 0,
       "inst_today": 956800000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "060720",
+      "name": "KH바텍",
+      "close": 16450,
+      "ret5": 0.7352,
+      "ret20": 0.5161,
+      "rsi14": 80.2,
+      "vol20": 1.3,
+      "foreign_net": 1581505475,
+      "inst_net": -857027300,
+      "score": 0.682,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "메리츠證 \"KH바텍, 휴머노이드·AI 데이터센터로 성장동력 확대…목표가...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "“KH바텍, 휴머노이드·AI 데이터센터로…목표가↑”-메리츠",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "KH바텍, 폴더플 스마트폰 핵심 수혜 기대…목표가 상향-메리츠증권",
+          "risk": false
+        }
+      ],
+      "price": 17030,
+      "chg": 0.0461,
+      "activity": 3.42,
+      "foreign_today": 834470000,
+      "inst_today": 34060000,
       "exchange": "KOSDAQ"
     },
     {
