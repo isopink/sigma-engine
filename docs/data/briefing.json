@@ -81,7 +81,7 @@
     ]
   },
   "intraday": {
-    "time": "12:30",
+    "time": "13:00",
     "pool": 421,
     "analyzed_new": 30,
     "passed": 22,
@@ -98,7 +98,7 @@
       "vol20": 0.593,
       "foreign_net": 4280059319,
       "inst_net": 2446709269,
-      "score": 0.935,
+      "score": 0.944,
       "news": [
         {
           "date": "12-01",
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3475,
-      "chg": 0.0928,
-      "activity": 6.33,
-      "foreign_today": 2237900000,
-      "inst_today": 1824375000,
+      "price": 3465,
+      "chg": 0.0896,
+      "activity": 5.78,
+      "foreign_today": 2231460000,
+      "inst_today": 1819125000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.818,
+      "score": 0.809,
       "news": [
         {
           "date": "11-30",
@@ -151,11 +151,11 @@
           "risk": false
         }
       ],
-      "price": 59200,
-      "chg": 0.0515,
-      "activity": 5.08,
+      "price": 58600,
+      "chg": 0.0409,
+      "activity": 4.71,
       "foreign_today": 0,
-      "inst_today": 769600000,
+      "inst_today": 761800000,
       "exchange": "KOSPI"
     },
     {
@@ -168,8 +168,13 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.635,
+      "score": 0.629,
       "news": [
+        {
+          "date": "12-01",
+          "title": "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
+          "risk": false
+        },
         {
           "date": "11-30",
           "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
@@ -178,31 +183,6 @@
       ],
       "foreign_today": 2192400000,
       "inst_today": 0,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "003670",
-      "name": "포스코퓨처엠",
-      "close": 182700,
-      "ret5": 0.1926,
-      "ret20": 0.0823,
-      "rsi14": 57.7,
-      "vol20": 0.827,
-      "foreign_net": 34914330300,
-      "inst_net": 25086622100,
-      "score": 0.594,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "中 지분 25% 밑으로…포스코퓨처엠, 합작사 살릴까",
-          "risk": false
-        }
-      ],
-      "price": 188500,
-      "chg": 0.0312,
-      "activity": 1.09,
-      "foreign_today": 0,
-      "inst_today": 4901000000,
       "exchange": "KOSPI"
     },
     {
@@ -215,7 +195,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.576,
+      "score": 0.59,
       "news": [
         {
           "date": "12-01",
@@ -228,11 +208,36 @@
           "risk": false
         }
       ],
-      "price": 486000,
-      "chg": 0.0728,
-      "activity": 1.31,
+      "price": 489000,
+      "chg": 0.0795,
+      "activity": 1.35,
       "foreign_today": 0,
-      "inst_today": 1944000000,
+      "inst_today": 1956000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "close": 182700,
+      "ret5": 0.1926,
+      "ret20": 0.0823,
+      "rsi14": 57.7,
+      "vol20": 0.827,
+      "foreign_net": 34914330300,
+      "inst_net": 25086622100,
+      "score": 0.579,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "中 지분 25% 밑으로…포스코퓨처엠, 합작사 살릴까",
+          "risk": false
+        }
+      ],
+      "price": 188000,
+      "chg": 0.0284,
+      "activity": 1.01,
+      "foreign_today": 0,
+      "inst_today": 4888000000,
       "exchange": "KOSPI"
     },
     {
@@ -245,7 +250,7 @@
       "vol20": 0.921,
       "foreign_net": -108630150000,
       "inst_net": 45675430000,
-      "score": 0.559,
+      "score": 0.579,
       "news": [
         {
           "date": "12-01",
@@ -263,11 +268,11 @@
           "risk": false
         }
       ],
-      "price": 317000,
-      "chg": 0.0343,
-      "activity": 1.38,
+      "price": 323000,
+      "chg": 0.0538,
+      "activity": 1.41,
       "foreign_today": 0,
-      "inst_today": 2219000000,
+      "inst_today": 2261000000,
       "exchange": "KOSPI"
     },
     {
@@ -280,7 +285,7 @@
       "vol20": 0.798,
       "foreign_net": -95284563900,
       "inst_net": 102422993700,
-      "score": 0.424,
+      "score": 0.416,
       "news": [
         {
           "date": "12-01",
@@ -302,7 +307,7 @@
       "vol20": 0.448,
       "foreign_net": 19203757375,
       "inst_net": 3357442225,
-      "score": 0.412,
+      "score": 0.404,
       "news": [
         {
           "date": "12-01",
@@ -334,7 +339,7 @@
       "vol20": 0.916,
       "foreign_net": -14847863025,
       "inst_net": 14439725625,
-      "score": 0.406,
+      "score": 0.388,
       "news": [
         {
           "date": "11-30",
@@ -342,10 +347,10 @@
           "risk": false
         }
       ],
-      "price": 19570,
-      "chg": 0.0036,
-      "activity": 1.67,
-      "foreign_today": 508820000,
+      "price": 19490,
+      "chg": -0.0005,
+      "activity": 1.56,
+      "foreign_today": 506740000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -359,7 +364,7 @@
       "vol20": 0.871,
       "foreign_net": -11705978150,
       "inst_net": 34091240450,
-      "score": 0.382,
+      "score": 0.376,
       "news": [
         {
           "date": "11-30",
@@ -367,11 +372,43 @@
           "risk": false
         }
       ],
-      "price": 160300,
-      "chg": 0.0019,
-      "activity": 2.18,
+      "price": 160600,
+      "chg": 0.0038,
+      "activity": 2.08,
       "foreign_today": 0,
-      "inst_today": 320600000,
+      "inst_today": 321200000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "005940",
+      "name": "NH투자증권",
+      "close": 25300,
+      "ret5": 0.1632,
+      "ret20": 0.039,
+      "rsi14": 61.5,
+      "vol20": 0.548,
+      "foreign_net": -14798767900,
+      "inst_net": 23820353675,
+      "score": 0.331,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "NH투자증권 해킹 피해...임직원 5천42명·고객 60명 정보 유출",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "NH투자증권 해킹...고객·임직원 5102명 정보 유출",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "NH투자증권도 뚫렸다…이용자·임직원 등 5102명 정보 유출",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 455400000,
       "exchange": "KOSPI"
     },
     {
@@ -384,7 +421,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.353,
+      "score": 0.309,
       "news": [
         {
           "date": "12-01",
@@ -397,44 +434,12 @@
           "risk": false
         }
       ],
-      "price": 9450,
-      "chg": 0.0249,
-      "activity": 1.54,
+      "price": 9410,
+      "chg": 0.0206,
+      "activity": 1.4,
       "foreign_today": 0,
-      "inst_today": 9450000,
+      "inst_today": 9410000,
       "exchange": "KOSDAQ"
-    },
-    {
-      "code": "005940",
-      "name": "NH투자증권",
-      "close": 25300,
-      "ret5": 0.1632,
-      "ret20": 0.039,
-      "rsi14": 61.5,
-      "vol20": 0.548,
-      "foreign_net": -14798767900,
-      "inst_net": 23820353675,
-      "score": 0.329,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "NH투자증권, 외부 해킹에 고객·임직원 등 5100여명 정보 유출",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "NH투자증권도 해킹 공격받아…5042명 개인정보 유출",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "NH투자증권, 외부 해킹…고객·임직원 5102명 정보 유출",
-          "risk": false
-        }
-      ],
-      "foreign_today": 0,
-      "inst_today": 455400000,
-      "exchange": "KOSPI"
     },
     {
       "code": "008930",
@@ -446,7 +451,7 @@
       "vol20": 0.677,
       "foreign_net": 10586106350,
       "inst_net": 2586709950,
-      "score": 0.276,
+      "score": 0.27,
       "news": [
         {
           "date": "12-01",
@@ -468,7 +473,7 @@
       "vol20": 0.421,
       "foreign_net": 34320988600,
       "inst_net": 11164116900,
-      "score": 0.159,
+      "score": 0.152,
       "news": [
         {
           "date": "12-01",
@@ -486,11 +491,11 @@
           "risk": false
         }
       ],
-      "price": 97600,
-      "chg": -0.0141,
-      "activity": 0.8,
+      "price": 97800,
+      "chg": -0.0121,
+      "activity": 0.74,
       "foreign_today": 0,
-      "inst_today": 97600000,
+      "inst_today": 97800000,
       "exchange": "KOSPI"
     },
     {
@@ -503,7 +508,7 @@
       "vol20": 0.737,
       "foreign_net": -27397036050,
       "inst_net": 122291649700,
-      "score": 0.082,
+      "score": 0.067,
       "news": [
         {
           "date": "12-01",
@@ -521,11 +526,11 @@
           "risk": false
         }
       ],
-      "price": 153800,
-      "chg": -0.0045,
-      "activity": 1.0,
+      "price": 153300,
+      "chg": -0.0078,
+      "activity": 0.94,
       "foreign_today": 0,
-      "inst_today": 1076600000,
+      "inst_today": 1073100000,
       "exchange": "KOSPI"
     },
     {
@@ -551,11 +556,11 @@
           "risk": false
         }
       ],
-      "price": 40350,
-      "chg": 0.124,
-      "activity": 3.9,
-      "foreign_today": 1210500000,
-      "inst_today": 2138550000,
+      "price": 40050,
+      "chg": 0.1156,
+      "activity": 3.48,
+      "foreign_today": 1201500000,
+      "inst_today": 2122650000,
       "exchange": "KOSDAQ"
     },
     {
@@ -568,7 +573,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.729,
+      "score": 0.73,
       "news": [
         {
           "date": "12-01",
@@ -581,30 +586,11 @@
           "risk": false
         }
       ],
-      "price": 26200,
-      "chg": 0.0417,
-      "activity": 2.96,
+      "price": 26000,
+      "chg": 0.0338,
+      "activity": 2.68,
       "foreign_today": 0,
-      "inst_today": 1519600000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "456160",
-      "name": "지투지바이오",
-      "close": 50200,
-      "ret5": 0.2725,
-      "ret20": 0.3906,
-      "rsi14": 68.8,
-      "vol20": 1.132,
-      "foreign_net": -3772046700,
-      "inst_net": 20127819825,
-      "score": 0.7,
-      "news": [],
-      "price": 53300,
-      "chg": 0.0671,
-      "activity": 1.94,
-      "foreign_today": 0,
-      "inst_today": 1279200000,
+      "inst_today": 1508000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -617,7 +603,7 @@
       "vol20": 1.196,
       "foreign_net": -164036850,
       "inst_net": 10307527800,
-      "score": 0.688,
+      "score": 0.702,
       "news": [
         {
           "date": "12-01",
@@ -635,12 +621,47 @@
           "risk": false
         }
       ],
-      "price": 73600,
-      "chg": 0.056,
-      "activity": 1.29,
+      "price": 74000,
+      "chg": 0.0617,
+      "activity": 1.22,
       "foreign_today": 0,
-      "inst_today": 956800000,
+      "inst_today": 962000000,
       "exchange": "KOSDAQ"
+    },
+    {
+      "code": "307950",
+      "name": "현대오토에버",
+      "close": 390500,
+      "ret5": 0.3848,
+      "ret20": 0.2658,
+      "rsi14": 65.2,
+      "vol20": 1.109,
+      "foreign_net": -25090628500,
+      "inst_net": 57698517000,
+      "score": 0.702,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "플랫폼 선점경쟁 앞두고…현대오토에버, 로봇 R&D 강화",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "현대오토에버, 매출 16% 늘었지만 이익 제자리…그룹 의존 과제",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "현대오토에버 38만8500원…3분기 매출 늘고 이익 줄어",
+          "risk": false
+        }
+      ],
+      "price": 395000,
+      "chg": 0.0167,
+      "activity": 1.86,
+      "foreign_today": 3950000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
     },
     {
       "code": "060720",
@@ -652,7 +673,7 @@
       "vol20": 1.3,
       "foreign_net": 1581505475,
       "inst_net": -857027300,
-      "score": 0.682,
+      "score": 0.685,
       "news": [
         {
           "date": "12-01",
@@ -670,11 +691,11 @@
           "risk": false
         }
       ],
-      "price": 17030,
-      "chg": 0.0461,
-      "activity": 3.42,
-      "foreign_today": 834470000,
-      "inst_today": 34060000,
+      "price": 17040,
+      "chg": 0.0467,
+      "activity": 3.08,
+      "foreign_today": 834960000,
+      "inst_today": 34080000,
       "exchange": "KOSDAQ"
     },
     {
