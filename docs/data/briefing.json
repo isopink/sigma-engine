@@ -81,36 +81,46 @@
     ]
   },
   "intraday": {
-    "time": "10:00",
-    "pool": 372,
+    "time": "10:30",
+    "pool": 375,
     "analyzed_new": 30,
-    "passed": 15,
+    "passed": 17,
     "kept_prep": false
   },
   "candidates": [
     {
-      "code": "003670",
-      "name": "포스코퓨처엠",
-      "close": 182700,
-      "ret5": 0.1926,
-      "ret20": 0.0823,
-      "rsi14": 57.7,
-      "vol20": 0.827,
-      "foreign_net": 34914330300,
-      "inst_net": 25086622100,
-      "score": 0.596,
+      "code": "454910",
+      "name": "두산로보틱스",
+      "close": 56500,
+      "ret5": 0.1734,
+      "ret20": 0.0071,
+      "rsi14": 54.5,
+      "vol20": 0.77,
+      "foreign_net": -6605265975,
+      "inst_net": 10559465275,
+      "score": 0.839,
       "news": [
         {
           "date": "11-30",
-          "title": "포스코퓨처엠 18만1400원…삼성SDI 공급계약 일부 LFP로 전환",
+          "title": "두산로보틱스, 美 생산시설 4배 확장 '솔루션사업' 승부",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "두산로보틱스 장중 5만6000원…3분기 매출 약 162억원",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "두산로보틱스, 북미 자동화 솔루션으로 외형 키웠지만…흑자 전환은 '숙...",
           "risk": false
         }
       ],
-      "price": 188200,
-      "chg": 0.0295,
-      "activity": 2.12,
+      "price": 60300,
+      "chg": 0.071,
+      "activity": 9.28,
       "foreign_today": 0,
-      "inst_today": 3952200000,
+      "inst_today": 361800000,
       "exchange": "KOSPI"
     },
     {
@@ -123,7 +133,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.596,
+      "score": 0.636,
       "news": [
         {
           "date": "11-30",
@@ -136,30 +146,28 @@
       "exchange": "KOSPI"
     },
     {
-      "code": "018880",
-      "name": "한온시스템",
-      "close": 3205,
-      "ret5": 0.1014,
-      "ret20": -0.0997,
-      "rsi14": 49.3,
-      "vol20": 0.593,
-      "foreign_net": 4280059319,
-      "inst_net": 2446709269,
-      "score": 0.404,
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "close": 182700,
+      "ret5": 0.1926,
+      "ret20": 0.0823,
+      "rsi14": 57.7,
+      "vol20": 0.827,
+      "foreign_net": 34914330300,
+      "inst_net": 25086622100,
+      "score": 0.61,
       "news": [
         {
           "date": "11-30",
-          "title": "한온시스템, 이익 회복에도 보증 부담…수주 회복 시험대",
-          "risk": false
-        },
-        {
-          "date": "11-29",
-          "title": "한온시스템, 印 트리톤 밸브스와 현대차·기아용 공조 부품 개발 착수",
+          "title": "포스코퓨처엠 18만1400원…삼성SDI 공급계약 일부 LFP로 전환",
           "risk": false
         }
       ],
-      "foreign_today": 246785000,
-      "inst_today": 137815000,
+      "price": 187400,
+      "chg": 0.0252,
+      "activity": 1.73,
+      "foreign_today": 0,
+      "inst_today": 3935400000,
       "exchange": "KOSPI"
     },
     {
@@ -172,7 +180,7 @@
       "vol20": 0.798,
       "foreign_net": -95284563900,
       "inst_net": 102422993700,
-      "score": 0.394,
+      "score": 0.424,
       "news": [
         {
           "date": "12-01",
@@ -185,6 +193,33 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "011200",
+      "name": "HMM",
+      "close": 22750,
+      "ret5": 0.0706,
+      "ret20": -0.036,
+      "rsi14": 56.4,
+      "vol20": 0.448,
+      "foreign_net": 19203757375,
+      "inst_net": 3357442225,
+      "score": 0.407,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "HMM, 성평등 우수기업으로 성평등가족부 장관상 수상",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "HMM, 성평등 우수기업 장관상 수상",
+          "risk": false
+        }
+      ],
+      "foreign_today": 819000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "032820",
       "name": "우리기술",
       "close": 9290,
@@ -194,7 +229,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.374,
+      "score": 0.407,
       "news": [
         {
           "date": "12-01",
@@ -207,11 +242,11 @@
           "risk": false
         }
       ],
-      "price": 9410,
-      "chg": 0.0206,
-      "activity": 3.5,
+      "price": 9340,
+      "chg": 0.013,
+      "activity": 2.83,
       "foreign_today": 0,
-      "inst_today": 9410000,
+      "inst_today": 9340000,
       "exchange": "KOSDAQ"
     },
     {
@@ -224,7 +259,7 @@
       "vol20": 0.916,
       "foreign_net": -14847863025,
       "inst_net": 14439725625,
-      "score": 0.374,
+      "score": 0.407,
       "news": [
         {
           "date": "11-30",
@@ -232,12 +267,39 @@
           "risk": false
         }
       ],
-      "price": 19660,
-      "chg": 0.0082,
-      "activity": 3.38,
-      "foreign_today": 393200000,
+      "price": 19520,
+      "chg": 0.001,
+      "activity": 2.8,
+      "foreign_today": 390400000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
+    },
+    {
+      "code": "005940",
+      "name": "NH투자증권",
+      "close": 25300,
+      "ret5": 0.1632,
+      "ret20": 0.039,
+      "rsi14": 61.5,
+      "vol20": 0.548,
+      "foreign_net": -14798767900,
+      "inst_net": 23820353675,
+      "score": 0.347,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "NH투자증권, 회사채 줄이고 정책금융채 늘렸다…순익 변동성 관리",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "하나증권 \"증안펀드 확대에 증권주 반등 여력, NH투자증권 삼성증권 주...",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 253000000,
+      "exchange": "KOSPI"
     },
     {
       "code": "267260",
@@ -249,7 +311,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.253,
+      "score": 0.254,
       "news": [
         {
           "date": "12-01",
@@ -294,11 +356,11 @@
           "risk": false
         }
       ],
-      "price": 152600,
-      "chg": -0.0123,
-      "activity": 1.85,
+      "price": 152500,
+      "chg": -0.0129,
+      "activity": 1.53,
       "foreign_today": 0,
-      "inst_today": 305200000,
+      "inst_today": 305000000,
       "exchange": "KOSPI"
     },
     {
@@ -319,11 +381,11 @@
           "risk": false
         }
       ],
-      "price": 40600,
-      "chg": 0.1309,
-      "activity": 8.55,
-      "foreign_today": 933800000,
-      "inst_today": 2273600000,
+      "price": 39250,
+      "chg": 0.0933,
+      "activity": 6.83,
+      "foreign_today": 902750000,
+      "inst_today": 2198000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -336,7 +398,7 @@
       "vol20": 1.314,
       "foreign_net": -293335220,
       "inst_net": -18127190,
-      "score": 0.818,
+      "score": 0.856,
       "news": [
         {
           "date": "11-30",
@@ -354,10 +416,10 @@
           "risk": false
         }
       ],
-      "price": 11700,
-      "chg": 0.055,
-      "activity": 4.64,
-      "foreign_today": 737100000,
+      "price": 11710,
+      "chg": 0.0559,
+      "activity": 3.5,
+      "foreign_today": 737730000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -371,7 +433,7 @@
       "vol20": 1.3,
       "foreign_net": 1581505475,
       "inst_net": -857027300,
-      "score": 0.768,
+      "score": 0.797,
       "news": [
         {
           "date": "12-01",
@@ -389,46 +451,46 @@
           "risk": false
         }
       ],
-      "price": 17010,
-      "chg": 0.0448,
-      "activity": 9.08,
-      "foreign_today": 612360000,
-      "inst_today": 17010000,
+      "price": 17120,
+      "chg": 0.0516,
+      "activity": 6.89,
+      "foreign_today": 616320000,
+      "inst_today": 17120000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "104620",
-      "name": "노랑풍선",
-      "close": 4415,
-      "ret5": -0.0526,
-      "ret20": 0.6629,
-      "rsi14": 67.4,
-      "vol20": 1.331,
-      "foreign_net": 211971223,
-      "inst_net": -104799045,
-      "score": 0.717,
+      "code": "468530",
+      "name": "프로티나",
+      "close": 69100,
+      "ret5": 0.1403,
+      "ret20": 0.4502,
+      "rsi14": 66.2,
+      "vol20": 1.196,
+      "foreign_net": -164036850,
+      "inst_net": 10307527800,
+      "score": 0.754,
       "news": [
         {
-          "date": "11-30",
-          "title": "연말 훈풍 불어넣는 ‘상생 여행’… 노랑풍선, 행복얼라이언스와 함께...",
+          "date": "12-01",
+          "title": "프로티나, AI 바이오파운드리 사업 확대 추진",
           "risk": false
         },
         {
-          "date": "11-30",
-          "title": "노랑풍선, 행복얼라이언스와 결식우려아동 지원 물품 포장 및 응원 손편...",
+          "date": "12-01",
+          "title": "[모닝 리포트] \"프로티나, 글로벌 기업과 AI 신약 개발 협력 확대\"",
           "risk": false
         },
         {
-          "date": "11-30",
-          "title": "노랑풍선, 행복얼라이언스와 결식우려아동 위한 연말 봉사활동",
+          "date": "12-01",
+          "title": "키움증권 \"프로티나, AI 신약 검증 사업 추진…월 검증 능력 25배 확대 ...",
           "risk": false
         }
       ],
-      "price": 4595,
-      "chg": 0.0467,
-      "activity": 3.56,
-      "foreign_today": 385980000,
-      "inst_today": 0,
+      "price": 73900,
+      "chg": 0.0603,
+      "activity": 2.11,
+      "foreign_today": 0,
+      "inst_today": 591200000,
       "exchange": "KOSDAQ"
     },
     {
@@ -441,7 +503,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.657,
+      "score": 0.686,
       "news": [
         {
           "date": "12-01",
@@ -454,11 +516,11 @@
           "risk": false
         }
       ],
-      "price": 26150,
-      "chg": 0.0398,
-      "activity": 6.01,
+      "price": 26350,
+      "chg": 0.0477,
+      "activity": 5.22,
       "foreign_today": 0,
-      "inst_today": 627600000,
+      "inst_today": 632400000,
       "exchange": "KOSDAQ"
     },
     {
