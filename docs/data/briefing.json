@@ -81,8 +81,8 @@
     ]
   },
   "intraday": {
-    "time": "14:45",
-    "pool": 453,
+    "time": "15:00",
+    "pool": 454,
     "analyzed_new": 30,
     "passed": 22,
     "kept_prep": false
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3475,
-      "chg": 0.0928,
-      "activity": 4.64,
-      "foreign_today": 1351775000,
-      "inst_today": 4781600000,
+      "price": 3460,
+      "chg": 0.0881,
+      "activity": 4.48,
+      "foreign_today": 1345940000,
+      "inst_today": 4760960000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.942,
+      "score": 0.953,
       "news": [
         {
           "date": "12-01",
@@ -151,11 +151,11 @@
           "risk": false
         }
       ],
-      "price": 59400,
-      "chg": 0.0551,
-      "activity": 3.71,
+      "price": 59300,
+      "chg": 0.0533,
+      "activity": 3.63,
       "foreign_today": 0,
-      "inst_today": 2732400000,
+      "inst_today": 2727800000,
       "exchange": "KOSPI"
     },
     {
@@ -168,7 +168,7 @@
       "vol20": 0.921,
       "foreign_net": -108630150000,
       "inst_net": 45675430000,
-      "score": 0.82,
+      "score": 0.833,
       "news": [
         {
           "date": "12-01",
@@ -186,11 +186,11 @@
           "risk": false
         }
       ],
-      "price": 330000,
-      "chg": 0.0767,
-      "activity": 1.47,
+      "price": 329000,
+      "chg": 0.0734,
+      "activity": 1.46,
       "foreign_today": 0,
-      "inst_today": 10230000000,
+      "inst_today": 10199000000,
       "exchange": "KOSPI"
     },
     {
@@ -203,7 +203,7 @@
       "vol20": 0.827,
       "foreign_net": 34914330300,
       "inst_net": 25086622100,
-      "score": 0.693,
+      "score": 0.688,
       "news": [
         {
           "date": "12-01",
@@ -216,11 +216,11 @@
           "risk": false
         }
       ],
-      "price": 187800,
-      "chg": 0.0274,
-      "activity": 0.9,
+      "price": 186900,
+      "chg": 0.0224,
+      "activity": 0.89,
       "foreign_today": 0,
-      "inst_today": 10704600000,
+      "inst_today": 10653300000,
       "exchange": "KOSPI"
     },
     {
@@ -233,7 +233,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.63,
+      "score": 0.635,
       "news": [
         {
           "date": "12-01",
@@ -260,7 +260,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.508,
+      "score": 0.516,
       "news": [
         {
           "date": "12-01",
@@ -273,11 +273,11 @@
           "risk": false
         }
       ],
-      "price": 486000,
-      "chg": 0.0728,
+      "price": 485500,
+      "chg": 0.0717,
       "activity": 1.38,
       "foreign_today": 0,
-      "inst_today": 486000000,
+      "inst_today": 485500000,
       "exchange": "KOSPI"
     },
     {
@@ -290,7 +290,7 @@
       "vol20": 0.798,
       "foreign_net": -95284563900,
       "inst_net": 102422993700,
-      "score": 0.487,
+      "score": 0.495,
       "news": [
         {
           "date": "12-01",
@@ -312,7 +312,7 @@
       "vol20": 0.871,
       "foreign_net": -11705978150,
       "inst_net": 34091240450,
-      "score": 0.429,
+      "score": 0.443,
       "news": [
         {
           "date": "11-30",
@@ -320,11 +320,11 @@
           "risk": false
         }
       ],
-      "price": 161200,
-      "chg": 0.0075,
-      "activity": 1.96,
+      "price": 161000,
+      "chg": 0.0063,
+      "activity": 1.95,
       "foreign_today": 0,
-      "inst_today": 644800000,
+      "inst_today": 644000000,
       "exchange": "KOSPI"
     },
     {
@@ -337,7 +337,7 @@
       "vol20": 0.916,
       "foreign_net": -14847863025,
       "inst_net": 14439725625,
-      "score": 0.402,
+      "score": 0.406,
       "news": [
         {
           "date": "11-30",
@@ -345,10 +345,10 @@
           "risk": false
         }
       ],
-      "price": 19700,
-      "chg": 0.0103,
-      "activity": 1.35,
-      "foreign_today": 748600000,
+      "price": 19590,
+      "chg": 0.0046,
+      "activity": 1.32,
+      "foreign_today": 744420000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -362,7 +362,7 @@
       "vol20": 0.448,
       "foreign_net": 19203757375,
       "inst_net": 3357442225,
-      "score": 0.392,
+      "score": 0.396,
       "news": [
         {
           "date": "12-01",
@@ -416,21 +416,21 @@
       "vol20": 0.548,
       "foreign_net": -14798767900,
       "inst_net": 23820353675,
-      "score": 0.28,
+      "score": 0.292,
       "news": [
         {
           "date": "12-01",
-          "title": "NH투자증권, 홍성군에 냉장고 53대…올해 356대 지원",
+          "title": "NH투자증권, 홍성군에 냉장고 53대 전달…올해 8개 군 356대 지원",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "NH투자증권도 해킹 공격…임직원 등 5102명 정보 유출",
+          "title": "NH투자증권까지 해킹…5102명 정보 유출",
           "risk": false
         },
         {
           "date": "12-01",
-          "title": "금융권 왜 이러나..NH투자증권 해킹 개인정보 유출",
+          "title": "NH투자증권, 홍성군에 냉장고 53대 전달…올해 농촌마을 지원사업 마무...",
           "risk": false
         }
       ],
@@ -448,7 +448,7 @@
       "vol20": 0.421,
       "foreign_net": 34320988600,
       "inst_net": 11164116900,
-      "score": 0.201,
+      "score": 0.198,
       "news": [
         {
           "date": "12-01",
@@ -466,11 +466,11 @@
           "risk": false
         }
       ],
-      "price": 98400,
-      "chg": -0.0061,
-      "activity": 0.63,
+      "price": 98600,
+      "chg": -0.004,
+      "activity": 0.68,
       "foreign_today": 0,
-      "inst_today": 196800000,
+      "inst_today": 197200000,
       "exchange": "KOSPI"
     },
     {
@@ -483,7 +483,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.19,
+      "score": 0.193,
       "news": [
         {
           "date": "12-01",
@@ -510,7 +510,7 @@
       "vol20": 0.737,
       "foreign_net": -27397036050,
       "inst_net": 122291649700,
-      "score": 0.132,
+      "score": 0.141,
       "news": [
         {
           "date": "12-01",
@@ -528,11 +528,11 @@
           "risk": false
         }
       ],
-      "price": 153600,
-      "chg": -0.0058,
-      "activity": 0.81,
+      "price": 153500,
+      "chg": -0.0065,
+      "activity": 0.8,
       "foreign_today": 0,
-      "inst_today": 2457600000,
+      "inst_today": 2456000000,
       "exchange": "KOSPI"
     },
     {
@@ -545,19 +545,43 @@
       "vol20": 1.499,
       "foreign_net": -2772388275,
       "inst_net": 5363589300,
-      "score": 0.894,
+      "score": 0.896,
       "news": [
+        {
+          "date": "12-01",
+          "title": "코세스·사피엔반도체 '덩실덩실'… 차세대 디스플레이 시장 확대 박차",
+          "risk": false
+        },
         {
           "date": "12-01",
           "title": "코세스 영업이익 410% 급증…첨단 패키징 장비주 매수 '덩실덩실'",
           "risk": false
         }
       ],
-      "price": 39800,
-      "chg": 0.1086,
-      "activity": 3.27,
+      "price": 39550,
+      "chg": 0.1017,
+      "activity": 3.19,
       "foreign_today": 0,
-      "inst_today": 1512400000,
+      "inst_today": 1502900000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "456160",
+      "name": "지투지바이오",
+      "close": 50200,
+      "ret5": 0.2725,
+      "ret20": 0.3906,
+      "rsi14": 68.8,
+      "vol20": 1.132,
+      "foreign_net": -3772046700,
+      "inst_net": 20127819825,
+      "score": 0.786,
+      "news": [],
+      "price": 51700,
+      "chg": 0.035,
+      "activity": 1.54,
+      "foreign_today": 0,
+      "inst_today": 3050300000,
       "exchange": "KOSDAQ"
     },
     {
@@ -570,7 +594,7 @@
       "vol20": 1.224,
       "foreign_net": -17617498250,
       "inst_net": 24236302300,
-      "score": 0.783,
+      "score": 0.786,
       "news": [
         {
           "date": "11-28",
@@ -578,11 +602,11 @@
           "risk": false
         }
       ],
-      "price": 115500,
-      "chg": 0.0203,
+      "price": 113600,
+      "chg": 0.0035,
       "activity": 1.71,
       "foreign_today": 0,
-      "inst_today": 4389000000,
+      "inst_today": 4316800000,
       "exchange": "KOSDAQ"
     },
     {
@@ -595,7 +619,7 @@
       "vol20": 1.196,
       "foreign_net": -164036850,
       "inst_net": 10307527800,
-      "score": 0.778,
+      "score": 0.766,
       "news": [
         {
           "date": "12-01",
@@ -613,30 +637,11 @@
           "risk": false
         }
       ],
-      "price": 72900,
-      "chg": 0.0459,
-      "activity": 1.06,
+      "price": 71100,
+      "chg": 0.0201,
+      "activity": 1.07,
       "foreign_today": 0,
-      "inst_today": 2624400000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "456160",
-      "name": "지투지바이오",
-      "close": 50200,
-      "ret5": 0.2725,
-      "ret20": 0.3906,
-      "rsi14": 68.8,
-      "vol20": 1.132,
-      "foreign_net": -3772046700,
-      "inst_net": 20127819825,
-      "score": 0.772,
-      "news": [],
-      "price": 52300,
-      "chg": 0.047,
-      "activity": 1.57,
-      "foreign_today": 0,
-      "inst_today": 3085700000,
+      "inst_today": 2559600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -649,7 +654,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.73,
+      "score": 0.74,
       "news": [
         {
           "date": "12-01",
@@ -662,11 +667,11 @@
           "risk": false
         }
       ],
-      "price": 26300,
-      "chg": 0.0457,
-      "activity": 2.23,
+      "price": 26200,
+      "chg": 0.0417,
+      "activity": 2.17,
       "foreign_today": 0,
-      "inst_today": 2524800000,
+      "inst_today": 2515200000,
       "exchange": "KOSDAQ"
     },
     {
