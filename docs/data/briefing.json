@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "10:30",
-    "pool": 375,
+    "time": "11:00",
+    "pool": 374,
     "analyzed_new": 30,
-    "passed": 17,
+    "passed": 18,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.839,
+      "score": 0.8,
       "news": [
         {
           "date": "11-30",
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 60300,
-      "chg": 0.071,
-      "activity": 9.28,
+      "price": 60100,
+      "chg": 0.0675,
+      "activity": 7.82,
       "foreign_today": 0,
-      "inst_today": 361800000,
+      "inst_today": 360600000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.636,
+      "score": 0.632,
       "news": [
         {
           "date": "11-30",
@@ -155,7 +155,7 @@
       "vol20": 0.827,
       "foreign_net": 34914330300,
       "inst_net": 25086622100,
-      "score": 0.61,
+      "score": 0.6,
       "news": [
         {
           "date": "11-30",
@@ -163,11 +163,11 @@
           "risk": false
         }
       ],
-      "price": 187400,
-      "chg": 0.0252,
-      "activity": 1.73,
+      "price": 187600,
+      "chg": 0.0263,
+      "activity": 1.48,
       "foreign_today": 0,
-      "inst_today": 3935400000,
+      "inst_today": 3939600000,
       "exchange": "KOSPI"
     },
     {
@@ -193,6 +193,31 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "319400",
+      "name": "현대무벡스",
+      "close": 19600,
+      "ret5": 0.2265,
+      "ret20": 0.1469,
+      "rsi14": 62.5,
+      "vol20": 0.916,
+      "foreign_net": -14847863025,
+      "inst_net": 14439725625,
+      "score": 0.416,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
+          "risk": false
+        }
+      ],
+      "price": 19700,
+      "chg": 0.0103,
+      "activity": 2.49,
+      "foreign_today": 394000000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
       "code": "011200",
       "name": "HMM",
       "close": 22750,
@@ -202,7 +227,7 @@
       "vol20": 0.448,
       "foreign_net": 19203757375,
       "inst_net": 3357442225,
-      "score": 0.407,
+      "score": 0.392,
       "news": [
         {
           "date": "12-01",
@@ -229,7 +254,7 @@
       "vol20": 0.858,
       "foreign_net": 2998070125,
       "inst_net": 7823471740,
-      "score": 0.407,
+      "score": 0.368,
       "news": [
         {
           "date": "12-01",
@@ -242,36 +267,11 @@
           "risk": false
         }
       ],
-      "price": 9340,
-      "chg": 0.013,
-      "activity": 2.83,
+      "price": 9400,
+      "chg": 0.0195,
+      "activity": 2.29,
       "foreign_today": 0,
-      "inst_today": 9340000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "319400",
-      "name": "현대무벡스",
-      "close": 19600,
-      "ret5": 0.2265,
-      "ret20": 0.1469,
-      "rsi14": 62.5,
-      "vol20": 0.916,
-      "foreign_net": -14847863025,
-      "inst_net": 14439725625,
-      "score": 0.407,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
-          "risk": false
-        }
-      ],
-      "price": 19520,
-      "chg": 0.001,
-      "activity": 2.8,
-      "foreign_today": 390400000,
-      "inst_today": 0,
+      "inst_today": 9400000,
       "exchange": "KOSDAQ"
     },
     {
@@ -284,21 +284,32 @@
       "vol20": 0.548,
       "foreign_net": -14798767900,
       "inst_net": 23820353675,
-      "score": 0.347,
+      "score": 0.328,
+      "news": [],
+      "foreign_today": 0,
+      "inst_today": 253000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "close": 60300,
+      "ret5": 0.2072,
+      "ret20": 0.3799,
+      "rsi14": 67.6,
+      "vol20": 0.677,
+      "foreign_net": 10586106350,
+      "inst_net": 2586709950,
+      "score": 0.296,
       "news": [
         {
           "date": "12-01",
-          "title": "NH투자증권, 회사채 줄이고 정책금융채 늘렸다…순익 변동성 관리",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "하나증권 \"증안펀드 확대에 증권주 반등 여력, NH투자증권 삼성증권 주...",
+          "title": "한미사이언스 ‘온라인팜’, 지오영과 맞손⋯“의약품 유통망 확대”",
           "risk": false
         }
       ],
-      "foreign_today": 0,
-      "inst_today": 253000000,
+      "foreign_today": 482400000,
+      "inst_today": 180900000,
       "exchange": "KOSPI"
     },
     {
@@ -311,7 +322,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.254,
+      "score": 0.232,
       "news": [
         {
           "date": "12-01",
@@ -356,11 +367,11 @@
           "risk": false
         }
       ],
-      "price": 152500,
-      "chg": -0.0129,
-      "activity": 1.53,
+      "price": 153400,
+      "chg": -0.0071,
+      "activity": 1.3,
       "foreign_today": 0,
-      "inst_today": 305000000,
+      "inst_today": 306800000,
       "exchange": "KOSPI"
     },
     {
@@ -381,11 +392,11 @@
           "risk": false
         }
       ],
-      "price": 39250,
-      "chg": 0.0933,
-      "activity": 6.83,
-      "foreign_today": 902750000,
-      "inst_today": 2198000000,
+      "price": 39350,
+      "chg": 0.0961,
+      "activity": 5.59,
+      "foreign_today": 905050000,
+      "inst_today": 2203600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -398,7 +409,7 @@
       "vol20": 1.314,
       "foreign_net": -293335220,
       "inst_net": -18127190,
-      "score": 0.856,
+      "score": 0.832,
       "news": [
         {
           "date": "11-30",
@@ -416,10 +427,10 @@
           "risk": false
         }
       ],
-      "price": 11710,
-      "chg": 0.0559,
-      "activity": 3.5,
-      "foreign_today": 737730000,
+      "price": 11610,
+      "chg": 0.0469,
+      "activity": 2.76,
+      "foreign_today": 731430000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -433,7 +444,7 @@
       "vol20": 1.3,
       "foreign_net": 1581505475,
       "inst_net": -857027300,
-      "score": 0.797,
+      "score": 0.752,
       "news": [
         {
           "date": "12-01",
@@ -451,11 +462,11 @@
           "risk": false
         }
       ],
-      "price": 17120,
-      "chg": 0.0516,
-      "activity": 6.89,
-      "foreign_today": 616320000,
-      "inst_today": 17120000,
+      "price": 17050,
+      "chg": 0.0473,
+      "activity": 5.42,
+      "foreign_today": 613800000,
+      "inst_today": 17050000,
       "exchange": "KOSDAQ"
     },
     {
@@ -468,7 +479,7 @@
       "vol20": 1.196,
       "foreign_net": -164036850,
       "inst_net": 10307527800,
-      "score": 0.754,
+      "score": 0.736,
       "news": [
         {
           "date": "12-01",
@@ -488,7 +499,7 @@
       ],
       "price": 73900,
       "chg": 0.0603,
-      "activity": 2.11,
+      "activity": 1.85,
       "foreign_today": 0,
       "inst_today": 591200000,
       "exchange": "KOSDAQ"
@@ -503,7 +514,7 @@
       "vol20": 1.44,
       "foreign_net": 7891498800,
       "inst_net": 13354631600,
-      "score": 0.686,
+      "score": 0.656,
       "news": [
         {
           "date": "12-01",
@@ -516,11 +527,11 @@
           "risk": false
         }
       ],
-      "price": 26350,
-      "chg": 0.0477,
-      "activity": 5.22,
+      "price": 26000,
+      "chg": 0.0338,
+      "activity": 4.4,
       "foreign_today": 0,
-      "inst_today": 632400000,
+      "inst_today": 624000000,
       "exchange": "KOSDAQ"
     },
     {
