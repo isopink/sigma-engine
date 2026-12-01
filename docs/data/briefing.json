@@ -81,13 +81,48 @@
     ]
   },
   "intraday": {
-    "time": "11:00",
-    "pool": 374,
+    "time": "11:30",
+    "pool": 420,
     "analyzed_new": 30,
-    "passed": 18,
+    "passed": 22,
     "kept_prep": false
   },
   "candidates": [
+    {
+      "code": "018880",
+      "name": "한온시스템",
+      "close": 3205,
+      "ret5": 0.1014,
+      "ret20": -0.0997,
+      "rsi14": 49.3,
+      "vol20": 0.593,
+      "foreign_net": 4280059319,
+      "inst_net": 2446709269,
+      "score": 0.957,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "[특징주] 한온시스템, 3분기 수익성 개선·수급 유입 속 3500원대 돌파",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "한온시스템, 이익 회복에도 보증 부담…수주 회복 시험대",
+          "risk": false
+        },
+        {
+          "date": "11-29",
+          "title": "한온시스템, 印 트리톤 밸브스와 현대차·기아용 공조 부품 개발 착수",
+          "risk": false
+        }
+      ],
+      "price": 3490,
+      "chg": 0.0975,
+      "activity": 8.08,
+      "foreign_today": 2247560000,
+      "inst_today": 1832250000,
+      "exchange": "KOSPI"
+    },
     {
       "code": "454910",
       "name": "두산로보틱스",
@@ -98,7 +133,7 @@
       "vol20": 0.77,
       "foreign_net": -6605265975,
       "inst_net": 10559465275,
-      "score": 0.8,
+      "score": 0.822,
       "news": [
         {
           "date": "11-30",
@@ -116,11 +151,11 @@
           "risk": false
         }
       ],
-      "price": 60100,
-      "chg": 0.0675,
-      "activity": 7.82,
+      "price": 59600,
+      "chg": 0.0586,
+      "activity": 6.53,
       "foreign_today": 0,
-      "inst_today": 360600000,
+      "inst_today": 774800000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +168,7 @@
       "vol20": 0.965,
       "foreign_net": 1433618550,
       "inst_net": 9326372350,
-      "score": 0.632,
+      "score": 0.638,
       "news": [
         {
           "date": "11-30",
@@ -141,7 +176,7 @@
           "risk": false
         }
       ],
-      "foreign_today": 2496900000,
+      "foreign_today": 2192400000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -155,161 +190,48 @@
       "vol20": 0.827,
       "foreign_net": 34914330300,
       "inst_net": 25086622100,
-      "score": 0.6,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "포스코퓨처엠 18만1400원…삼성SDI 공급계약 일부 LFP로 전환",
-          "risk": false
-        }
-      ],
-      "price": 187600,
-      "chg": 0.0263,
-      "activity": 1.48,
-      "foreign_today": 0,
-      "inst_today": 3939600000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "039490",
-      "name": "키움증권",
-      "close": 256500,
-      "ret5": 0.3465,
-      "ret20": 0.2391,
-      "rsi14": 70.2,
-      "vol20": 0.798,
-      "foreign_net": -95284563900,
-      "inst_net": 102422993700,
-      "score": 0.424,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "키움증권 \"프로티나, AI 신약 검증 사업 추진…월 검증 능력 25배 확대 ...",
-          "risk": false
-        }
-      ],
-      "foreign_today": 2821500000,
-      "inst_today": 513000000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "319400",
-      "name": "현대무벡스",
-      "close": 19600,
-      "ret5": 0.2265,
-      "ret20": 0.1469,
-      "rsi14": 62.5,
-      "vol20": 0.916,
-      "foreign_net": -14847863025,
-      "inst_net": 14439725625,
-      "score": 0.416,
-      "news": [
-        {
-          "date": "11-30",
-          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
-          "risk": false
-        }
-      ],
-      "price": 19700,
-      "chg": 0.0103,
-      "activity": 2.49,
-      "foreign_today": 394000000,
-      "inst_today": 0,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "011200",
-      "name": "HMM",
-      "close": 22750,
-      "ret5": 0.0706,
-      "ret20": -0.036,
-      "rsi14": 56.4,
-      "vol20": 0.448,
-      "foreign_net": 19203757375,
-      "inst_net": 3357442225,
-      "score": 0.392,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "HMM, 성평등 우수기업으로 성평등가족부 장관상 수상",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "HMM, 성평등 우수기업 장관상 수상",
-          "risk": false
-        }
-      ],
-      "foreign_today": 819000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "032820",
-      "name": "우리기술",
-      "close": 9290,
-      "ret5": 0.1455,
-      "ret20": 0.0243,
-      "rsi14": 54.3,
-      "vol20": 0.858,
-      "foreign_net": 2998070125,
-      "inst_net": 7823471740,
-      "score": 0.368,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "우리기술 9220원 마감…장후 CB 223만주 전환 청구",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "[공시] 썸에이지 매매정지…KH바텍·아이엘·우리기술·큐리언트 공매도...",
-          "risk": false
-        }
-      ],
-      "price": 9400,
-      "chg": 0.0195,
-      "activity": 2.29,
-      "foreign_today": 0,
-      "inst_today": 9400000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "005940",
-      "name": "NH투자증권",
-      "close": 25300,
-      "ret5": 0.1632,
-      "ret20": 0.039,
-      "rsi14": 61.5,
-      "vol20": 0.548,
-      "foreign_net": -14798767900,
-      "inst_net": 23820353675,
-      "score": 0.328,
+      "score": 0.595,
       "news": [],
+      "price": 187900,
+      "chg": 0.0279,
+      "activity": 1.31,
       "foreign_today": 0,
-      "inst_today": 253000000,
+      "inst_today": 4885400000,
       "exchange": "KOSPI"
     },
     {
-      "code": "008930",
-      "name": "한미사이언스",
-      "close": 60300,
-      "ret5": 0.2072,
-      "ret20": 0.3799,
-      "rsi14": 67.6,
-      "vol20": 0.677,
-      "foreign_net": 10586106350,
-      "inst_net": 2586709950,
-      "score": 0.296,
+      "code": "278470",
+      "name": "에이피알",
+      "close": 307000,
+      "ret5": 0.1992,
+      "ret20": 0.1651,
+      "rsi14": 58.5,
+      "vol20": 0.921,
+      "foreign_net": -108630150000,
+      "inst_net": 45675430000,
+      "score": 0.552,
       "news": [
         {
           "date": "12-01",
-          "title": "한미사이언스 ‘온라인팜’, 지오영과 맞손⋯“의약품 유통망 확대”",
+          "title": "[더벨]'브랜드501 매각 조력자' 클로저나인티, 에이피알과 인연 눈길",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "에이피알, 닥터멜락신 인수로 K뷰티 글로벌 영토 확장… 메디큐브 성공...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "뷰티기업 에이피알, 의료기관 '리프팅 제품' 출시",
           "risk": false
         }
       ],
-      "foreign_today": 482400000,
-      "inst_today": 180900000,
+      "price": 318500,
+      "chg": 0.0392,
+      "activity": 1.68,
+      "foreign_today": 0,
+      "inst_today": 2229500000,
       "exchange": "KOSPI"
     },
     {
@@ -322,7 +244,7 @@
       "vol20": 0.94,
       "foreign_net": -3962470500,
       "inst_net": 19828358750,
-      "score": 0.232,
+      "score": 0.472,
       "news": [
         {
           "date": "12-01",
@@ -335,8 +257,234 @@
           "risk": false
         }
       ],
+      "price": 469000,
+      "chg": 0.0353,
+      "activity": 1.01,
       "foreign_today": 0,
-      "inst_today": 453000000,
+      "inst_today": 1876000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "319400",
+      "name": "현대무벡스",
+      "close": 19600,
+      "ret5": 0.2265,
+      "ret20": 0.1469,
+      "rsi14": 62.5,
+      "vol20": 0.916,
+      "foreign_net": -14847863025,
+      "inst_net": 14439725625,
+      "score": 0.423,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "현대무벡스 70원 하락…3분기 영업흑자·순손실",
+          "risk": false
+        }
+      ],
+      "price": 19590,
+      "chg": 0.0046,
+      "activity": 2.13,
+      "foreign_today": 509340000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "039490",
+      "name": "키움증권",
+      "close": 256500,
+      "ret5": 0.3465,
+      "ret20": 0.2391,
+      "rsi14": 70.2,
+      "vol20": 0.798,
+      "foreign_net": -95284563900,
+      "inst_net": 102422993700,
+      "score": 0.423,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "키움증권 \"프로티나, AI 신약 검증 사업 추진…월 검증 능력 25배 확대 ...",
+          "risk": false
+        }
+      ],
+      "foreign_today": 2821500000,
+      "inst_today": 769500000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "011200",
+      "name": "HMM",
+      "close": 22750,
+      "ret5": 0.0706,
+      "ret20": -0.036,
+      "rsi14": 56.4,
+      "vol20": 0.448,
+      "foreign_net": 19203757375,
+      "inst_net": 3357442225,
+      "score": 0.411,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "HMM, 성평등 우수기업 선정... 성평등가족부 장관상 수상",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "HMM, 성평등 우수기업으로 성평등가족부 장관상 수상",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "HMM, 성평등 우수기업 장관상 수상",
+          "risk": false
+        }
+      ],
+      "foreign_today": 1524250000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "071050",
+      "name": "한국금융지주",
+      "close": 158000,
+      "ret5": 0.2919,
+      "ret20": 0.0422,
+      "rsi14": 65.1,
+      "vol20": 0.871,
+      "foreign_net": -11705978150,
+      "inst_net": 34091240450,
+      "score": 0.35,
+      "news": [
+        {
+          "date": "11-30",
+          "title": "한국금융지주, 계열사 개인정보 사고에도 ESG 보고서엔 '유출 0건'",
+          "risk": false
+        }
+      ],
+      "price": 157250,
+      "chg": -0.0172,
+      "activity": 2.49,
+      "foreign_today": 0,
+      "inst_today": 314500000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "032820",
+      "name": "우리기술",
+      "close": 9290,
+      "ret5": 0.1455,
+      "ret20": 0.0243,
+      "rsi14": 54.3,
+      "vol20": 0.858,
+      "foreign_net": 2998070125,
+      "inst_net": 7823471740,
+      "score": 0.344,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "우리기술 9220원 마감…장후 CB 223만주 전환 청구",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "[공시] 썸에이지 매매정지…KH바텍·아이엘·우리기술·큐리언트 공매도...",
+          "risk": false
+        }
+      ],
+      "price": 9405,
+      "chg": 0.0201,
+      "activity": 1.92,
+      "foreign_today": 0,
+      "inst_today": 9405000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "005940",
+      "name": "NH투자증권",
+      "close": 25300,
+      "ret5": 0.1632,
+      "ret20": 0.039,
+      "rsi14": 61.5,
+      "vol20": 0.548,
+      "foreign_net": -14798767900,
+      "inst_net": 23820353675,
+      "score": 0.337,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "NH투자증권, 두 차례 외부 해킹 공격…“피해 확산 최소화”",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "NH투자증권, 외부 해킹 공격에 고객 60명·임직원 5042명 정보 유출",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 455400000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "close": 60300,
+      "ret5": 0.2072,
+      "ret20": 0.3799,
+      "rsi14": 67.6,
+      "vol20": 0.677,
+      "foreign_net": 10586106350,
+      "inst_net": 2586709950,
+      "score": 0.276,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "한미사이언스 ‘온라인팜’, 지오영과 맞손⋯“의약품 유통망 확대”",
+          "risk": false
+        }
+      ],
+      "foreign_today": 482400000,
+      "inst_today": 603000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "000270",
+      "name": "기아",
+      "close": 97900,
+      "ret5": 0.1305,
+      "ret20": 0.023,
+      "rsi14": 50.5,
+      "vol20": 0.421,
+      "foreign_net": 34320988600,
+      "inst_net": 11164116900,
+      "score": 0.153,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "기아 초록여행, 겨울 끝자락에서 만나는 새로운 시작 2월 여행 떠날 장...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "예멘 내전에 뿌리뽑힌 민간인들, 기아와 생명 위협 최악--유엔",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "현대차·기아 '모베드', 첫 고객 인도…방사성폐기장 안전관리 나선다",
+          "risk": false
+        }
+      ],
+      "price": 97600,
+      "chg": -0.0141,
+      "activity": 0.96,
+      "foreign_today": 0,
+      "inst_today": 97600000,
       "exchange": "KOSPI"
     },
     {
@@ -349,7 +497,7 @@
       "vol20": 0.737,
       "foreign_net": -27397036050,
       "inst_net": 122291649700,
-      "score": 0.0,
+      "score": 0.092,
       "news": [
         {
           "date": "12-01",
@@ -367,11 +515,11 @@
           "risk": false
         }
       ],
-      "price": 153400,
-      "chg": -0.0071,
-      "activity": 1.3,
+      "price": 153700,
+      "chg": -0.0052,
+      "activity": 1.18,
       "foreign_today": 0,
-      "inst_today": 306800000,
+      "inst_today": 1075900000,
       "exchange": "KOSPI"
     },
     {
@@ -388,50 +536,69 @@
       "news": [
         {
           "date": "12-01",
+          "title": "코세스 영업이익 410% 급증…첨단 패키징 장비주 매수 '덩실덩실'",
+          "risk": false
+        },
+        {
+          "date": "12-01",
           "title": "[특징주] 코세스, 스페이스X 블룸에너지 도입 소식 속 SOFC 테마 강세에...",
           "risk": false
         }
       ],
-      "price": 39350,
-      "chg": 0.0961,
-      "activity": 5.59,
-      "foreign_today": 905050000,
-      "inst_today": 2203600000,
+      "price": 39850,
+      "chg": 0.11,
+      "activity": 4.9,
+      "foreign_today": 1195500000,
+      "inst_today": 2112050000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "282720",
-      "name": "금양그린파워",
-      "close": 11000,
-      "ret5": 0.1435,
-      "ret20": 0.6224,
-      "rsi14": 65.7,
-      "vol20": 1.314,
-      "foreign_net": -293335220,
-      "inst_net": -18127190,
-      "score": 0.832,
+      "code": "347700",
+      "name": "스피어",
+      "close": 25250,
+      "ret5": 0.3619,
+      "ret20": 0.2562,
+      "rsi14": 68.7,
+      "vol20": 1.44,
+      "foreign_net": 7891498800,
+      "inst_net": 13354631600,
+      "score": 0.736,
       "news": [
         {
-          "date": "11-30",
-          "title": "금양그린파워, 국립한국해양대 발전기금 2억원",
+          "date": "12-01",
+          "title": "넥스트바이오메디컬, 넥스피어에프 美 판권 확보 경쟁 치열...메드트로...",
           "risk": false
         },
         {
           "date": "11-30",
-          "title": "금양그린파워, 한국해양대에 발전기금 2억 쾌척",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "금양그린파워, 한국해양대 발전기금 2억 기탁",
+          "title": "'기안84 기획' 유스피어 신곡 ‘사랑타령’, 음원 일부 공개되자 관심 ...",
           "risk": false
         }
       ],
-      "price": 11610,
-      "chg": 0.0469,
-      "activity": 2.76,
-      "foreign_today": 731430000,
-      "inst_today": 0,
+      "price": 25850,
+      "chg": 0.0278,
+      "activity": 3.74,
+      "foreign_today": 0,
+      "inst_today": 1499300000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "456160",
+      "name": "지투지바이오",
+      "close": 50200,
+      "ret5": 0.2725,
+      "ret20": 0.3906,
+      "rsi14": 68.8,
+      "vol20": 1.132,
+      "foreign_net": -3772046700,
+      "inst_net": 20127819825,
+      "score": 0.718,
+      "news": [],
+      "price": 53200,
+      "chg": 0.0651,
+      "activity": 2.38,
+      "foreign_today": 0,
+      "inst_today": 1276800000,
       "exchange": "KOSDAQ"
     },
     {
@@ -444,7 +611,7 @@
       "vol20": 1.3,
       "foreign_net": 1581505475,
       "inst_net": -857027300,
-      "score": 0.752,
+      "score": 0.699,
       "news": [
         {
           "date": "12-01",
@@ -462,76 +629,36 @@
           "risk": false
         }
       ],
-      "price": 17050,
-      "chg": 0.0473,
-      "activity": 5.42,
-      "foreign_today": 613800000,
-      "inst_today": 17050000,
+      "price": 17180,
+      "chg": 0.0553,
+      "activity": 4.57,
+      "foreign_today": 841820000,
+      "inst_today": 34360000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "468530",
-      "name": "프로티나",
-      "close": 69100,
-      "ret5": 0.1403,
-      "ret20": 0.4502,
-      "rsi14": 66.2,
-      "vol20": 1.196,
-      "foreign_net": -164036850,
-      "inst_net": 10307527800,
-      "score": 0.736,
+      "code": "226950",
+      "name": "올릭스",
+      "close": 113300,
+      "ret5": 0.4987,
+      "ret20": 0.2066,
+      "rsi14": 68.2,
+      "vol20": 1.224,
+      "foreign_net": -17617498250,
+      "inst_net": 24236302300,
+      "score": 0.699,
       "news": [
         {
-          "date": "12-01",
-          "title": "프로티나, AI 바이오파운드리 사업 확대 추진",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "[모닝 리포트] \"프로티나, 글로벌 기업과 AI 신약 개발 협력 확대\"",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "키움증권 \"프로티나, AI 신약 검증 사업 추진…월 검증 능력 25배 확대 ...",
+          "date": "11-28",
+          "title": "비만치료제 기술이전 기대 커졌다…올릭스, 글로벌 빅파마 수요에 탄력",
           "risk": false
         }
       ],
-      "price": 73900,
-      "chg": 0.0603,
-      "activity": 1.85,
+      "price": 118800,
+      "chg": 0.0495,
+      "activity": 2.57,
       "foreign_today": 0,
-      "inst_today": 591200000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "347700",
-      "name": "스피어",
-      "close": 25250,
-      "ret5": 0.3619,
-      "ret20": 0.2562,
-      "rsi14": 68.7,
-      "vol20": 1.44,
-      "foreign_net": 7891498800,
-      "inst_net": 13354631600,
-      "score": 0.656,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "넥스트바이오메디컬, 넥스피어에프 美 판권 확보 경쟁 치열...메드트로...",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "'기안84 기획' 유스피어 신곡 ‘사랑타령’, 음원 일부 공개되자 관심 ...",
-          "risk": false
-        }
-      ],
-      "price": 26000,
-      "chg": 0.0338,
-      "activity": 4.4,
-      "foreign_today": 0,
-      "inst_today": 624000000,
+      "inst_today": 1425600000,
       "exchange": "KOSDAQ"
     },
     {
