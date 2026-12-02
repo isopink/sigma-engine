@@ -81,7 +81,7 @@
     ]
   },
   "intraday": {
-    "time": "13:30",
+    "time": "14:00",
     "pool": 449,
     "analyzed_new": 30,
     "passed": 20,
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3720,
-      "chg": 0.0814,
-      "activity": 4.11,
-      "foreign_today": 1700040000,
-      "inst_today": 2544480000,
+      "price": 3690,
+      "chg": 0.0727,
+      "activity": 3.88,
+      "foreign_today": 1686330000,
+      "inst_today": 2523960000,
       "exchange": "KOSPI"
     },
     {
@@ -133,13 +133,13 @@
       "vol20": 0.555,
       "foreign_net": -30177125000,
       "inst_net": 37827573500,
-      "score": 0.514,
+      "score": 0.511,
       "news": [],
-      "price": 695000,
-      "chg": 0.0087,
-      "activity": 0.77,
-      "foreign_today": 5560000000,
-      "inst_today": 2780000000,
+      "price": 694000,
+      "chg": 0.0073,
+      "activity": 0.74,
+      "foreign_today": 5552000000,
+      "inst_today": 2776000000,
       "exchange": "KOSPI"
     },
     {
@@ -152,21 +152,21 @@
       "vol20": 0.445,
       "foreign_net": 13488760500,
       "inst_net": -6118306050,
-      "score": 0.503,
+      "score": 0.5,
       "news": [
         {
           "date": "12-02",
-          "title": "영구채로 급한 불 껐지만…CJ프레시웨이 '곳간' 말라간다",
+          "title": "CJ문화재단, 설립 20주년 기념 단편영화 10편 특별전 개최",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ문화재단, 설립 20주년 단편영화 특별전",
+          "title": "CJ푸드빌, 웰니스 라이트밀 브랜드 '커먼이츠' 론칭... 강남역에 1호점",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ문화재단, 설립 20주년 '스토리업 쇼츠 특별전' 개최",
+          "title": "AI 페르소나로 브랜드·메뉴 검증…CJ푸드빌, 신규 브랜드 '커먼이츠' 출...",
           "risk": false
         }
       ],
@@ -184,7 +184,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.486,
+      "score": 0.489,
       "news": [
         {
           "date": "12-02",
@@ -216,7 +216,7 @@
       "vol20": 0.678,
       "foreign_net": 14935275500,
       "inst_net": 2554049050,
-      "score": 0.475,
+      "score": 0.472,
       "news": [
         {
           "date": "12-02",
@@ -234,6 +234,22 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "086280",
+      "name": "현대글로비스",
+      "close": 204500,
+      "ret5": 0.0225,
+      "ret20": 0.0149,
+      "rsi14": 54.8,
+      "vol20": 0.427,
+      "foreign_net": 10581585550,
+      "inst_net": -11267811250,
+      "score": 0.455,
+      "news": [],
+      "foreign_today": 2454000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "071050",
       "name": "한국금융지주",
       "close": 161600,
@@ -243,7 +259,7 @@
       "vol20": 0.867,
       "foreign_net": -2441990800,
       "inst_net": 28743840450,
-      "score": 0.458,
+      "score": 0.449,
       "news": [
         {
           "date": "12-02",
@@ -261,22 +277,6 @@
       "exchange": "KOSPI"
     },
     {
-      "code": "086280",
-      "name": "현대글로비스",
-      "close": 204500,
-      "ret5": 0.0225,
-      "ret20": 0.0149,
-      "rsi14": 54.8,
-      "vol20": 0.427,
-      "foreign_net": 10581585550,
-      "inst_net": -11267811250,
-      "score": 0.458,
-      "news": [],
-      "foreign_today": 2454000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
-    },
-    {
       "code": "454910",
       "name": "두산로보틱스",
       "close": 58900,
@@ -286,7 +286,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.435,
+      "score": 0.426,
       "news": [
         {
           "date": "12-02",
@@ -318,7 +318,7 @@
       "vol20": 0.824,
       "foreign_net": 26417402850,
       "inst_net": 21417862650,
-      "score": 0.424,
+      "score": 0.426,
       "news": [
         {
           "date": "12-02",
@@ -336,11 +336,11 @@
           "risk": false
         }
       ],
-      "price": 186700,
-      "chg": 0.0054,
-      "activity": 0.97,
+      "price": 186900,
+      "chg": 0.0065,
+      "activity": 0.93,
       "foreign_today": 0,
-      "inst_today": 2240400000,
+      "inst_today": 2242800000,
       "exchange": "KOSPI"
     },
     {
@@ -353,29 +353,29 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.367,
+      "score": 0.381,
       "news": [
         {
           "date": "12-02",
-          "title": "미래에셋증권, 신용융자 금리 '제자리'…금리 인상기 수익성 관리 과제",
+          "title": "미래에셋증권 런던법인 자회사, 영국 리테일 ETF시장 유동성 공급 개시",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권 영국 자회사, 현지 개인투자자 ETF 시장조성 나서",
+          "title": "[증권브리핑] 미래에셋증권, 영국 개인투자자 ETF 시장에 유동성 공급",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권, 영국 개인투자자 ETF시장 진출…유동성 공급 확대",
+          "title": "미래에셋증권 런던법인, 영국 ETF 시장조성 사업 확대…리테일 시장 공...",
           "risk": false
         }
       ],
-      "price": 25500,
-      "chg": 0.0,
-      "activity": 1.54,
+      "price": 25550,
+      "chg": 0.002,
+      "activity": 1.46,
       "foreign_today": 0,
-      "inst_today": 1428000000,
+      "inst_today": 1430800000,
       "exchange": "KOSPI"
     },
     {
@@ -388,7 +388,7 @@
       "vol20": 0.955,
       "foreign_net": 8329365400,
       "inst_net": 6159755900,
-      "score": 0.294,
+      "score": 0.301,
       "news": [
         {
           "date": "12-01",
@@ -415,19 +415,24 @@
       "vol20": 0.961,
       "foreign_net": -5449966800,
       "inst_net": 11559852850,
-      "score": 0.181,
+      "score": 0.187,
       "news": [
+        {
+          "date": "12-02",
+          "title": "삼천당제약 19만6200원…일본 바이오시밀러 공급계약 주목",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "삼천당제약 아일리아 시밀러, 내년 2월 일본 간다",
           "risk": false
         }
       ],
-      "price": 195400,
-      "chg": 0.0361,
-      "activity": 0.92,
+      "price": 196000,
+      "chg": 0.0392,
+      "activity": 0.86,
       "foreign_today": 0,
-      "inst_today": 781600000,
+      "inst_today": 784000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -440,7 +445,7 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.04,
+      "score": 0.028,
       "news": [
         {
           "date": "12-02",
@@ -462,8 +467,13 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.921,
+      "score": 0.915,
       "news": [
+        {
+          "date": "12-02",
+          "title": "가온전선 27만2000원…장중 고가 28만5000원",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "[ET특징주]가온전선, AIDC 수주 소식에 상승세",
@@ -475,11 +485,11 @@
           "risk": false
         }
       ],
-      "price": 272000,
-      "chg": 0.099,
-      "activity": 4.86,
+      "price": 268000,
+      "chg": 0.0828,
+      "activity": 4.4,
       "foreign_today": 0,
-      "inst_today": 2176000000,
+      "inst_today": 2144000000,
       "exchange": "KOSPI"
     },
     {
@@ -492,7 +502,7 @@
       "vol20": 1.437,
       "foreign_net": 1172361015,
       "inst_net": -96751825,
-      "score": 0.904,
+      "score": 0.909,
       "news": [
         {
           "date": "12-02",
@@ -510,11 +520,11 @@
           "risk": false
         }
       ],
-      "price": 14980,
-      "chg": 0.1426,
-      "activity": 6.12,
+      "price": 14880,
+      "chg": 0.135,
+      "activity": 5.59,
       "foreign_today": 0,
-      "inst_today": 943740000,
+      "inst_today": 937440000,
       "exchange": "KOSDAQ"
     },
     {
@@ -527,7 +537,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.842,
+      "score": 0.847,
       "news": [
         {
           "date": "12-02",
@@ -540,11 +550,11 @@
           "risk": false
         }
       ],
-      "price": 35650,
-      "chg": 0.0171,
-      "activity": 2.16,
-      "foreign_today": 3030250000,
-      "inst_today": 819950000,
+      "price": 35350,
+      "chg": 0.0086,
+      "activity": 1.98,
+      "foreign_today": 3004750000,
+      "inst_today": 813050000,
       "exchange": "KOSDAQ"
     },
     {
@@ -557,12 +567,18 @@
       "vol20": 1.149,
       "foreign_net": 10210230500,
       "inst_net": 3670055750,
-      "score": 0.808,
-      "news": [],
-      "price": 301000,
-      "chg": 0.005,
-      "activity": 1.29,
-      "foreign_today": 9933000000,
+      "score": 0.795,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "로보티즈 30만원 보합권…프랑스에 다이나믹셀 공급",
+          "risk": false
+        }
+      ],
+      "price": 297500,
+      "chg": -0.0067,
+      "activity": 1.21,
+      "foreign_today": 9817500000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -576,8 +592,13 @@
       "vol20": 1.115,
       "foreign_net": 20306516100,
       "inst_net": 25716066000,
-      "score": 0.763,
+      "score": 0.773,
       "news": [
+        {
+          "date": "12-02",
+          "title": "LS ELECTRIC 15만2800원…미국 배전장비 공급 일정 주목",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "커지는 원전 시장…효성중공업·LS ELECTRIC 등 전력기기주 '화색도네'",
@@ -587,18 +608,13 @@
           "date": "12-02",
           "title": "엔비디아와 스페이스X의 AI 데이터센터 연합…LS ELECTRIC·HD현대일렉트...",
           "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "中 데이터센터 H100·블랙웰 서버 가동…한미반도체·LS ELECTRIC 공급망 ...",
-          "risk": false
         }
       ],
-      "price": 152700,
-      "chg": 0.0807,
-      "activity": 2.35,
+      "price": 151600,
+      "chg": 0.0729,
+      "activity": 2.18,
       "foreign_today": 0,
-      "inst_today": 14353800000,
+      "inst_today": 14250400000,
       "exchange": "KOSPI"
     },
     {
