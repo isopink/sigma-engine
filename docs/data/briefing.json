@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "13:00",
-    "pool": 410,
+    "time": "13:30",
+    "pool": 449,
     "analyzed_new": 30,
-    "passed": 19,
+    "passed": 20,
     "kept_prep": false
   },
   "candidates": [
@@ -116,11 +116,62 @@
           "risk": false
         }
       ],
-      "price": 3665,
-      "chg": 0.0654,
-      "activity": 4.1,
-      "foreign_today": 1645585000,
-      "inst_today": 1268090000,
+      "price": 3720,
+      "chg": 0.0814,
+      "activity": 4.11,
+      "foreign_today": 1700040000,
+      "inst_today": 2544480000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "close": 692000,
+      "ret5": 0.1307,
+      "ret20": -0.0686,
+      "rsi14": 50.0,
+      "vol20": 0.555,
+      "foreign_net": -30177125000,
+      "inst_net": 37827573500,
+      "score": 0.514,
+      "news": [],
+      "price": 695000,
+      "chg": 0.0087,
+      "activity": 0.77,
+      "foreign_today": 5560000000,
+      "inst_today": 2780000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "001040",
+      "name": "CJ",
+      "close": 132000,
+      "ret5": 0.1839,
+      "ret20": 0.1599,
+      "rsi14": 68.9,
+      "vol20": 0.445,
+      "foreign_net": 13488760500,
+      "inst_net": -6118306050,
+      "score": 0.503,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "영구채로 급한 불 껐지만…CJ프레시웨이 '곳간' 말라간다",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "CJ문화재단, 설립 20주년 단편영화 특별전",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "CJ문화재단, 설립 20주년 '스토리업 쇼츠 특별전' 개최",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 1320000000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +184,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.564,
+      "score": 0.486,
       "news": [
         {
           "date": "12-02",
@@ -151,8 +202,62 @@
           "risk": false
         }
       ],
-      "foreign_today": 3167100000,
+      "foreign_today": 2983500000,
       "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "close": 61600,
+      "ret5": 0.1892,
+      "ret20": 0.3874,
+      "rsi14": 69.3,
+      "vol20": 0.678,
+      "foreign_net": 14935275500,
+      "inst_net": 2554049050,
+      "score": 0.475,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "한미사이언스, 6만1300원 마감…52주 최고 종가",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "[민주 약국] 동국제약·한미사이언스·한국유나이티드제약",
+          "risk": false
+        }
+      ],
+      "foreign_today": 739200000,
+      "inst_today": 308000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "071050",
+      "name": "한국금융지주",
+      "close": 161600,
+      "ret5": 0.2918,
+      "ret20": 0.0941,
+      "rsi14": 66.9,
+      "vol20": 0.867,
+      "foreign_net": -2441990800,
+      "inst_net": 28743840450,
+      "score": 0.458,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "무신사에 업스테이지·리벨리온까지…IPO 대어 몰리면 한국금융지주·N...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "10조7600억원 증안펀드 움직인다… 한국금융지주·삼성증권도 수혜 기대",
+          "risk": false
+        }
+      ],
+      "foreign_today": 4524800000,
+      "inst_today": 323200000,
       "exchange": "KOSPI"
     },
     {
@@ -165,69 +270,10 @@
       "vol20": 0.427,
       "foreign_net": 10581585550,
       "inst_net": -11267811250,
-      "score": 0.546,
+      "score": 0.458,
       "news": [],
       "foreign_today": 2454000000,
       "inst_today": 0,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "001040",
-      "name": "CJ",
-      "close": 132000,
-      "ret5": 0.1839,
-      "ret20": 0.1599,
-      "rsi14": 68.9,
-      "vol20": 0.445,
-      "foreign_net": 13488760500,
-      "inst_net": -6118306050,
-      "score": 0.479,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "방송·커머스·AI광고 한데 묶는다…CJ ENM, 통합광고 전략 공개",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "CJ프레시웨이, 지역사회공헌 인정기업 2년 연속 선정",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "CJ CGV 베트남, 한국 법인보다 영업익 2배 더 벌어.. 9개월간 영업이익 ...",
-          "risk": false
-        }
-      ],
-      "foreign_today": 0,
-      "inst_today": 660000000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "009420",
-      "name": "한올바이오파마",
-      "close": 60400,
-      "ret5": 0.1615,
-      "ret20": 0.6435,
-      "rsi14": 74.1,
-      "vol20": 0.955,
-      "foreign_net": 8329365400,
-      "inst_net": 6159755900,
-      "score": 0.448,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
-          "risk": false
-        }
-      ],
-      "foreign_today": 483200000,
-      "inst_today": 120800000,
       "exchange": "KOSPI"
     },
     {
@@ -240,7 +286,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.429,
+      "score": 0.435,
       "news": [
         {
           "date": "12-02",
@@ -258,8 +304,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 412300000,
-      "inst_today": 412300000,
+      "foreign_today": 530100000,
+      "inst_today": 883500000,
       "exchange": "KOSPI"
     },
     {
@@ -272,7 +318,7 @@
       "vol20": 0.824,
       "foreign_net": 26417402850,
       "inst_net": 21417862650,
-      "score": 0.325,
+      "score": 0.424,
       "news": [
         {
           "date": "12-02",
@@ -290,11 +336,11 @@
           "risk": false
         }
       ],
-      "price": 185000,
-      "chg": -0.0038,
-      "activity": 1.01,
+      "price": 186700,
+      "chg": 0.0054,
+      "activity": 0.97,
       "foreign_today": 0,
-      "inst_today": 555000000,
+      "inst_today": 2240400000,
       "exchange": "KOSPI"
     },
     {
@@ -307,7 +353,7 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.294,
+      "score": 0.367,
       "news": [
         {
           "date": "12-02",
@@ -325,47 +371,64 @@
           "risk": false
         }
       ],
-      "price": 25525,
-      "chg": 0.001,
-      "activity": 1.64,
+      "price": 25500,
+      "chg": 0.0,
+      "activity": 1.54,
       "foreign_today": 0,
-      "inst_today": 510500000,
+      "inst_today": 1428000000,
       "exchange": "KOSPI"
     },
     {
-      "code": "267260",
-      "name": "HD현대일렉트릭",
-      "close": 492500,
-      "ret5": 0.2826,
-      "ret20": 0.103,
-      "rsi14": 59.9,
-      "vol20": 0.987,
-      "foreign_net": 9373301000,
-      "inst_net": 14239083250,
-      "score": 0.288,
+      "code": "009420",
+      "name": "한올바이오파마",
+      "close": 60400,
+      "ret5": 0.1615,
+      "ret20": 0.6435,
+      "rsi14": 74.1,
+      "vol20": 0.955,
+      "foreign_net": 8329365400,
+      "inst_net": 6159755900,
+      "score": 0.294,
       "news": [
         {
-          "date": "12-02",
-          "title": "GPU만 잘 팔리는 게 아니다…HD현대일렉트릭·GST로 번지는 AI 투자 효과",
+          "date": "12-01",
+          "title": "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
           "risk": false
         },
         {
-          "date": "12-02",
-          "title": "미국 데이터센터 전력망 구축 속도…HD현대일렉트릭·효성중공업에 '시...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "블룸 에너지 급등이 던진 신호… HD현대일렉트릭·효성중공업으로 번지...",
+          "date": "11-30",
+          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
           "risk": false
         }
       ],
-      "price": 492500,
-      "chg": 0.026,
-      "activity": 2.07,
-      "foreign_today": 0,
-      "inst_today": 492500000,
+      "foreign_today": 362400000,
+      "inst_today": 0,
       "exchange": "KOSPI"
+    },
+    {
+      "code": "000250",
+      "name": "삼천당제약",
+      "close": 190800,
+      "ret5": 0.3399,
+      "ret20": 0.1106,
+      "rsi14": 58.9,
+      "vol20": 0.961,
+      "foreign_net": -5449966800,
+      "inst_net": 11559852850,
+      "score": 0.181,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "삼천당제약 아일리아 시밀러, 내년 2월 일본 간다",
+          "risk": false
+        }
+      ],
+      "price": 195400,
+      "chg": 0.0361,
+      "activity": 0.92,
+      "foreign_today": 0,
+      "inst_today": 781600000,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "016360",
@@ -377,7 +440,7 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.288,
+      "score": 0.04,
       "news": [
         {
           "date": "12-02",
@@ -385,70 +448,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 1434800000,
-      "inst_today": 422000000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "071050",
-      "name": "한국금융지주",
-      "close": 161600,
-      "ret5": 0.2918,
-      "ret20": 0.0941,
-      "rsi14": 66.9,
-      "vol20": 0.867,
-      "foreign_net": -2441990800,
-      "inst_net": 28743840450,
-      "score": 0.196,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "무신사에 업스테이지·리벨리온까지…IPO 대어 몰리면 한국금융지주·N...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "10조7600억원 증안펀드 움직인다… 한국금융지주·삼성증권도 수혜 기대",
-          "risk": false
-        }
-      ],
-      "foreign_today": 808000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "278470",
-      "name": "에이피알",
-      "close": 328500,
-      "ret5": 0.2586,
-      "ret20": 0.3327,
-      "rsi14": 63.0,
-      "vol20": 0.901,
-      "foreign_net": -92716368250,
-      "inst_net": 51359197500,
-      "score": 0.141,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "올리브영+에이피알 매출 10조 전망...K뷰티 수출 신기록[1분 브리프]",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "\"에이피알, 브랜드501 인수 통해 성장동력 확보\"[클릭 e종목]",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[에이피알의 두 엔진] ② K-뷰티 대명사된 메디큐브… 압도적 경쟁력 만...",
-          "risk": false
-        }
-      ],
-      "price": 326000,
-      "chg": -0.0046,
-      "activity": 0.65,
-      "foreign_today": 0,
-      "inst_today": 326000000,
+      "foreign_today": 759600000,
+      "inst_today": 253200000,
       "exchange": "KOSPI"
     },
     {
@@ -461,25 +462,60 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.933,
+      "score": 0.921,
       "news": [
         {
           "date": "12-02",
-          "title": "가온전선 주가 장중 12%대 상승, 미국 에너지 인허가 법안 하원 통과 영...",
+          "title": "[ET특징주]가온전선, AIDC 수주 소식에 상승세",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "[특징주] 가온전선, 전선주 매수세 집중 속 급등...미국 법인 LSCUS 북미...",
+          "title": "가온전선 주가 장중 12%대 상승, 미국 에너지 인허가 법안 하원 통과 영...",
           "risk": false
         }
       ],
-      "price": 271000,
-      "chg": 0.0949,
-      "activity": 5.29,
+      "price": 272000,
+      "chg": 0.099,
+      "activity": 4.86,
       "foreign_today": 0,
-      "inst_today": 1355000000,
+      "inst_today": 2176000000,
       "exchange": "KOSPI"
+    },
+    {
+      "code": "490470",
+      "name": "세미파이브",
+      "close": 13360,
+      "ret5": 0.1607,
+      "ret20": 0.1448,
+      "rsi14": 53.0,
+      "vol20": 1.437,
+      "foreign_net": 1172361015,
+      "inst_net": -96751825,
+      "score": 0.904,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "세미파이브 주가, 급등세... 이유는?",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[특징주] 세미파이브, 287억 데이터센터 AI 칩 수주·시스템반도체 강세...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "세미파이브, 280억 규모 데이터센터용 SoC 개발 계약 체결",
+          "risk": false
+        }
+      ],
+      "price": 14980,
+      "chg": 0.1426,
+      "activity": 6.12,
+      "foreign_today": 0,
+      "inst_today": 943740000,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "178320",
@@ -491,7 +527,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.834,
+      "score": 0.842,
       "news": [
         {
           "date": "12-02",
@@ -504,46 +540,11 @@
           "risk": false
         }
       ],
-      "price": 35550,
-      "chg": 0.0143,
-      "activity": 2.35,
-      "foreign_today": 2417400000,
-      "inst_today": 426600000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "126340",
-      "name": "비나텍",
-      "close": 123400,
-      "ret5": 0.3681,
-      "ret20": 0.385,
-      "rsi14": 67.1,
-      "vol20": 1.699,
-      "foreign_net": -7535363300,
-      "inst_net": 9073692500,
-      "score": 0.822,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "비나텍 주가 장중 9%대 상승, 협력사 블룸에너지 '스페이스X' 공급 기대...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[ET특징주] 비나텍, 스페이스X 블룸에너지 공급 수혜 기대감에 이틀째 ...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X 데이터센터 전력 공급 기대에 이틀 연속 급...",
-          "risk": false
-        }
-      ],
-      "price": 125700,
-      "chg": 0.0644,
-      "activity": 6.93,
-      "foreign_today": 0,
-      "inst_today": 1257000000,
+      "price": 35650,
+      "chg": 0.0171,
+      "activity": 2.16,
+      "foreign_today": 3030250000,
+      "inst_today": 819950000,
       "exchange": "KOSDAQ"
     },
     {
@@ -556,12 +557,12 @@
       "vol20": 1.149,
       "foreign_net": 10210230500,
       "inst_net": 3670055750,
-      "score": 0.773,
+      "score": 0.808,
       "news": [],
       "price": 301000,
       "chg": 0.005,
-      "activity": 1.4,
-      "foreign_today": 5719000000,
+      "activity": 1.29,
+      "foreign_today": 9933000000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -575,7 +576,7 @@
       "vol20": 1.115,
       "foreign_net": 20306516100,
       "inst_net": 25716066000,
-      "score": 0.73,
+      "score": 0.763,
       "news": [
         {
           "date": "12-02",
@@ -593,11 +594,11 @@
           "risk": false
         }
       ],
-      "price": 152500,
-      "chg": 0.0793,
-      "activity": 2.52,
+      "price": 152700,
+      "chg": 0.0807,
+      "activity": 2.35,
       "foreign_today": 0,
-      "inst_today": 8692500000,
+      "inst_today": 14353800000,
       "exchange": "KOSPI"
     },
     {
