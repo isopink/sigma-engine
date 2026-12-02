@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "09:30",
-    "pool": 347,
+    "time": "10:00",
+    "pool": 374,
     "analyzed_new": 30,
-    "passed": 9,
+    "passed": 11,
     "kept_prep": false
   },
   "candidates": [
@@ -98,7 +98,7 @@
       "vol20": 0.662,
       "foreign_net": 120479932,
       "inst_net": 8960387969,
-      "score": 0.903,
+      "score": 1.0,
       "news": [
         {
           "date": "12-01",
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3715,
-      "chg": 0.0799,
-      "activity": 13.16,
-      "foreign_today": 378930000,
-      "inst_today": 0,
+      "price": 3685,
+      "chg": 0.0712,
+      "activity": 9.27,
+      "foreign_today": 1573495000,
+      "inst_today": 427460000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.484,
+      "score": 0.486,
       "news": [
         {
           "date": "12-02",
@@ -151,8 +151,70 @@
           "risk": false
         }
       ],
-      "foreign_today": 780300000,
+      "foreign_today": 1331100000,
       "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "278470",
+      "name": "에이피알",
+      "close": 328500,
+      "ret5": 0.2586,
+      "ret20": 0.3327,
+      "rsi14": 63.0,
+      "vol20": 0.901,
+      "foreign_net": -92716368250,
+      "inst_net": 51359197500,
+      "score": 0.097,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "올리브영+에이피알 매출 10조 전망...K뷰티 수출 신기록[1분 브리프]",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "\"에이피알, 브랜드501 인수 통해 성장동력 확보\"[클릭 e종목]",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[에이피알의 두 엔진] ② K-뷰티 대명사된 메디큐브… 압도적 경쟁력 만...",
+          "risk": false
+        }
+      ],
+      "price": 325500,
+      "chg": -0.0061,
+      "activity": 1.32,
+      "foreign_today": 0,
+      "inst_today": 651000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "006800",
+      "name": "미래에셋증권",
+      "close": 25900,
+      "ret5": 0.3718,
+      "ret20": 0.0593,
+      "rsi14": 61.4,
+      "vol20": 0.932,
+      "foreign_net": -56462513120,
+      "inst_net": 59187082015,
+      "score": 0.042,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "비트코인 대신 기업을 산 버핏…네이버·삼성SDS·미래에셋증권의 기회",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "박현주 회장 장남, 미래에셋증권 팀장 승진…PI 성장투자팀장 맡아",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 414400000,
       "exchange": "KOSPI"
     },
     {
@@ -165,7 +227,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 1.0,
+      "score": 0.917,
       "news": [
         {
           "date": "12-02",
@@ -178,80 +240,105 @@
           "risk": false
         }
       ],
-      "price": 37050,
-      "chg": 0.0571,
-      "activity": 9.74,
-      "foreign_today": 2148900000,
-      "inst_today": 0,
+      "price": 37000,
+      "chg": 0.0556,
+      "activity": 6.23,
+      "foreign_today": 3367000000,
+      "inst_today": 333000000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "232680",
-      "name": "라온로보틱스",
-      "close": 15480,
-      "ret5": 0.2464,
-      "ret20": 0.1544,
-      "rsi14": 70.0,
-      "vol20": 1.124,
-      "foreign_net": -1221608985,
-      "inst_net": 1620013660,
-      "score": 0.839,
+      "code": "126340",
+      "name": "비나텍",
+      "close": 123400,
+      "ret5": 0.3681,
+      "ret20": 0.385,
+      "rsi14": 67.1,
+      "vol20": 1.699,
+      "foreign_net": -7535363300,
+      "inst_net": 9073692500,
+      "score": 0.903,
       "news": [
         {
           "date": "12-02",
-          "title": "라온로보틱스, '개별제어 진공 로봇'으로 실적 폭증…'반도체 수율 핵심...",
+          "title": "[특징주] 비나텍, 스페이스X 대규모 연료전지 기대.. 12% '급등'",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "키움증권 \"라온로보틱스, 진공 로봇 기술 입증…성과 본격화\"",
+          "title": "[특징주] 비나텍, 스페이스X 연료전지 수혜 기대감에 연이틀 급등",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "\"라온로보틱스, 실적 성장 기대…기술력 주목도 커질 것\"-키움",
+          "title": "비나텍 주가 7.37% 상승…24% 급등 이어 13만원선 넘보나",
           "risk": false
         }
       ],
-      "price": 15910,
-      "chg": 0.0405,
-      "activity": 10.6,
-      "foreign_today": 445480000,
-      "inst_today": 0,
+      "price": 131600,
+      "chg": 0.1143,
+      "activity": 19.62,
+      "foreign_today": 0,
+      "inst_today": 1052800000,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "437730",
-      "name": "삼현",
-      "close": 69300,
-      "ret5": 0.1493,
-      "ret20": 0.7679,
-      "rsi14": 74.1,
-      "vol20": 1.232,
-      "foreign_net": 203882800,
-      "inst_net": 3114604150,
-      "score": 0.742,
+      "code": "298040",
+      "name": "효성중공업",
+      "close": 2007000,
+      "ret5": 0.1883,
+      "ret20": 0.004,
+      "rsi14": 56.6,
+      "vol20": 1.102,
+      "foreign_net": 51429257000,
+      "inst_net": 34440136500,
+      "score": 0.903,
       "news": [
         {
-          "date": "12-01",
-          "title": "삼현, 코스닥 대상 기술개발기업상 수상",
+          "date": "12-02",
+          "title": "효성중공업 주가, 12월 2일 장중 2,161,000원 8.87% 상승",
           "risk": false
         },
         {
-          "date": "12-01",
-          "title": "삼현, '대한민국 코스닥 대상' 기술개발기업상 받아…R&D·양산 경쟁력 ...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "삼현, 모션컨트롤 기술력 빛났다…코스닥 기술개발기업상 영예",
+          "date": "12-02",
+          "title": "미국 데이터센터 전력망 구축 속도…HD현대일렉트릭·효성중공업에 '시...",
           "risk": false
         }
       ],
-      "price": 69800,
-      "chg": 0.025,
-      "activity": 5.63,
-      "foreign_today": 628200000,
+      "price": 2165000,
+      "chg": 0.0907,
+      "activity": 4.1,
+      "foreign_today": 8660000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "089890",
+      "name": "코세스",
+      "close": 40100,
+      "ret5": 0.1441,
+      "ret20": 0.3213,
+      "rsi14": 60.7,
+      "vol20": 1.485,
+      "foreign_net": -1074950750,
+      "inst_net": 816624725,
+      "score": 0.861,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "코세스·사피엔반도체 '덩실덩실'… 차세대 디스플레이 시장 확대 박차",
+          "risk": false
+        }
+      ],
+      "price": 41300,
+      "chg": 0.0563,
+      "activity": 6.89,
+      "foreign_today": 495600000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -265,8 +352,13 @@
       "vol20": 1.822,
       "foreign_net": 13578507700,
       "inst_net": 10360413000,
-      "score": 0.645,
+      "score": 0.681,
       "news": [
+        {
+          "date": "12-02",
+          "title": "AI 메모리 기판이 판도 바꾸는 PCB 시장… 심텍·티엘비 수주 탄력",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "[종목 브리핑] 티엘비, 12월 1일 거래량 100만주 웃돌아",
@@ -276,54 +368,14 @@
           "date": "11-30",
           "title": "iM증권 \"AI 서버 기판 납기 56주까지 늘었다…티엘비·코리아써키트 수...",
           "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "반도체 기판 투자 다시 살아나나… 태성·심텍·티엘비도 러브콜 봇물",
-          "risk": false
         }
       ],
-      "price": 46750,
-      "chg": 0.0809,
-      "activity": 5.3,
-      "foreign_today": 1168750000,
-      "inst_today": 0,
+      "price": 46650,
+      "chg": 0.0786,
+      "activity": 3.5,
+      "foreign_today": 1399500000,
+      "inst_today": 699750000,
       "exchange": "KOSDAQ"
-    },
-    {
-      "code": "180640",
-      "name": "한진칼",
-      "close": 269500,
-      "ret5": 0.1872,
-      "ret20": 0.5382,
-      "rsi14": 71.1,
-      "vol20": 1.122,
-      "foreign_net": 16091126500,
-      "inst_net": -16504777500,
-      "score": 0.484,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "[더벨][thebell desk] 한진칼-호반, 이미지 메이킹이 먼저다",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[종목 브리핑] 한진칼 이사회, 진에어의 에어서울·에어부산 합병 추진...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "나이스신평, 대한항공 ‘A+’로 상향…한진칼·한진도 한 단계씩 올라",
-          "risk": false
-        }
-      ],
-      "price": 280000,
-      "chg": 0.0409,
-      "activity": 2.34,
-      "foreign_today": 1960000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
     },
     {
       "code": "114800",
