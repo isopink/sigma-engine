@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "10:30",
-    "pool": 375,
+    "time": "11:00",
+    "pool": 376,
     "analyzed_new": 30,
-    "passed": 11,
+    "passed": 13,
     "kept_prep": false
   },
   "candidates": [
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3690,
-      "chg": 0.0727,
-      "activity": 7.41,
-      "foreign_today": 1575630000,
-      "inst_today": 428040000,
+      "price": 3695,
+      "chg": 0.0741,
+      "activity": 6.45,
+      "foreign_today": 1577765000,
+      "inst_today": 428620000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.519,
+      "score": 0.495,
       "news": [
         {
           "date": "12-02",
@@ -156,6 +156,65 @@
       "exchange": "KOSPI"
     },
     {
+      "code": "454910",
+      "name": "두산로보틱스",
+      "close": 58900,
+      "ret5": 0.1459,
+      "ret20": 0.1071,
+      "rsi14": 57.9,
+      "vol20": 0.756,
+      "foreign_net": -8982751175,
+      "inst_net": 7388455075,
+      "score": 0.459,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "美 산업장비주 훈풍…두산로보틱스·레인보우로보틱스 등 로봇주로 매수...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "두산로보틱스, 원엑시아 기반 북미 거점 확대 본격화…인수 1년만에 솔...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "두산로보틱스, 5만8500원 마감…DS투자증권 \"흑자 전환은 신규 사업 매출...",
+          "risk": false
+        }
+      ],
+      "foreign_today": 647900000,
+      "inst_today": 176700000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "016360",
+      "name": "삼성증권",
+      "close": 84400,
+      "ret5": 0.2161,
+      "ret20": 0.059,
+      "rsi14": 64.1,
+      "vol20": 0.606,
+      "foreign_net": -40559519700,
+      "inst_net": 65163543850,
+      "score": 0.284,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "삼성증권 \"내년 국내 증시 재평가…금리인상 마무리 후 반등\"",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "삼성증권 “고금리 역풍 걷히고 ‘골디락스’ 온다…AI 사이클은 진행형...",
+          "risk": false
+        }
+      ],
+      "foreign_today": 1688000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
       "code": "278470",
       "name": "에이피알",
       "close": 328500,
@@ -165,7 +224,7 @@
       "vol20": 0.901,
       "foreign_net": -92716368250,
       "inst_net": 51359197500,
-      "score": 0.111,
+      "score": 0.138,
       "news": [
         {
           "date": "12-02",
@@ -183,11 +242,11 @@
           "risk": false
         }
       ],
-      "price": 327500,
-      "chg": 0.0,
-      "activity": 1.07,
+      "price": 327000,
+      "chg": -0.0015,
+      "activity": 0.97,
       "foreign_today": 0,
-      "inst_today": 655000000,
+      "inst_today": 654000000,
       "exchange": "KOSPI"
     },
     {
@@ -200,26 +259,56 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.086,
+      "score": 0.128,
       "news": [
         {
           "date": "12-02",
-          "title": "미래에셋증권 자회사, 英 리테일 ETF 시장 진출…유동성 공급",
+          "title": "미래에셋증권 런던법인, 영국 리테일 ETF 시장 유동성 공급 개시",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "[카드] 미래에셋증권 런던법인, 英 개인투자자 ETF 시장 본격 진출…유...",
+          "title": "미래에셋증권 英 자회사, ETF 시장조성자 합류",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권 英 자회사, 현지 개인투자자 ETF 호가 제시 나서",
+          "title": "미래에셋증권 영국 자회사 MAPS UK, 현지 리테일 거래망 'Iress RSP' 합류",
           "risk": false
         }
       ],
       "foreign_today": 0,
       "inst_today": 414400000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "298040",
+      "name": "효성중공업",
+      "close": 2007000,
+      "ret5": 0.1883,
+      "ret20": 0.004,
+      "rsi14": 56.6,
+      "vol20": 1.102,
+      "foreign_net": 51429257000,
+      "inst_net": 34440136500,
+      "score": 0.917,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "커지는 원전 시장…효성중공업·LS ELECTRIC 등 전력기기주 '화색도네'",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "효성중공업 주가, 12월 2일 장중 2,161,000원 8.87% 상승",
+          "risk": false
+        }
+      ],
+      "price": 2168000,
+      "chg": 0.0922,
+      "activity": 3.04,
+      "foreign_today": 8672000000,
+      "inst_today": 0,
       "exchange": "KOSPI"
     },
     {
@@ -232,50 +321,25 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.926,
+      "score": 0.89,
       "news": [
+        {
+          "date": "12-02",
+          "title": "[통신 기자재 점검] [서진시스템] 악화한 현금흐름…외연 확장 속 자금...",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "서진시스템 외국인 순매도 133억원…코스닥 1위",
           "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "[통신 기자재 점검] [서진시스템] 생산거점 재편…텍슨에 힘 실을까",
-          "risk": false
         }
       ],
-      "price": 36400,
-      "chg": 0.0385,
-      "activity": 4.7,
-      "foreign_today": 3312400000,
-      "inst_today": 327600000,
+      "price": 36200,
+      "chg": 0.0328,
+      "activity": 3.85,
+      "foreign_today": 3294200000,
+      "inst_today": 325800000,
       "exchange": "KOSDAQ"
-    },
-    {
-      "code": "298040",
-      "name": "효성중공업",
-      "close": 2007000,
-      "ret5": 0.1883,
-      "ret20": 0.004,
-      "rsi14": 56.6,
-      "vol20": 1.102,
-      "foreign_net": 51429257000,
-      "inst_net": 34440136500,
-      "score": 0.889,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "효성중공업 주가, 12월 2일 장중 2,161,000원 8.87% 상승",
-          "risk": false
-        }
-      ],
-      "price": 2157000,
-      "chg": 0.0866,
-      "activity": 3.48,
-      "foreign_today": 8628000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
     },
     {
       "code": "126340",
@@ -287,7 +351,7 @@
       "vol20": 1.699,
       "foreign_net": -7535363300,
       "inst_net": 9073692500,
-      "score": 0.852,
+      "score": 0.835,
       "news": [
         {
           "date": "12-02",
@@ -305,11 +369,11 @@
           "risk": false
         }
       ],
-      "price": 127300,
-      "chg": 0.0779,
-      "activity": 14.76,
+      "price": 129100,
+      "chg": 0.0931,
+      "activity": 11.96,
       "foreign_today": 0,
-      "inst_today": 1018400000,
+      "inst_today": 1032800000,
       "exchange": "KOSDAQ"
     },
     {
@@ -322,7 +386,7 @@
       "vol20": 1.485,
       "foreign_net": -1074950750,
       "inst_net": 816624725,
-      "score": 0.84,
+      "score": 0.807,
       "news": [
         {
           "date": "12-01",
@@ -335,10 +399,10 @@
           "risk": false
         }
       ],
-      "price": 39950,
-      "chg": 0.0217,
-      "activity": 5.14,
-      "foreign_today": 479400000,
+      "price": 39700,
+      "chg": 0.0153,
+      "activity": 4.28,
+      "foreign_today": 476400000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -352,13 +416,13 @@
       "vol20": 1.112,
       "foreign_net": 9721822350,
       "inst_net": 3185217450,
-      "score": 0.741,
+      "score": 0.761,
       "news": [],
-      "price": 64700,
-      "chg": 0.0838,
-      "activity": 4.53,
+      "price": 65400,
+      "chg": 0.0955,
+      "activity": 3.94,
       "foreign_today": 0,
-      "inst_today": 452900000,
+      "inst_today": 457800000,
       "exchange": "KOSPI"
     },
     {
