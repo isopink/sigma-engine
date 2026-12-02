@@ -81,8 +81,8 @@
     ]
   },
   "intraday": {
-    "time": "10:00",
-    "pool": 374,
+    "time": "10:30",
+    "pool": 375,
     "analyzed_new": 30,
     "passed": 11,
     "kept_prep": false
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3685,
-      "chg": 0.0712,
-      "activity": 9.27,
-      "foreign_today": 1573495000,
-      "inst_today": 427460000,
+      "price": 3690,
+      "chg": 0.0727,
+      "activity": 7.41,
+      "foreign_today": 1575630000,
+      "inst_today": 428040000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.486,
+      "score": 0.519,
       "news": [
         {
           "date": "12-02",
@@ -165,7 +165,7 @@
       "vol20": 0.901,
       "foreign_net": -92716368250,
       "inst_net": 51359197500,
-      "score": 0.097,
+      "score": 0.111,
       "news": [
         {
           "date": "12-02",
@@ -183,11 +183,11 @@
           "risk": false
         }
       ],
-      "price": 325500,
-      "chg": -0.0061,
-      "activity": 1.32,
+      "price": 327500,
+      "chg": 0.0,
+      "activity": 1.07,
       "foreign_today": 0,
-      "inst_today": 651000000,
+      "inst_today": 655000000,
       "exchange": "KOSPI"
     },
     {
@@ -200,16 +200,21 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.042,
+      "score": 0.086,
       "news": [
         {
           "date": "12-02",
-          "title": "비트코인 대신 기업을 산 버핏…네이버·삼성SDS·미래에셋증권의 기회",
+          "title": "미래에셋증권 자회사, 英 리테일 ETF 시장 진출…유동성 공급",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "박현주 회장 장남, 미래에셋증권 팀장 승진…PI 성장투자팀장 맡아",
+          "title": "[카드] 미래에셋증권 런던법인, 英 개인투자자 ETF 시장 본격 진출…유...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "미래에셋증권 英 자회사, 현지 개인투자자 ETF 호가 제시 나서",
           "risk": false
         }
       ],
@@ -227,7 +232,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.917,
+      "score": 0.926,
       "news": [
         {
           "date": "12-02",
@@ -240,46 +245,11 @@
           "risk": false
         }
       ],
-      "price": 37000,
-      "chg": 0.0556,
-      "activity": 6.23,
-      "foreign_today": 3367000000,
-      "inst_today": 333000000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "126340",
-      "name": "비나텍",
-      "close": 123400,
-      "ret5": 0.3681,
-      "ret20": 0.385,
-      "rsi14": 67.1,
-      "vol20": 1.699,
-      "foreign_net": -7535363300,
-      "inst_net": 9073692500,
-      "score": 0.903,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X 대규모 연료전지 기대.. 12% '급등'",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X 연료전지 수혜 기대감에 연이틀 급등",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "비나텍 주가 7.37% 상승…24% 급등 이어 13만원선 넘보나",
-          "risk": false
-        }
-      ],
-      "price": 131600,
-      "chg": 0.1143,
-      "activity": 19.62,
-      "foreign_today": 0,
-      "inst_today": 1052800000,
+      "price": 36400,
+      "chg": 0.0385,
+      "activity": 4.7,
+      "foreign_today": 3312400000,
+      "inst_today": 327600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -292,25 +262,55 @@
       "vol20": 1.102,
       "foreign_net": 51429257000,
       "inst_net": 34440136500,
-      "score": 0.903,
+      "score": 0.889,
       "news": [
         {
           "date": "12-02",
           "title": "효성중공업 주가, 12월 2일 장중 2,161,000원 8.87% 상승",
           "risk": false
+        }
+      ],
+      "price": 2157000,
+      "chg": 0.0866,
+      "activity": 3.48,
+      "foreign_today": 8628000000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "126340",
+      "name": "비나텍",
+      "close": 123400,
+      "ret5": 0.3681,
+      "ret20": 0.385,
+      "rsi14": 67.1,
+      "vol20": 1.699,
+      "foreign_net": -7535363300,
+      "inst_net": 9073692500,
+      "score": 0.852,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "[특징주] 비나텍, 스페이스X발 블룸에너지 연이은 급등에 11%대 강세...이...",
+          "risk": false
         },
         {
           "date": "12-02",
-          "title": "미국 데이터센터 전력망 구축 속도…HD현대일렉트릭·효성중공업에 '시...",
+          "title": "비나텍 주가, 12월 2일 장중 132,900원 12.53% 상승",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[특징주] 비나텍, 스페이스X 대규모 연료전지 기대.. 12% '급등'",
           "risk": false
         }
       ],
-      "price": 2165000,
-      "chg": 0.0907,
-      "activity": 4.1,
-      "foreign_today": 8660000000,
-      "inst_today": 0,
-      "exchange": "KOSPI"
+      "price": 127300,
+      "chg": 0.0779,
+      "activity": 14.76,
+      "foreign_today": 0,
+      "inst_today": 1018400000,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "089890",
@@ -322,7 +322,7 @@
       "vol20": 1.485,
       "foreign_net": -1074950750,
       "inst_net": 816624725,
-      "score": 0.861,
+      "score": 0.84,
       "news": [
         {
           "date": "12-01",
@@ -335,47 +335,31 @@
           "risk": false
         }
       ],
-      "price": 41300,
-      "chg": 0.0563,
-      "activity": 6.89,
-      "foreign_today": 495600000,
+      "price": 39950,
+      "chg": 0.0217,
+      "activity": 5.14,
+      "foreign_today": 479400000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "356860",
-      "name": "티엘비",
-      "close": 44400,
-      "ret5": 0.1341,
-      "ret20": 0.2065,
-      "rsi14": 55.8,
-      "vol20": 1.822,
-      "foreign_net": 13578507700,
-      "inst_net": 10360413000,
-      "score": 0.681,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "AI 메모리 기판이 판도 바꾸는 PCB 시장… 심텍·티엘비 수주 탄력",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[종목 브리핑] 티엘비, 12월 1일 거래량 100만주 웃돌아",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "iM증권 \"AI 서버 기판 납기 56주까지 늘었다…티엘비·코리아써키트 수...",
-          "risk": false
-        }
-      ],
-      "price": 46650,
-      "chg": 0.0786,
-      "activity": 3.5,
-      "foreign_today": 1399500000,
-      "inst_today": 699750000,
-      "exchange": "KOSDAQ"
+      "code": "103590",
+      "name": "일진전기",
+      "close": 60900,
+      "ret5": 0.1556,
+      "ret20": 0.1154,
+      "rsi14": 56.4,
+      "vol20": 1.112,
+      "foreign_net": 9721822350,
+      "inst_net": 3185217450,
+      "score": 0.741,
+      "news": [],
+      "price": 64700,
+      "chg": 0.0838,
+      "activity": 4.53,
+      "foreign_today": 0,
+      "inst_today": 452900000,
+      "exchange": "KOSPI"
     },
     {
       "code": "114800",
