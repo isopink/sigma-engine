@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "11:30",
-    "pool": 408,
+    "time": "12:00",
+    "pool": 411,
     "analyzed_new": 30,
-    "passed": 15,
+    "passed": 16,
     "kept_prep": false
   },
   "candidates": [
@@ -107,20 +107,20 @@
         },
         {
           "date": "12-02",
-          "title": "[종목 브리핑] 한온시스템 8.18% 올라 3440원 마감",
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
           "risk": false
         },
         {
-          "date": "12-01",
-          "title": "LS ELECTRIC·한온시스템 '폭풍쇼'…전기차 전력·열관리 시장 커진다",
+          "date": "12-02",
+          "title": "[종목 브리핑] 한온시스템 8.18% 올라 3440원 마감",
           "risk": false
         }
       ],
-      "price": 3665,
-      "chg": 0.0654,
-      "activity": 5.51,
-      "foreign_today": 1645585000,
-      "inst_today": 1268090000,
+      "price": 3640,
+      "chg": 0.0581,
+      "activity": 4.97,
+      "foreign_today": 1634360000,
+      "inst_today": 1259440000,
       "exchange": "KOSPI"
     },
     {
@@ -133,8 +133,13 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.562,
+      "score": 0.565,
       "news": [
+        {
+          "date": "12-02",
+          "title": "내년 컨테이너 운임 30% 하락 전망…HMM, 벌크 키운다",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "운임 하나에 울고 웃던 HMM…벌크가 ‘두 번째 엔진’ 됐다",
@@ -144,15 +149,42 @@
           "date": "12-01",
           "title": "LS증권 \"HMM, 벌크로 이익 하단 확보… 반면 컨테이너 부담 여전\"",
           "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "[CEO와칭] 최원혁 HMM 대표, 연임으로 29조 투자 이어간다…해운 체질 개...",
-          "risk": false
         }
       ],
       "foreign_today": 3167100000,
       "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "001040",
+      "name": "CJ",
+      "close": 132000,
+      "ret5": 0.1839,
+      "ret20": 0.1599,
+      "rsi14": 68.9,
+      "vol20": 0.445,
+      "foreign_net": 13488760500,
+      "inst_net": -6118306050,
+      "score": 0.471,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "샐러드만으론 부족하다… CJ푸드빌, '커먼이츠'로 라이트밀 시장 공략",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "강남 한복판에서 건강한 한 끼...CJ푸드빌, ‘커먼이츠’ 문 연다",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "‘급식 전문성으로 복지 사각지대 지원’…CJ프레시웨이의 상생법",
+          "risk": false
+        }
+      ],
+      "foreign_today": 0,
+      "inst_today": 660000000,
       "exchange": "KOSPI"
     },
     {
@@ -165,7 +197,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.43,
+      "score": 0.428,
       "news": [
         {
           "date": "12-02",
@@ -197,21 +229,16 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.258,
+      "score": 0.283,
       "news": [
         {
           "date": "12-02",
+          "title": "SK증권 \"증권주 추가 하락 가능성 제한적, 최선호주 삼성증권 NH투자증권...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
           "title": "삼성증권, KCPI 우수기업 선정… VOC 기반 고객 중심 소비자보호 강화",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "삼성증권 \"내년 국내 증시 재평가…금리인상 마무리 후 반등\"",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "삼성증권 “고금리 역풍 걷히고 ‘골디락스’ 온다…AI 사이클은 진행형...",
           "risk": false
         }
       ],
@@ -229,7 +256,7 @@
       "vol20": 0.987,
       "foreign_net": 9373301000,
       "inst_net": 14239083250,
-      "score": 0.258,
+      "score": 0.268,
       "news": [
         {
           "date": "12-02",
@@ -247,11 +274,11 @@
           "risk": false
         }
       ],
-      "price": 496500,
-      "chg": 0.0344,
-      "activity": 2.48,
+      "price": 493500,
+      "chg": 0.0281,
+      "activity": 2.29,
       "foreign_today": 0,
-      "inst_today": 496500000,
+      "inst_today": 493500000,
       "exchange": "KOSPI"
     },
     {
@@ -264,7 +291,7 @@
       "vol20": 0.867,
       "foreign_net": -2441990800,
       "inst_net": 28743840450,
-      "score": 0.188,
+      "score": 0.196,
       "news": [
         {
           "date": "12-02",
@@ -291,7 +318,7 @@
       "vol20": 0.901,
       "foreign_net": -92716368250,
       "inst_net": 51359197500,
-      "score": 0.102,
+      "score": 0.13,
       "news": [
         {
           "date": "12-02",
@@ -311,7 +338,7 @@
       ],
       "price": 326500,
       "chg": -0.0031,
-      "activity": 0.85,
+      "activity": 0.77,
       "foreign_today": 0,
       "inst_today": 326500000,
       "exchange": "KOSPI"
@@ -326,21 +353,21 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.055,
+      "score": 0.08,
       "news": [
         {
           "date": "12-02",
+          "title": "박현주 장남,미래에셋증권 팀장 승진",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "교보생명·미래에셋증권 등 8곳, 우수 퇴직연금사업자 선정…비결은?",
+          "risk": false
+        },
+        {
+          "date": "12-02",
           "title": "미래에셋증권, 영국 개인투자자 ETF 시장 진출…유동성 공급 확대",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "미래에셋증권 MAPS UK, 영국 개인투자자 ETF 시장에 호가 공급",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "미래에셋증권 런던법인 자회사, 영국 개인 ETF 시장에 유동성 공급",
           "risk": false
         }
       ],
@@ -358,60 +385,25 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.977,
+      "score": 0.942,
       "news": [
+        {
+          "date": "12-02",
+          "title": "가온전선 주가 장중 12%대 상승, 미국 에너지 인허가 법안 하원 통과 영...",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "[특징주] 가온전선, 전선주 매수세 집중 속 급등...미국 법인 LSCUS 북미...",
           "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 가온전선, 美 자회사 540억원 AI 데이터센터 케이블 공급에 13...",
-          "risk": false
         }
       ],
-      "price": 270500,
-      "chg": 0.0929,
-      "activity": 7.18,
+      "price": 267500,
+      "chg": 0.0808,
+      "activity": 6.36,
       "foreign_today": 0,
-      "inst_today": 1352500000,
+      "inst_today": 1337500000,
       "exchange": "KOSPI"
-    },
-    {
-      "code": "126340",
-      "name": "비나텍",
-      "close": 123400,
-      "ret5": 0.3681,
-      "ret20": 0.385,
-      "rsi14": 67.1,
-      "vol20": 1.699,
-      "foreign_net": -7535363300,
-      "inst_net": 9073692500,
-      "score": 0.844,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "[ET특징주] 비나텍, 스페이스X 블룸에너지 공급 수혜 기대감에 이틀째 ...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X 데이터센터 전력 공급 기대에 이틀 연속 급...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X발 블룸에너지 연이은 급등에 11%대 강세...이...",
-          "risk": false
-        }
-      ],
-      "price": 126900,
-      "chg": 0.0745,
-      "activity": 9.78,
-      "foreign_today": 0,
-      "inst_today": 1269000000,
-      "exchange": "KOSDAQ"
     },
     {
       "code": "178320",
@@ -423,7 +415,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.844,
+      "score": 0.841,
       "news": [
         {
           "date": "12-02",
@@ -436,11 +428,46 @@
           "risk": false
         }
       ],
-      "price": 35800,
-      "chg": 0.0214,
-      "activity": 3.27,
-      "foreign_today": 2434400000,
-      "inst_today": 429600000,
+      "price": 35500,
+      "chg": 0.0128,
+      "activity": 2.88,
+      "foreign_today": 2414000000,
+      "inst_today": 426000000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "126340",
+      "name": "비나텍",
+      "close": 123400,
+      "ret5": 0.3681,
+      "ret20": 0.385,
+      "rsi14": 67.1,
+      "vol20": 1.699,
+      "foreign_net": -7535363300,
+      "inst_net": 9073692500,
+      "score": 0.841,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "비나텍 주가 장중 9%대 상승, 협력사 블룸에너지 '스페이스X' 공급 기대...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[ET특징주] 비나텍, 스페이스X 블룸에너지 공급 수혜 기대감에 이틀째 ...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[특징주] 비나텍, 스페이스X 데이터센터 전력 공급 기대에 이틀 연속 급...",
+          "risk": false
+        }
+      ],
+      "price": 125100,
+      "chg": 0.0593,
+      "activity": 8.54,
+      "foreign_today": 0,
+      "inst_today": 1251000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -453,31 +480,31 @@
       "vol20": 1.112,
       "foreign_net": 9721822350,
       "inst_net": 3185217450,
-      "score": 0.789,
+      "score": 0.768,
       "news": [],
-      "price": 64300,
-      "chg": 0.0771,
-      "activity": 3.48,
+      "price": 63900,
+      "chg": 0.0704,
+      "activity": 3.16,
       "foreign_today": 0,
-      "inst_today": 771600000,
+      "inst_today": 766800000,
       "exchange": "KOSPI"
     },
     {
-      "code": "125490",
-      "name": "한라캐스트",
-      "close": 13860,
-      "ret5": 0.2634,
-      "ret20": 0.4438,
-      "rsi14": 69.9,
-      "vol20": 1.053,
-      "foreign_net": -3423259585,
-      "inst_net": 7972021190,
-      "score": 0.719,
+      "code": "108490",
+      "name": "로보티즈",
+      "close": 304500,
+      "ret5": 0.0817,
+      "ret20": 0.293,
+      "rsi14": 63.0,
+      "vol20": 1.149,
+      "foreign_net": 10210230500,
+      "inst_net": 3670055750,
+      "score": 0.746,
       "news": [],
-      "price": 13800,
-      "chg": 0.0169,
-      "activity": 3.91,
-      "foreign_today": 676200000,
+      "price": 301500,
+      "chg": 0.0067,
+      "activity": 1.6,
+      "foreign_today": 5728500000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
