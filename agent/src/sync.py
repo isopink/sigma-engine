@@ -365,10 +365,28 @@ def active(now=None):
     return True if not win else in_window(tuple(win), now)
 
 
+TASKS = ["Hynix298-decide", "Hynix298-decide-am", "Hynix298-decide-mid", "Hynix298-decide-pm", "Hynix298-monitor",
+         "Hynix298-prep", "Hynix298-close", "Hynix298-tune", "Hynix298-review", "Hynix298-review-mid",
+         "Hynix298-report", "Hynix298-snapshot", "Hynix298-sync"]
+
+
+def retire():
+    """12-02 S.Lee: 대회가 끝났으면 작업 스케줄러의 Hynix298 작업을 모두 끄고 감시 · 잔고 수집을 멈춤 (다시 켜려면 작업을 사용으로)."""
+    for t in TASKS:
+        subprocess.run(["schtasks", "/Change", "/TN", t, "/DISABLE"], capture_output=True, input="", timeout=60)
+    for pat in ("run.py monitor", "monitor.py", "snapshot.py"):
+        for pid in processes(pat):
+            subprocess.run(["taskkill", "/PID", str(pid), "/F"], capture_output=True, input="", timeout=60)
+    log(f"대회가 {C.params()['competition']['end']} 에 끝나 Hynix298 작업을 모두 끄고 종료")
+
+
 def loop():
     keep = single_instance()
     if not keep:
         log("이미 다른 sync 가 실행 중이라 종료")
+        return 0
+    if C.competition_over():
+        retire()
         return 0
     log(f"코드 동기화 시작 · {INTERVAL}초 간격 · {C.ROOT}")
     resting = False

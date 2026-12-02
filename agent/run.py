@@ -191,6 +191,9 @@ def main():
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
     kind, dry = a.kind, a.dry
+    if kind != "sync" and C.competition_over():   # 12-02 S.Lee: 대회 끝 → 판단 · 주문 · 감시 모두 안 함
+        log(f"대회가 {C.params()['competition']['end']} 에 끝나 실행하지 않음 ({kind})")
+        return
 
     if kind == "monitor":
         import monitor

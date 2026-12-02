@@ -461,6 +461,11 @@ def missed_trade(t=None, p=None, rows=None):
     return None if done else last
 
 
+def competition_over(t=None, p=None):
+    """대회 기간(params.competition.end)이 끝났는지. 12-02 S.Lee: 끝난 뒤에도 판단 · 주문이 돌고 있었음."""
+    return (t or now()).date().isoformat() > (p or params())["competition"]["end"]
+
+
 def slot_done(t=None, rows=None):
     """이번 매매 회차(_slot)의 매매 실행이 오늘 이미 있었는지 (11-23: 작업이 15분마다 깨어나 30분 회차를 두 번 매매해 사용 한도를 다 씀)."""
     s, d = _slot(t), (t or now()).date().isoformat()
