@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "11:00",
-    "pool": 376,
+    "time": "11:30",
+    "pool": 408,
     "analyzed_new": 30,
-    "passed": 13,
+    "passed": 15,
     "kept_prep": false
   },
   "candidates": [
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3695,
-      "chg": 0.0741,
-      "activity": 6.45,
-      "foreign_today": 1577765000,
-      "inst_today": 428620000,
+      "price": 3665,
+      "chg": 0.0654,
+      "activity": 5.51,
+      "foreign_today": 1645585000,
+      "inst_today": 1268090000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.495,
+      "score": 0.562,
       "news": [
         {
           "date": "12-02",
@@ -151,7 +151,7 @@
           "risk": false
         }
       ],
-      "foreign_today": 1331100000,
+      "foreign_today": 3167100000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -165,7 +165,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.459,
+      "score": 0.43,
       "news": [
         {
           "date": "12-02",
@@ -183,8 +183,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 647900000,
-      "inst_today": 176700000,
+      "foreign_today": 412300000,
+      "inst_today": 412300000,
       "exchange": "KOSPI"
     },
     {
@@ -197,8 +197,13 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.284,
+      "score": 0.258,
       "news": [
+        {
+          "date": "12-02",
+          "title": "삼성증권, KCPI 우수기업 선정… VOC 기반 고객 중심 소비자보호 강화",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "삼성증권 \"내년 국내 증시 재평가…금리인상 마무리 후 반등\"",
@@ -210,7 +215,69 @@
           "risk": false
         }
       ],
-      "foreign_today": 1688000000,
+      "foreign_today": 1434800000,
+      "inst_today": 422000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "close": 492500,
+      "ret5": 0.2826,
+      "ret20": 0.103,
+      "rsi14": 59.9,
+      "vol20": 0.987,
+      "foreign_net": 9373301000,
+      "inst_net": 14239083250,
+      "score": 0.258,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "GPU만 잘 팔리는 게 아니다…HD현대일렉트릭·GST로 번지는 AI 투자 효과",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "미국 데이터센터 전력망 구축 속도…HD현대일렉트릭·효성중공업에 '시...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "블룸 에너지 급등이 던진 신호… HD현대일렉트릭·효성중공업으로 번지...",
+          "risk": false
+        }
+      ],
+      "price": 496500,
+      "chg": 0.0344,
+      "activity": 2.48,
+      "foreign_today": 0,
+      "inst_today": 496500000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "071050",
+      "name": "한국금융지주",
+      "close": 161600,
+      "ret5": 0.2918,
+      "ret20": 0.0941,
+      "rsi14": 66.9,
+      "vol20": 0.867,
+      "foreign_net": -2441990800,
+      "inst_net": 28743840450,
+      "score": 0.188,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "무신사에 업스테이지·리벨리온까지…IPO 대어 몰리면 한국금융지주·N...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "10조7600억원 증안펀드 움직인다… 한국금융지주·삼성증권도 수혜 기대",
+          "risk": false
+        }
+      ],
+      "foreign_today": 808000000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -224,7 +291,7 @@
       "vol20": 0.901,
       "foreign_net": -92716368250,
       "inst_net": 51359197500,
-      "score": 0.138,
+      "score": 0.102,
       "news": [
         {
           "date": "12-02",
@@ -242,11 +309,11 @@
           "risk": false
         }
       ],
-      "price": 327000,
-      "chg": -0.0015,
-      "activity": 0.97,
+      "price": 326500,
+      "chg": -0.0031,
+      "activity": 0.85,
       "foreign_today": 0,
-      "inst_today": 654000000,
+      "inst_today": 326500000,
       "exchange": "KOSPI"
     },
     {
@@ -259,57 +326,92 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.128,
+      "score": 0.055,
       "news": [
         {
           "date": "12-02",
-          "title": "미래에셋증권 런던법인, 영국 리테일 ETF 시장 유동성 공급 개시",
+          "title": "미래에셋증권, 영국 개인투자자 ETF 시장 진출…유동성 공급 확대",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권 英 자회사, ETF 시장조성자 합류",
+          "title": "미래에셋증권 MAPS UK, 영국 개인투자자 ETF 시장에 호가 공급",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권 영국 자회사 MAPS UK, 현지 리테일 거래망 'Iress RSP' 합류",
+          "title": "미래에셋증권 런던법인 자회사, 영국 개인 ETF 시장에 유동성 공급",
           "risk": false
         }
       ],
       "foreign_today": 0,
-      "inst_today": 414400000,
+      "inst_today": 518000000,
       "exchange": "KOSPI"
     },
     {
-      "code": "298040",
-      "name": "효성중공업",
-      "close": 2007000,
-      "ret5": 0.1883,
-      "ret20": 0.004,
-      "rsi14": 56.6,
-      "vol20": 1.102,
-      "foreign_net": 51429257000,
-      "inst_net": 34440136500,
-      "score": 0.917,
+      "code": "000500",
+      "name": "가온전선",
+      "close": 252000,
+      "ret5": 0.156,
+      "ret20": 0.0815,
+      "rsi14": 58.1,
+      "vol20": 1.307,
+      "foreign_net": 15616904150,
+      "inst_net": 5270812900,
+      "score": 0.977,
       "news": [
         {
           "date": "12-02",
-          "title": "커지는 원전 시장…효성중공업·LS ELECTRIC 등 전력기기주 '화색도네'",
+          "title": "[특징주] 가온전선, 전선주 매수세 집중 속 급등...미국 법인 LSCUS 북미...",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "효성중공업 주가, 12월 2일 장중 2,161,000원 8.87% 상승",
+          "title": "[특징주] 가온전선, 美 자회사 540억원 AI 데이터센터 케이블 공급에 13...",
           "risk": false
         }
       ],
-      "price": 2168000,
-      "chg": 0.0922,
-      "activity": 3.04,
-      "foreign_today": 8672000000,
-      "inst_today": 0,
+      "price": 270500,
+      "chg": 0.0929,
+      "activity": 7.18,
+      "foreign_today": 0,
+      "inst_today": 1352500000,
       "exchange": "KOSPI"
+    },
+    {
+      "code": "126340",
+      "name": "비나텍",
+      "close": 123400,
+      "ret5": 0.3681,
+      "ret20": 0.385,
+      "rsi14": 67.1,
+      "vol20": 1.699,
+      "foreign_net": -7535363300,
+      "inst_net": 9073692500,
+      "score": 0.844,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "[ET특징주] 비나텍, 스페이스X 블룸에너지 공급 수혜 기대감에 이틀째 ...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[특징주] 비나텍, 스페이스X 데이터센터 전력 공급 기대에 이틀 연속 급...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[특징주] 비나텍, 스페이스X발 블룸에너지 연이은 급등에 11%대 강세...이...",
+          "risk": false
+        }
+      ],
+      "price": 126900,
+      "chg": 0.0745,
+      "activity": 9.78,
+      "foreign_today": 0,
+      "inst_today": 1269000000,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "178320",
@@ -321,7 +423,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.89,
+      "score": 0.844,
       "news": [
         {
           "date": "12-02",
@@ -334,76 +436,11 @@
           "risk": false
         }
       ],
-      "price": 36200,
-      "chg": 0.0328,
-      "activity": 3.85,
-      "foreign_today": 3294200000,
-      "inst_today": 325800000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "126340",
-      "name": "비나텍",
-      "close": 123400,
-      "ret5": 0.3681,
-      "ret20": 0.385,
-      "rsi14": 67.1,
-      "vol20": 1.699,
-      "foreign_net": -7535363300,
-      "inst_net": 9073692500,
-      "score": 0.835,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X발 블룸에너지 연이은 급등에 11%대 강세...이...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "비나텍 주가, 12월 2일 장중 132,900원 12.53% 상승",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[특징주] 비나텍, 스페이스X 대규모 연료전지 기대.. 12% '급등'",
-          "risk": false
-        }
-      ],
-      "price": 129100,
-      "chg": 0.0931,
-      "activity": 11.96,
-      "foreign_today": 0,
-      "inst_today": 1032800000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "089890",
-      "name": "코세스",
-      "close": 40100,
-      "ret5": 0.1441,
-      "ret20": 0.3213,
-      "rsi14": 60.7,
-      "vol20": 1.485,
-      "foreign_net": -1074950750,
-      "inst_net": 816624725,
-      "score": 0.807,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "코세스·사피엔반도체 '덩실덩실'… 차세대 디스플레이 시장 확대 박차",
-          "risk": false
-        }
-      ],
-      "price": 39700,
-      "chg": 0.0153,
-      "activity": 4.28,
-      "foreign_today": 476400000,
-      "inst_today": 0,
+      "price": 35800,
+      "chg": 0.0214,
+      "activity": 3.27,
+      "foreign_today": 2434400000,
+      "inst_today": 429600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -416,14 +453,33 @@
       "vol20": 1.112,
       "foreign_net": 9721822350,
       "inst_net": 3185217450,
-      "score": 0.761,
+      "score": 0.789,
       "news": [],
-      "price": 65400,
-      "chg": 0.0955,
-      "activity": 3.94,
+      "price": 64300,
+      "chg": 0.0771,
+      "activity": 3.48,
       "foreign_today": 0,
-      "inst_today": 457800000,
+      "inst_today": 771600000,
       "exchange": "KOSPI"
+    },
+    {
+      "code": "125490",
+      "name": "한라캐스트",
+      "close": 13860,
+      "ret5": 0.2634,
+      "ret20": 0.4438,
+      "rsi14": 69.9,
+      "vol20": 1.053,
+      "foreign_net": -3423259585,
+      "inst_net": 7972021190,
+      "score": 0.719,
+      "news": [],
+      "price": 13800,
+      "chg": 0.0169,
+      "activity": 3.91,
+      "foreign_today": 676200000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "114800",
