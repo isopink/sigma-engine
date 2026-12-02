@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "12:30",
-    "pool": 409,
+    "time": "13:00",
+    "pool": 410,
     "analyzed_new": 30,
-    "passed": 18,
+    "passed": 19,
     "kept_prep": false
   },
   "candidates": [
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3660,
-      "chg": 0.064,
-      "activity": 4.48,
-      "foreign_today": 1643340000,
-      "inst_today": 1266360000,
+      "price": 3665,
+      "chg": 0.0654,
+      "activity": 4.1,
+      "foreign_today": 1645585000,
+      "inst_today": 1268090000,
       "exchange": "KOSPI"
     },
     {
@@ -133,7 +133,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.563,
+      "score": 0.564,
       "news": [
         {
           "date": "12-02",
@@ -165,7 +165,7 @@
       "vol20": 0.427,
       "foreign_net": 10581585550,
       "inst_net": -11267811250,
-      "score": 0.544,
+      "score": 0.546,
       "news": [],
       "foreign_today": 2454000000,
       "inst_today": 0,
@@ -181,26 +181,53 @@
       "vol20": 0.445,
       "foreign_net": 13488760500,
       "inst_net": -6118306050,
-      "score": 0.475,
+      "score": 0.479,
       "news": [
         {
           "date": "12-02",
-          "title": "[현장] CJ푸드빌의 웰니스 식당 ‘커먼이츠’, 1만원대 오피스 점심 공...",
+          "title": "방송·커머스·AI광고 한데 묶는다…CJ ENM, 통합광고 전략 공개",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ문화재단·CGV, 설립 20주년 기념 '스토리업 쇼츠 특별전' 개최·'일월...",
+          "title": "CJ프레시웨이, 지역사회공헌 인정기업 2년 연속 선정",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ프레시웨이·CJ온스타일, 지역사회공헌 인정기업 2년 연속 선정·'온스...",
+          "title": "CJ CGV 베트남, 한국 법인보다 영업익 2배 더 벌어.. 9개월간 영업이익 ...",
           "risk": false
         }
       ],
       "foreign_today": 0,
       "inst_today": 660000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "009420",
+      "name": "한올바이오파마",
+      "close": 60400,
+      "ret5": 0.1615,
+      "ret20": 0.6435,
+      "rsi14": 74.1,
+      "vol20": 0.955,
+      "foreign_net": 8329365400,
+      "inst_net": 6159755900,
+      "score": 0.448,
+      "news": [
+        {
+          "date": "12-01",
+          "title": "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
+          "risk": false
+        },
+        {
+          "date": "11-30",
+          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
+          "risk": false
+        }
+      ],
+      "foreign_today": 483200000,
+      "inst_today": 120800000,
       "exchange": "KOSPI"
     },
     {
@@ -213,7 +240,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.424,
+      "score": 0.429,
       "news": [
         {
           "date": "12-02",
@@ -245,7 +272,7 @@
       "vol20": 0.824,
       "foreign_net": 26417402850,
       "inst_net": 21417862650,
-      "score": 0.316,
+      "score": 0.325,
       "news": [
         {
           "date": "12-02",
@@ -263,11 +290,11 @@
           "risk": false
         }
       ],
-      "price": 185200,
-      "chg": -0.0027,
-      "activity": 1.06,
+      "price": 185000,
+      "chg": -0.0038,
+      "activity": 1.01,
       "foreign_today": 0,
-      "inst_today": 555600000,
+      "inst_today": 555000000,
       "exchange": "KOSPI"
     },
     {
@@ -280,29 +307,29 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.285,
+      "score": 0.294,
       "news": [
+        {
+          "date": "12-02",
+          "title": "미래에셋증권, 신용융자 금리 '제자리'…금리 인상기 수익성 관리 과제",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "미래에셋증권 영국 자회사, 현지 개인투자자 ETF 시장조성 나서",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "미래에셋증권, 영국 개인투자자 ETF시장 진출…유동성 공급 확대",
           "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "미래에셋증권, 자체 알고리즘 거래 기술로 영국 개인투자자 ETF 시장 진...",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "박현주 장남,미래에셋증권 팀장 승진",
-          "risk": false
         }
       ],
-      "price": 25400,
-      "chg": -0.0039,
-      "activity": 1.77,
+      "price": 25525,
+      "chg": 0.001,
+      "activity": 1.64,
       "foreign_today": 0,
-      "inst_today": 508000000,
+      "inst_today": 510500000,
       "exchange": "KOSPI"
     },
     {
@@ -315,7 +342,7 @@
       "vol20": 0.987,
       "foreign_net": 9373301000,
       "inst_net": 14239083250,
-      "score": 0.285,
+      "score": 0.288,
       "news": [
         {
           "date": "12-02",
@@ -335,7 +362,7 @@
       ],
       "price": 492500,
       "chg": 0.026,
-      "activity": 2.24,
+      "activity": 2.07,
       "foreign_today": 0,
       "inst_today": 492500000,
       "exchange": "KOSPI"
@@ -350,7 +377,7 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.285,
+      "score": 0.288,
       "news": [
         {
           "date": "12-02",
@@ -399,7 +426,7 @@
       "vol20": 0.901,
       "foreign_net": -92716368250,
       "inst_net": 51359197500,
-      "score": 0.133,
+      "score": 0.141,
       "news": [
         {
           "date": "12-02",
@@ -419,7 +446,7 @@
       ],
       "price": 326000,
       "chg": -0.0046,
-      "activity": 0.7,
+      "activity": 0.65,
       "foreign_today": 0,
       "inst_today": 326000000,
       "exchange": "KOSPI"
@@ -434,7 +461,7 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.93,
+      "score": 0.933,
       "news": [
         {
           "date": "12-02",
@@ -449,7 +476,7 @@
       ],
       "price": 271000,
       "chg": 0.0949,
-      "activity": 5.83,
+      "activity": 5.29,
       "foreign_today": 0,
       "inst_today": 1355000000,
       "exchange": "KOSPI"
@@ -464,7 +491,7 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.842,
+      "score": 0.834,
       "news": [
         {
           "date": "12-02",
@@ -477,11 +504,11 @@
           "risk": false
         }
       ],
-      "price": 35600,
-      "chg": 0.0157,
-      "activity": 2.61,
-      "foreign_today": 2420800000,
-      "inst_today": 427200000,
+      "price": 35550,
+      "chg": 0.0143,
+      "activity": 2.35,
+      "foreign_today": 2417400000,
+      "inst_today": 426600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -494,7 +521,7 @@
       "vol20": 1.699,
       "foreign_net": -7535363300,
       "inst_net": 9073692500,
-      "score": 0.823,
+      "score": 0.822,
       "news": [
         {
           "date": "12-02",
@@ -514,7 +541,7 @@
       ],
       "price": 125700,
       "chg": 0.0644,
-      "activity": 7.71,
+      "activity": 6.93,
       "foreign_today": 0,
       "inst_today": 1257000000,
       "exchange": "KOSDAQ"
@@ -529,38 +556,48 @@
       "vol20": 1.149,
       "foreign_net": 10210230500,
       "inst_net": 3670055750,
-      "score": 0.772,
+      "score": 0.773,
       "news": [],
-      "price": 302500,
-      "chg": 0.01,
-      "activity": 1.48,
-      "foreign_today": 5747500000,
+      "price": 301000,
+      "chg": 0.005,
+      "activity": 1.4,
+      "foreign_today": 5719000000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
     {
-      "code": "003350",
-      "name": "한국화장품제조",
-      "close": 14140,
-      "ret5": 0.1813,
-      "ret20": 0.1963,
-      "rsi14": 57.0,
-      "vol20": 1.021,
-      "foreign_net": -64830840,
-      "inst_net": 304336740,
-      "score": 0.747,
+      "code": "010120",
+      "name": "LS ELECTRIC",
+      "close": 143700,
+      "ret5": 0.2345,
+      "ret20": -0.0626,
+      "rsi14": 55.6,
+      "vol20": 1.115,
+      "foreign_net": 20306516100,
+      "inst_net": 25716066000,
+      "score": 0.73,
       "news": [
         {
-          "date": "12-01",
-          "title": "한국화장품제조 30일 1만4000원에 장 마쳐",
+          "date": "12-02",
+          "title": "커지는 원전 시장…효성중공업·LS ELECTRIC 등 전력기기주 '화색도네'",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "엔비디아와 스페이스X의 AI 데이터센터 연합…LS ELECTRIC·HD현대일렉트...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "中 데이터센터 H100·블랙웰 서버 가동…한미반도체·LS ELECTRIC 공급망 ...",
           "risk": false
         }
       ],
-      "price": 14850,
-      "chg": 0.0569,
-      "activity": 4.09,
-      "foreign_today": 415800000,
-      "inst_today": 0,
+      "price": 152500,
+      "chg": 0.0793,
+      "activity": 2.52,
+      "foreign_today": 0,
+      "inst_today": 8692500000,
       "exchange": "KOSPI"
     },
     {
