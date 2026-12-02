@@ -145,5 +145,12 @@
     "kospi": null,
     "regime": "횡보",
     "cap": 0.7
+  },
+  {
+    "date": "2026-12-02",
+    "total": 48192999,
+    "kospi": null,
+    "regime": "횡보",
+    "cap": 0.7
   }
 ]
