@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "14:30",
-    "pool": 449,
+    "time": "15:00",
+    "pool": 448,
     "analyzed_new": 30,
-    "passed": 21,
+    "passed": 24,
     "kept_prep": false
   },
   "candidates": [
@@ -116,11 +116,11 @@
           "risk": false
         }
       ],
-      "price": 3695,
-      "chg": 0.0741,
-      "activity": 3.66,
-      "foreign_today": 1385625000,
-      "inst_today": 3351365000,
+      "price": 3680,
+      "chg": 0.0698,
+      "activity": 3.48,
+      "foreign_today": 1380000000,
+      "inst_today": 3337760000,
       "exchange": "KOSPI"
     },
     {
@@ -133,13 +133,13 @@
       "vol20": 0.555,
       "foreign_net": -30177125000,
       "inst_net": 37827573500,
-      "score": 0.583,
+      "score": 0.594,
       "news": [],
-      "price": 700000,
-      "chg": 0.016,
-      "activity": 0.76,
-      "foreign_today": 6300000000,
-      "inst_today": 4200000000,
+      "price": 694000,
+      "chg": 0.0073,
+      "activity": 0.75,
+      "foreign_today": 6246000000,
+      "inst_today": 4164000000,
       "exchange": "KOSPI"
     },
     {
@@ -152,7 +152,7 @@
       "vol20": 0.824,
       "foreign_net": 26417402850,
       "inst_net": 21417862650,
-      "score": 0.557,
+      "score": 0.562,
       "news": [
         {
           "date": "12-02",
@@ -170,11 +170,11 @@
           "risk": false
         }
       ],
-      "price": 186700,
-      "chg": 0.0054,
-      "activity": 0.89,
+      "price": 185500,
+      "chg": -0.0011,
+      "activity": 0.87,
       "foreign_today": 0,
-      "inst_today": 3734000000,
+      "inst_today": 3710000000,
       "exchange": "KOSPI"
     },
     {
@@ -187,21 +187,21 @@
       "vol20": 0.445,
       "foreign_net": 13488760500,
       "inst_net": -6118306050,
-      "score": 0.521,
+      "score": 0.526,
       "news": [
         {
           "date": "12-02",
-          "title": "[현장] 샌드위치 반쪽에 따뜻한 수프…CJ푸드빌 '커먼이츠', 강남 직장인...",
+          "title": "\"빕스는 기념일에, 커먼이츠는 매일\"…CJ푸드빌, 외식사업 '드라이브'",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ푸드빌, 강남역 '커먼이츠' 1호점 개점…웰니스 외식 시장 진출",
+          "title": "\"간편하면서도 건강한 한끼\"…CJ푸드빌, 강남역서 '커먼이츠' 첫선 [현장...",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "[현장] \"AI에 메뉴 물어보고 직장인 점심값 분석\"…CJ푸드빌, ‘커먼이츠...",
+          "title": "크리에이터 25명이 고른 연말 선물···CJ온스타일, '메리마켓' 개최",
           "risk": false
         }
       ],
@@ -219,7 +219,7 @@
       "vol20": 0.427,
       "foreign_net": 10581585550,
       "inst_net": -11267811250,
-      "score": 0.495,
+      "score": 0.5,
       "news": [],
       "foreign_today": 3067500000,
       "inst_today": 0,
@@ -235,7 +235,7 @@
       "vol20": 0.678,
       "foreign_net": 14935275500,
       "inst_net": 2554049050,
-      "score": 0.474,
+      "score": 0.479,
       "news": [
         {
           "date": "12-02",
@@ -262,7 +262,7 @@
       "vol20": 0.867,
       "foreign_net": -2441990800,
       "inst_net": 28743840450,
-      "score": 0.464,
+      "score": 0.474,
       "news": [
         {
           "date": "12-02",
@@ -289,7 +289,7 @@
       "vol20": 0.447,
       "foreign_net": 22478279200,
       "inst_net": -609959225,
-      "score": 0.458,
+      "score": 0.464,
       "news": [
         {
           "date": "12-02",
@@ -316,7 +316,7 @@
       "vol20": 0.872,
       "foreign_net": -16453822100,
       "inst_net": 6922400525,
-      "score": 0.417,
+      "score": 0.458,
       "news": [
         {
           "date": "12-02",
@@ -324,10 +324,10 @@
           "risk": false
         }
       ],
-      "price": 30500,
-      "chg": 0.0201,
-      "activity": 0.53,
-      "foreign_today": 1159000000,
+      "price": 31250,
+      "chg": 0.0452,
+      "activity": 0.67,
+      "foreign_today": 1187500000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -341,29 +341,29 @@
       "vol20": 0.932,
       "foreign_net": -56462513120,
       "inst_net": 59187082015,
-      "score": 0.406,
+      "score": 0.411,
       "news": [
         {
           "date": "12-02",
-          "title": "미래에셋증권, 영국 리테일 ETF 시장서 유동성 공급 개시",
+          "title": "미래에셋증권 런던법인 자회사, 英리테일 ETF 시장 유동성 공급",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권, 박현주 회장, 장남에 성장투자팀장 맡겼다…계열사서 옮...",
+          "title": "미래에셋증권, 영국 개인투자자 ETF 시장에 유동성 공급",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "미래에셋증권, 영국 개인투자자 ETF 시장 유동성 공급 확대",
+          "title": "미래에셋증권, 영국 리테일 ETF 시장 유동성 공급 시작",
           "risk": false
         }
       ],
-      "price": 25550,
-      "chg": 0.002,
-      "activity": 1.43,
+      "price": 25450,
+      "chg": -0.002,
+      "activity": 1.42,
       "foreign_today": 0,
-      "inst_today": 1635200000,
+      "inst_today": 1628800000,
       "exchange": "KOSPI"
     },
     {
@@ -376,7 +376,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.344,
+      "score": 0.349,
       "news": [
         {
           "date": "12-02",
@@ -421,11 +421,11 @@
           "risk": false
         }
       ],
-      "price": 193800,
-      "chg": 0.0276,
-      "activity": 0.83,
+      "price": 193600,
+      "chg": 0.0265,
+      "activity": 0.81,
       "foreign_today": 0,
-      "inst_today": 1162800000,
+      "inst_today": 1161600000,
       "exchange": "KOSDAQ"
     },
     {
@@ -438,21 +438,21 @@
       "vol20": 0.544,
       "foreign_net": -18082437150,
       "inst_net": 27114965650,
-      "score": 0.208,
+      "score": 0.219,
       "news": [
         {
           "date": "12-02",
-          "title": "교보생명·하나은행·NH투자증권, 퇴직연금 우수사업자 선정",
+          "title": "NH투자증권, 퇴직연금사업자평가 3년 연속 우수사업자…증권업계 유일",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "[부고] 최병확(NH투자증권 인프라투자1부장)씨 부친상",
+          "title": "NH투자증권, 퇴직연금 3년 연속 우수사업자…증권사 중 유일",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "NH투자증권, 홍성군에 농촌마을 냉장고 53대 기탁",
+          "title": "NH투자증권, 고용부장관상 수상…3년 연속 퇴직연금 우수사업자",
           "risk": false
         }
       ],
@@ -470,7 +470,7 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.125,
+      "score": 0.13,
       "news": [],
       "foreign_today": 1181600000,
       "inst_today": 253200000,
@@ -486,7 +486,7 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.922,
+      "score": 0.917,
       "news": [
         {
           "date": "12-02",
@@ -504,11 +504,11 @@
           "risk": false
         }
       ],
-      "price": 269500,
-      "chg": 0.0889,
-      "activity": 4.14,
+      "price": 267000,
+      "chg": 0.0788,
+      "activity": 3.88,
       "foreign_today": 0,
-      "inst_today": 2425500000,
+      "inst_today": 2403000000,
       "exchange": "KOSPI"
     },
     {
@@ -521,7 +521,7 @@
       "vol20": 1.437,
       "foreign_net": 1172361015,
       "inst_net": -96751825,
-      "score": 0.875,
+      "score": 0.865,
       "news": [
         {
           "date": "12-02",
@@ -539,11 +539,11 @@
           "risk": false
         }
       ],
-      "price": 14550,
-      "chg": 0.1098,
-      "activity": 5.12,
+      "price": 14240,
+      "chg": 0.0862,
+      "activity": 4.77,
       "foreign_today": 0,
-      "inst_today": 873000000,
+      "inst_today": 854400000,
       "exchange": "KOSDAQ"
     },
     {
@@ -556,8 +556,13 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.859,
+      "score": 0.854,
       "news": [
+        {
+          "date": "12-02",
+          "title": "[공시]서진시스템, SK온과 1303억원 규모 ESS 공급계약",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "서진시스템, 1303억원 규모 ESS 공급계약 체결",
@@ -567,43 +572,13 @@
           "date": "12-02",
           "title": "서진시스템, 매출 12.22% 규모 ESS 공급 계약 체결",
           "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[통신 기자재 점검] [서진시스템] 악화한 현금흐름…외연 확장 속 자금...",
-          "risk": false
         }
       ],
-      "price": 35700,
-      "chg": 0.0185,
-      "activity": 2.08,
-      "foreign_today": 2856000000,
-      "inst_today": 963900000,
-      "exchange": "KOSDAQ"
-    },
-    {
-      "code": "108490",
-      "name": "로보티즈",
-      "close": 304500,
-      "ret5": 0.0817,
-      "ret20": 0.293,
-      "rsi14": 63.0,
-      "vol20": 1.149,
-      "foreign_net": 10210230500,
-      "inst_net": 3670055750,
-      "score": 0.776,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "로보티즈 30만원 보합권…프랑스에 다이나믹셀 공급",
-          "risk": false
-        }
-      ],
-      "price": 298500,
-      "chg": -0.0033,
-      "activity": 1.17,
-      "foreign_today": 8656500000,
-      "inst_today": 0,
+      "price": 35200,
+      "chg": 0.0043,
+      "activity": 1.98,
+      "foreign_today": 2816000000,
+      "inst_today": 950400000,
       "exchange": "KOSDAQ"
     },
     {
@@ -616,7 +591,7 @@
       "vol20": 1.115,
       "foreign_net": 20306516100,
       "inst_net": 25716066000,
-      "score": 0.766,
+      "score": 0.776,
       "news": [
         {
           "date": "12-02",
@@ -634,12 +609,37 @@
           "risk": false
         }
       ],
-      "price": 152600,
-      "chg": 0.08,
-      "activity": 2.08,
+      "price": 151300,
+      "chg": 0.0708,
+      "activity": 1.99,
       "foreign_today": 0,
-      "inst_today": 15565200000,
+      "inst_today": 15432600000,
       "exchange": "KOSPI"
+    },
+    {
+      "code": "108490",
+      "name": "로보티즈",
+      "close": 304500,
+      "ret5": 0.0817,
+      "ret20": 0.293,
+      "rsi14": 63.0,
+      "vol20": 1.149,
+      "foreign_net": 10210230500,
+      "inst_net": 3670055750,
+      "score": 0.75,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "로보티즈 30만원 보합권…프랑스에 다이나믹셀 공급",
+          "risk": false
+        }
+      ],
+      "price": 296500,
+      "chg": -0.01,
+      "activity": 1.12,
+      "foreign_today": 8598500000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
     },
     {
       "code": "114800",
@@ -684,6 +684,108 @@
         }
       ],
       "exchange": "ETF"
+    },
+    {
+      "code": "043260",
+      "name": "성호전자",
+      "close": 27400,
+      "ret5": 0.1441,
+      "ret20": 0.1048,
+      "rsi14": 57.1,
+      "vol20": 1.443,
+      "foreign_net": 4853880475,
+      "inst_net": 4294936375,
+      "score": 0,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "인수 정보 미리 알고 성호전자 주식 매수…회사·PEF 임원 등 200억대 부...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[단독] 미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[단독] 'M&A 미공개 정보로 200억대 부당이득'.. 연루 상장사는 성호전자",
+          "risk": false
+        }
+      ],
+      "price": 21400,
+      "chg": -0.1705,
+      "foreign_today": 0,
+      "inst_today": 42800000,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "close": 33500,
+      "ret5": 0.1148,
+      "ret20": 0.0121,
+      "rsi14": 57.0,
+      "vol20": 1.372,
+      "foreign_net": 16471943200,
+      "inst_net": -8448631625,
+      "score": 0,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "원익홀딩스 3만1750원…오후 주가 4.80% 하락",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "원익홀딩스 사흘째 상승 마감…거래대금 1624억원",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "원익홀딩스 3만3700원…3분기 영업이익 253억원",
+          "risk": false
+        }
+      ],
+      "price": 30700,
+      "chg": -0.0795,
+      "foreign_today": 0,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "close": 184800,
+      "ret5": 0.521,
+      "ret20": 0.6225,
+      "rsi14": 79.2,
+      "vol20": 1.357,
+      "foreign_net": 29244422400,
+      "inst_net": 15726501950,
+      "score": 0,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "과기부, AI 해킹방어대회 시상식 개최…안랩 'Dropper'팀 종합우승",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "‘증시 피난처’ 보안주 너무 달렸나… 안랩·라온시큐어 7~8% 내려 [줍줍...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "안랩 소속 '드라퍼'(Dropper) 팀, 2026 AI 해킹 방어 대회 우승",
+          "risk": false
+        }
+      ],
+      "price": 170300,
+      "chg": -0.077,
+      "foreign_today": 0,
+      "inst_today": 1192100000,
+      "exchange": "KOSDAQ"
     }
   ]
 }
