@@ -81,10 +81,10 @@
     ]
   },
   "intraday": {
-    "time": "14:00",
+    "time": "14:30",
     "pool": 449,
     "analyzed_new": 30,
-    "passed": 20,
+    "passed": 21,
     "kept_prep": false
   },
   "candidates": [
@@ -107,20 +107,20 @@
         },
         {
           "date": "12-02",
-          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
+          "title": "한온시스템 3680원·6.98% 상승…3분기 영업이익 26.6% 늘어",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "[종목 브리핑] 한온시스템 8.18% 올라 3440원 마감",
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
           "risk": false
         }
       ],
-      "price": 3690,
-      "chg": 0.0727,
-      "activity": 3.88,
-      "foreign_today": 1686330000,
-      "inst_today": 2523960000,
+      "price": 3695,
+      "chg": 0.0741,
+      "activity": 3.66,
+      "foreign_today": 1385625000,
+      "inst_today": 3351365000,
       "exchange": "KOSPI"
     },
     {
@@ -133,13 +133,48 @@
       "vol20": 0.555,
       "foreign_net": -30177125000,
       "inst_net": 37827573500,
-      "score": 0.511,
+      "score": 0.583,
       "news": [],
-      "price": 694000,
-      "chg": 0.0073,
-      "activity": 0.74,
-      "foreign_today": 5552000000,
-      "inst_today": 2776000000,
+      "price": 700000,
+      "chg": 0.016,
+      "activity": 0.76,
+      "foreign_today": 6300000000,
+      "inst_today": 4200000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "003670",
+      "name": "포스코퓨처엠",
+      "close": 186500,
+      "ret5": 0.1317,
+      "ret20": 0.1248,
+      "rsi14": 59.4,
+      "vol20": 0.824,
+      "foreign_net": 26417402850,
+      "inst_net": 21417862650,
+      "score": 0.557,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "포스코퓨처엠 18만7100원…SK온과 LFP 양극재 공급계약",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 ...",
+          "risk": false
+        },
+        {
+          "date": "12-01",
+          "title": "[거래소 기관] 삼성SDI·포스코퓨처엠 사들이고 SK하이닉스·삼성전자는...",
+          "risk": false
+        }
+      ],
+      "price": 186700,
+      "chg": 0.0054,
+      "activity": 0.89,
+      "foreign_today": 0,
+      "inst_today": 3734000000,
       "exchange": "KOSPI"
     },
     {
@@ -152,57 +187,41 @@
       "vol20": 0.445,
       "foreign_net": 13488760500,
       "inst_net": -6118306050,
-      "score": 0.5,
+      "score": 0.521,
       "news": [
         {
           "date": "12-02",
-          "title": "CJ문화재단, 설립 20주년 기념 단편영화 10편 특별전 개최",
+          "title": "[현장] 샌드위치 반쪽에 따뜻한 수프…CJ푸드빌 '커먼이츠', 강남 직장인...",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "CJ푸드빌, 웰니스 라이트밀 브랜드 '커먼이츠' 론칭... 강남역에 1호점",
+          "title": "CJ푸드빌, 강남역 '커먼이츠' 1호점 개점…웰니스 외식 시장 진출",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "AI 페르소나로 브랜드·메뉴 검증…CJ푸드빌, 신규 브랜드 '커먼이츠' 출...",
+          "title": "[현장] \"AI에 메뉴 물어보고 직장인 점심값 분석\"…CJ푸드빌, ‘커먼이츠...",
           "risk": false
         }
       ],
       "foreign_today": 0,
-      "inst_today": 1320000000,
+      "inst_today": 1452000000,
       "exchange": "KOSPI"
     },
     {
-      "code": "011200",
-      "name": "HMM",
-      "close": 22950,
-      "ret5": 0.0456,
-      "ret20": -0.0129,
-      "rsi14": 57.8,
-      "vol20": 0.447,
-      "foreign_net": 22478279200,
-      "inst_net": -609959225,
-      "score": 0.489,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "내년 컨테이너 운임 30% 하락 전망…HMM, 벌크 키운다",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "운임 하나에 울고 웃던 HMM…벌크가 ‘두 번째 엔진’ 됐다",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "LS증권 \"HMM, 벌크로 이익 하단 확보… 반면 컨테이너 부담 여전\"",
-          "risk": false
-        }
-      ],
-      "foreign_today": 2983500000,
+      "code": "086280",
+      "name": "현대글로비스",
+      "close": 204500,
+      "ret5": 0.0225,
+      "ret20": 0.0149,
+      "rsi14": 54.8,
+      "vol20": 0.427,
+      "foreign_net": 10581585550,
+      "inst_net": -11267811250,
+      "score": 0.495,
+      "news": [],
+      "foreign_today": 3067500000,
       "inst_today": 0,
       "exchange": "KOSPI"
     },
@@ -216,7 +235,7 @@
       "vol20": 0.678,
       "foreign_net": 14935275500,
       "inst_net": 2554049050,
-      "score": 0.472,
+      "score": 0.474,
       "news": [
         {
           "date": "12-02",
@@ -229,24 +248,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 739200000,
+      "foreign_today": 862400000,
       "inst_today": 308000000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "086280",
-      "name": "현대글로비스",
-      "close": 204500,
-      "ret5": 0.0225,
-      "ret20": 0.0149,
-      "rsi14": 54.8,
-      "vol20": 0.427,
-      "foreign_net": 10581585550,
-      "inst_net": -11267811250,
-      "score": 0.455,
-      "news": [],
-      "foreign_today": 2454000000,
-      "inst_today": 0,
       "exchange": "KOSPI"
     },
     {
@@ -259,7 +262,7 @@
       "vol20": 0.867,
       "foreign_net": -2441990800,
       "inst_net": 28743840450,
-      "score": 0.449,
+      "score": 0.464,
       "news": [
         {
           "date": "12-02",
@@ -272,8 +275,95 @@
           "risk": false
         }
       ],
-      "foreign_today": 4524800000,
-      "inst_today": 323200000,
+      "foreign_today": 6464000000,
+      "inst_today": 808000000,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "011200",
+      "name": "HMM",
+      "close": 22950,
+      "ret5": 0.0456,
+      "ret20": -0.0129,
+      "rsi14": 57.8,
+      "vol20": 0.447,
+      "foreign_net": 22478279200,
+      "inst_net": -609959225,
+      "score": 0.458,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "내년 컨테이너 운임 30% 하락 전망…HMM, 벌크 키운다",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "운임 하나에 울고 웃던 HMM…벌크가 ‘두 번째 엔진’ 됐다",
+          "risk": false
+        }
+      ],
+      "foreign_today": 2914650000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
+    },
+    {
+      "code": "257720",
+      "name": "실리콘투",
+      "close": 30000,
+      "ret5": 0.1928,
+      "ret20": 0.0909,
+      "rsi14": 55.4,
+      "vol20": 0.872,
+      "foreign_net": -16453822100,
+      "inst_net": 6922400525,
+      "score": 0.417,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "실리콘투 2만9900원 마감…기관 순매도",
+          "risk": false
+        }
+      ],
+      "price": 30500,
+      "chg": 0.0201,
+      "activity": 0.53,
+      "foreign_today": 1159000000,
+      "inst_today": 0,
+      "exchange": "KOSDAQ"
+    },
+    {
+      "code": "006800",
+      "name": "미래에셋증권",
+      "close": 25900,
+      "ret5": 0.3718,
+      "ret20": 0.0593,
+      "rsi14": 61.4,
+      "vol20": 0.932,
+      "foreign_net": -56462513120,
+      "inst_net": 59187082015,
+      "score": 0.406,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "미래에셋증권, 영국 리테일 ETF 시장서 유동성 공급 개시",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "미래에셋증권, 박현주 회장, 장남에 성장투자팀장 맡겼다…계열사서 옮...",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "미래에셋증권, 영국 개인투자자 ETF 시장 유동성 공급 확대",
+          "risk": false
+        }
+      ],
+      "price": 25550,
+      "chg": 0.002,
+      "activity": 1.43,
+      "foreign_today": 0,
+      "inst_today": 1635200000,
       "exchange": "KOSPI"
     },
     {
@@ -286,7 +376,7 @@
       "vol20": 0.756,
       "foreign_net": -8982751175,
       "inst_net": 7388455075,
-      "score": 0.426,
+      "score": 0.344,
       "news": [
         {
           "date": "12-02",
@@ -304,105 +394,8 @@
           "risk": false
         }
       ],
-      "foreign_today": 530100000,
-      "inst_today": 883500000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "003670",
-      "name": "포스코퓨처엠",
-      "close": 186500,
-      "ret5": 0.1317,
-      "ret20": 0.1248,
-      "rsi14": 59.4,
-      "vol20": 0.824,
-      "foreign_net": 26417402850,
-      "inst_net": 21417862650,
-      "score": 0.426,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 ...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "[거래소 기관] 삼성SDI·포스코퓨처엠 사들이고 SK하이닉스·삼성전자는...",
-          "risk": false
-        },
-        {
-          "date": "12-01",
-          "title": "포스코퓨처엠, 1.59% 오른 18만5700원 마감…음극재 공급 확대 가능성 주...",
-          "risk": false
-        }
-      ],
-      "price": 186900,
-      "chg": 0.0065,
-      "activity": 0.93,
       "foreign_today": 0,
-      "inst_today": 2242800000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "006800",
-      "name": "미래에셋증권",
-      "close": 25900,
-      "ret5": 0.3718,
-      "ret20": 0.0593,
-      "rsi14": 61.4,
-      "vol20": 0.932,
-      "foreign_net": -56462513120,
-      "inst_net": 59187082015,
-      "score": 0.381,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "미래에셋증권 런던법인 자회사, 영국 리테일 ETF시장 유동성 공급 개시",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "[증권브리핑] 미래에셋증권, 영국 개인투자자 ETF 시장에 유동성 공급",
-          "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "미래에셋증권 런던법인, 영국 ETF 시장조성 사업 확대…리테일 시장 공...",
-          "risk": false
-        }
-      ],
-      "price": 25550,
-      "chg": 0.002,
-      "activity": 1.46,
-      "foreign_today": 0,
-      "inst_today": 1430800000,
-      "exchange": "KOSPI"
-    },
-    {
-      "code": "009420",
-      "name": "한올바이오파마",
-      "close": 60400,
-      "ret5": 0.1615,
-      "ret20": 0.6435,
-      "rsi14": 74.1,
-      "vol20": 0.955,
-      "foreign_net": 8329365400,
-      "inst_net": 6159755900,
-      "score": 0.301,
-      "news": [
-        {
-          "date": "12-01",
-          "title": "제약ㆍ바이오주 선전, 한올바이오파마 11월 주가 상승률 4위",
-          "risk": false
-        },
-        {
-          "date": "11-30",
-          "title": "한올바이오파마, '선택과 집중'…후속 항체로 R&D 승부수",
-          "risk": false
-        }
-      ],
-      "foreign_today": 362400000,
-      "inst_today": 0,
+      "inst_today": 1001300000,
       "exchange": "KOSPI"
     },
     {
@@ -415,7 +408,7 @@
       "vol20": 0.961,
       "foreign_net": -5449966800,
       "inst_net": 11559852850,
-      "score": 0.187,
+      "score": 0.234,
       "news": [
         {
           "date": "12-02",
@@ -428,12 +421,44 @@
           "risk": false
         }
       ],
-      "price": 196000,
-      "chg": 0.0392,
-      "activity": 0.86,
+      "price": 193800,
+      "chg": 0.0276,
+      "activity": 0.83,
       "foreign_today": 0,
-      "inst_today": 784000000,
+      "inst_today": 1162800000,
       "exchange": "KOSDAQ"
+    },
+    {
+      "code": "005940",
+      "name": "NH투자증권",
+      "close": 25350,
+      "ret5": 0.1419,
+      "ret20": 0.0562,
+      "rsi14": 61.8,
+      "vol20": 0.544,
+      "foreign_net": -18082437150,
+      "inst_net": 27114965650,
+      "score": 0.208,
+      "news": [
+        {
+          "date": "12-02",
+          "title": "교보생명·하나은행·NH투자증권, 퇴직연금 우수사업자 선정",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[부고] 최병확(NH투자증권 인프라투자1부장)씨 부친상",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "NH투자증권, 홍성군에 농촌마을 냉장고 53대 기탁",
+          "risk": false
+        }
+      ],
+      "foreign_today": 304200000,
+      "inst_today": 0,
+      "exchange": "KOSPI"
     },
     {
       "code": "016360",
@@ -445,15 +470,9 @@
       "vol20": 0.606,
       "foreign_net": -40559519700,
       "inst_net": 65163543850,
-      "score": 0.028,
-      "news": [
-        {
-          "date": "12-02",
-          "title": "SK증권 \"증권주 추가 하락 가능성 제한적, 최선호주 삼성증권 NH투자증권...",
-          "risk": false
-        }
-      ],
-      "foreign_today": 759600000,
+      "score": 0.125,
+      "news": [],
+      "foreign_today": 1181600000,
       "inst_today": 253200000,
       "exchange": "KOSPI"
     },
@@ -467,8 +486,13 @@
       "vol20": 1.307,
       "foreign_net": 15616904150,
       "inst_net": 5270812900,
-      "score": 0.915,
+      "score": 0.922,
       "news": [
+        {
+          "date": "12-02",
+          "title": "가온전선, 미국 AI 데이터센터 배전케이블 540억 규모 추가 공급…발전...",
+          "risk": false
+        },
         {
           "date": "12-02",
           "title": "가온전선 27만2000원…장중 고가 28만5000원",
@@ -478,18 +502,13 @@
           "date": "12-02",
           "title": "[ET특징주]가온전선, AIDC 수주 소식에 상승세",
           "risk": false
-        },
-        {
-          "date": "12-02",
-          "title": "가온전선 주가 장중 12%대 상승, 미국 에너지 인허가 법안 하원 통과 영...",
-          "risk": false
         }
       ],
-      "price": 268000,
-      "chg": 0.0828,
-      "activity": 4.4,
+      "price": 269500,
+      "chg": 0.0889,
+      "activity": 4.14,
       "foreign_today": 0,
-      "inst_today": 2144000000,
+      "inst_today": 2425500000,
       "exchange": "KOSPI"
     },
     {
@@ -502,7 +521,7 @@
       "vol20": 1.437,
       "foreign_net": 1172361015,
       "inst_net": -96751825,
-      "score": 0.909,
+      "score": 0.875,
       "news": [
         {
           "date": "12-02",
@@ -520,11 +539,11 @@
           "risk": false
         }
       ],
-      "price": 14880,
-      "chg": 0.135,
-      "activity": 5.59,
+      "price": 14550,
+      "chg": 0.1098,
+      "activity": 5.12,
       "foreign_today": 0,
-      "inst_today": 937440000,
+      "inst_today": 873000000,
       "exchange": "KOSDAQ"
     },
     {
@@ -537,24 +556,29 @@
       "vol20": 1.059,
       "foreign_net": -10748989100,
       "inst_net": 9196414575,
-      "score": 0.847,
+      "score": 0.859,
       "news": [
         {
           "date": "12-02",
-          "title": "[통신 기자재 점검] [서진시스템] 악화한 현금흐름…외연 확장 속 자금...",
+          "title": "서진시스템, 1303억원 규모 ESS 공급계약 체결",
           "risk": false
         },
         {
           "date": "12-02",
-          "title": "서진시스템 외국인 순매도 133억원…코스닥 1위",
+          "title": "서진시스템, 매출 12.22% 규모 ESS 공급 계약 체결",
+          "risk": false
+        },
+        {
+          "date": "12-02",
+          "title": "[통신 기자재 점검] [서진시스템] 악화한 현금흐름…외연 확장 속 자금...",
           "risk": false
         }
       ],
-      "price": 35350,
-      "chg": 0.0086,
-      "activity": 1.98,
-      "foreign_today": 3004750000,
-      "inst_today": 813050000,
+      "price": 35700,
+      "chg": 0.0185,
+      "activity": 2.08,
+      "foreign_today": 2856000000,
+      "inst_today": 963900000,
       "exchange": "KOSDAQ"
     },
     {
@@ -567,7 +591,7 @@
       "vol20": 1.149,
       "foreign_net": 10210230500,
       "inst_net": 3670055750,
-      "score": 0.795,
+      "score": 0.776,
       "news": [
         {
           "date": "12-02",
@@ -575,10 +599,10 @@
           "risk": false
         }
       ],
-      "price": 297500,
-      "chg": -0.0067,
-      "activity": 1.21,
-      "foreign_today": 9817500000,
+      "price": 298500,
+      "chg": -0.0033,
+      "activity": 1.17,
+      "foreign_today": 8656500000,
       "inst_today": 0,
       "exchange": "KOSDAQ"
     },
@@ -592,7 +616,7 @@
       "vol20": 1.115,
       "foreign_net": 20306516100,
       "inst_net": 25716066000,
-      "score": 0.773,
+      "score": 0.766,
       "news": [
         {
           "date": "12-02",
@@ -610,11 +634,11 @@
           "risk": false
         }
       ],
-      "price": 151600,
-      "chg": 0.0729,
-      "activity": 2.18,
+      "price": 152600,
+      "chg": 0.08,
+      "activity": 2.08,
       "foreign_today": 0,
-      "inst_today": 14250400000,
+      "inst_today": 15565200000,
       "exchange": "KOSPI"
     },
     {
